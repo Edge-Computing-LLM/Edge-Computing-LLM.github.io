@@ -2080,10 +2080,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#what-you-will-run" class="md-nav__link">
+  <a href="#system-overview" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        What you will run
+        System Overview
       </span>
     </span>
   </a>
@@ -2091,10 +2091,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#learning-path" class="md-nav__link">
+  <a href="#what-you-will-build" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Learning path
+        What You Will Build
       </span>
     </span>
   </a>
@@ -2102,10 +2102,21 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#words-used-throughout" class="md-nav__link">
+  <a href="#enhanced-learning-path" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Words used throughout
+        Enhanced Learning Path
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#glossary" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Glossary
       </span>
     </span>
   </a>
@@ -2209,44 +2220,80 @@
 
 
 <h1 id="orientation">Orientation<a class="headerlink" href="#orientation" title="Permanent link">&para;</a></h1>
-<p>Edge Computing LLM is a collection of repositories that turns a Linux host into
-a small, observable LLM platform. It is intentionally split into layers so a
-GPU runtime failure is not confused with a model-serving failure.</p>
-<h2 id="what-you-will-run">What you will run<a class="headerlink" href="#what-you-will-run" title="Permanent link">&para;</a></h2>
+<p>Welcome to the Edge Computing LLM project. This platform is a collection of repositories and automation tools designed to turn a Linux host into a compact, highly observable Large Language Model (LLM) inference platform. </p>
+<p>It is intentionally modularized and split into distinct layers. This separation ensures that an underlying infrastructure failure (like a GPU runtime crash) is easily distinguished from an application failure (like a model failing to load).</p>
+<h2 id="system-overview">System Overview<a class="headerlink" href="#system-overview" title="Permanent link">&para;</a></h2>
+<p>The following diagram outlines the high-level components and their interactions within the edge environment.</p>
 <pre class="mermaid"><code>flowchart LR
-  U[Browser or API client] --&gt; W[Open WebUI]
-  U --&gt; O[Ollama API]
-  W --&gt; O
-  O --&gt; M[GGUF model]
-  O --&gt; G[NVIDIA GPU + system RAM]
-  P[Prometheus] --&gt; D[Grafana]
-  X[DCGM exporter] --&gt; P
-  K[kube-state + node metrics] --&gt; P
-  T[OpenTelemetry Collector] --&gt; P</code></pre>
-<p>The default local profile uses <code>ClusterIP</code> services and local <code>kubectl
-port-forward</code> sessions. Model files stay on persistent storage. GPU layers are
-selected conservatively; system RAM carries the remainder.</p>
-<h2 id="learning-path">Learning path<a class="headerlink" href="#learning-path" title="Permanent link">&para;</a></h2>
+    subgraph Client Space
+        U[Browser / User]
+        API[API Client]
+    end
+
+    subgraph Layer 2: Workload
+        W[Open WebUI]
+        O[Ollama Server]
+        M[(GGUF Models\nPersistent Volume)]
+    end
+
+    subgraph Layer 3: Observability
+        P[Prometheus]
+        D[Grafana]
+        T[OTel Collector]
+    end
+
+    subgraph Layer 1: Substrate
+        G[NVIDIA GPU]
+        SYS[System RAM/CPU]
+        X[DCGM Exporter]
+        K[kube-state-metrics]
+    end
+
+    U --&gt;|UI Access| W
+    API --&gt;|REST API| O
+    W --&gt;|Inference Requests| O
+
+    O --&gt;|Loads Weights| M
+    O --&gt;|Schedules Compute| G
+    O --&gt;|Fallback Compute| SYS
+
+    X -.-&gt;|Metrics| P
+    K -.-&gt;|State| P
+    T -.-&gt;|Traces/Metrics| P
+    O -.-&gt;|OTLP| T
+    P --&gt;|Visualizes| D</code></pre>
+<blockquote>
+<p>[!NOTE]
+The default local profile utilizes <code>ClusterIP</code> services and local <code>kubectl port-forward</code> sessions to prioritize security. Model weights reside on persistent storage. GPU offloading is configured conservatively by default; system RAM carries the remaining computation to prevent Out-Of-Memory (OOM) crashes.</p>
+</blockquote>
+<h2 id="what-you-will-build">What You Will Build<a class="headerlink" href="#what-you-will-build" title="Permanent link">&para;</a></h2>
+<p>By completing this guide, you will assemble:
+1. A single-node <strong>k3s Kubernetes cluster</strong> optimized for edge devices.
+2. The <strong>NVIDIA GPU Operator</strong> configured for containerized GPU access.
+3. <strong>Ollama</strong> serving quantized GGUF models.
+4. <strong>Open WebUI</strong> for an intuitive, ChatGPT-like user experience.
+5. A comprehensive <strong>Prometheus + Grafana telemetry stack</strong> to monitor hardware and model latency.</p>
+<h2 id="enhanced-learning-path">Enhanced Learning Path<a class="headerlink" href="#enhanced-learning-path" title="Permanent link">&para;</a></h2>
+<p>Follow these steps in order to ensure a stable deployment. Do not skip the prerequisite checks!</p>
 <ol>
-<li>Verify the <a href="prerequisites/">host prerequisites</a>.</li>
-<li>Follow the <a href="quickstart/">fresh-clone quickstart</a>.</li>
-<li>Send a safe <a href="first-inference/">first inference</a>.</li>
-<li>Learn the <a href="../concepts/architecture/">architecture and ownership model</a>.</li>
-<li>Adopt the <a href="../operations/runbook/">operations runbook</a>.</li>
+<li><strong>Host Preparation</strong>: Verify the <a href="prerequisites/">host prerequisites</a>. <em>(Time estimate: 10 mins)</em></li>
+<li><strong>Installation</strong>: Follow the <a href="quickstart/">fresh-clone quickstart</a> to deploy the base layers. <em>(Time estimate: 15 mins)</em></li>
+<li><strong>Validation</strong>: Send a safe <a href="first-inference/">first inference</a> to confirm the model is serving. <em>(Time estimate: 5 mins)</em></li>
+<li><strong>Deep Dive</strong>: Learn the <a href="../concepts/architecture/">architecture and ownership model</a> to understand how the components interact. <em>(Time estimate: 20 mins)</em></li>
+<li><strong>Day 2 Operations</strong>: Adopt the <a href="../operations/runbook/">operations runbook</a> for scaling and troubleshooting. <em>(Time estimate: Ongoing)</em></li>
 </ol>
-<h2 id="words-used-throughout">Words used throughout<a class="headerlink" href="#words-used-throughout" title="Permanent link">&para;</a></h2>
+<h2 id="glossary">Glossary<a class="headerlink" href="#glossary" title="Permanent link">&para;</a></h2>
 <ul>
-<li><strong>Layer 1 / substrate:</strong> k3s and NVIDIA enablement.</li>
-<li><strong>Layer 2 / workload:</strong> Ollama and the telemetry applications.</li>
-<li><strong>profile:</strong> a Helm values overlay for a hardware or model scenario.</li>
-<li><strong>read-only validation:</strong> checks that observe state without mutating it.</li>
-<li><strong>evidence:</strong> redacted summaries that deliberately exclude sensitive runtime data.</li>
+<li><strong>Layer 1 / substrate:</strong> k3s, containerd, and NVIDIA GPU enablement.</li>
+<li><strong>Layer 2 / workload:</strong> Ollama, Open WebUI, and the telemetry applications.</li>
+<li><strong>Profile:</strong> A Helm <code>values.yaml</code> overlay tuned for specific hardware (e.g., <code>jetson</code>, <code>rtx-3090</code>) or a specific model scenario.</li>
+<li><strong>Read-only validation:</strong> Automated checks that observe state without mutating it (e.g., checking if a pod is ready).</li>
+<li><strong>Evidence:</strong> Redacted logs and metrics summaries that deliberately exclude sensitive runtime data like user prompts.</li>
 </ul>
-<div class="admonition tip">
-<p class="admonition-title">Tip</p>
-<p>Use <code>edge doctor</code> before an installation and <code>edge status</code> afterward. These
-commands turn a long series of manual checks into a consistent diagnostic path.</p>
-</div>
+<blockquote>
+<p>[!TIP]
+Use <code>edge-cli doctor</code> before an installation and <code>edge-cli status</code> afterward. These commands automate a long series of manual validation checks into a consistent, fast diagnostic path.</p>
+</blockquote>
 
 
 

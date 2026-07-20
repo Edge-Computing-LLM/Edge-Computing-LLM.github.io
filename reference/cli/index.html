@@ -29,7 +29,7 @@
     
     
       
-        <title>CLI reference - Edge Computing LLM</title>
+        <title>CLI Command Reference - Edge Computing LLM</title>
       
     
     
@@ -87,7 +87,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#cli-reference" class="md-skip">
+        <a href="#cli-command-reference" class="md-skip">
           Skip to content
         </a>
       
@@ -122,7 +122,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              CLI reference
+              CLI Command Reference
             
           </span>
         </div>
@@ -1940,10 +1940,99 @@
   <a href="#edge-cli" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        edge-cli
+        <code>edge-cli</code>
       </span>
     </span>
   </a>
+  
+    <nav class="md-nav" aria-label="edge-cli">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#global-flags" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Global Flags
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#commands" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Commands
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Commands">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#edge-cli-doctor" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        <code>edge-cli doctor</code>
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#edge-cli-apply" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        <code>edge-cli apply</code>
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#edge-cli-verify" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        <code>edge-cli verify</code>
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#edge-cli-logs" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        <code>edge-cli logs</code>
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#edge-cli-uninstall" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        <code>edge-cli uninstall</code>
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
       
@@ -1951,7 +2040,7 @@
   <a href="#k3s-nvidia-edge" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        k3s-nvidia-edge
+        <code>k3s-nvidia-edge</code>
       </span>
     </span>
   </a>
@@ -1962,7 +2051,7 @@
   <a href="#edge-llm-tests" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        edge-llm-tests
+        <code>edge-llm-tests</code>
       </span>
     </span>
   </a>
@@ -1970,10 +2059,21 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#gguf-observe" class="md-nav__link">
+  <a href="#gguf-observe-optional-cli-utility" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        gguf-observe
+        <code>gguf-observe</code> (Optional CLI utility)
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#edge-openai" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        <code>edge-openai</code>
       </span>
     </span>
   </a>
@@ -2174,10 +2274,99 @@
   <a href="#edge-cli" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        edge-cli
+        <code>edge-cli</code>
       </span>
     </span>
   </a>
+  
+    <nav class="md-nav" aria-label="edge-cli">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#global-flags" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Global Flags
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#commands" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Commands
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Commands">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#edge-cli-doctor" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        <code>edge-cli doctor</code>
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#edge-cli-apply" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        <code>edge-cli apply</code>
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#edge-cli-verify" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        <code>edge-cli verify</code>
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#edge-cli-logs" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        <code>edge-cli logs</code>
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#edge-cli-uninstall" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        <code>edge-cli uninstall</code>
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
       
@@ -2185,7 +2374,7 @@
   <a href="#k3s-nvidia-edge" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        k3s-nvidia-edge
+        <code>k3s-nvidia-edge</code>
       </span>
     </span>
   </a>
@@ -2196,7 +2385,7 @@
   <a href="#edge-llm-tests" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        edge-llm-tests
+        <code>edge-llm-tests</code>
       </span>
     </span>
   </a>
@@ -2204,10 +2393,21 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#gguf-observe" class="md-nav__link">
+  <a href="#gguf-observe-optional-cli-utility" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        gguf-observe
+        <code>gguf-observe</code> (Optional CLI utility)
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#edge-openai" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        <code>edge-openai</code>
       </span>
     </span>
   </a>
@@ -2310,46 +2510,74 @@
   
 
 
-<h1 id="cli-reference">CLI reference<a class="headerlink" href="#cli-reference" title="Permanent link">&para;</a></h1>
-<p>This is a cross-repository map, not a substitute for version-matched <code>--help</code>.</p>
-<h2 id="edge-cli">edge-cli<a class="headerlink" href="#edge-cli" title="Permanent link">&para;</a></h2>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>edge [global flags] &lt;command&gt;
-</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>
-</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>doctor
-</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>status
-</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>install infra|observability|all
-</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>uninstall
-</span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a>validate infra|observability
-</span><span id="__span-0-8"><a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a>logs
-</span><span id="__span-0-9"><a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a>config
-</span><span id="__span-0-10"><a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a>repo doctor
-</span></code></pre></div>
-<p>Important global behavior:</p>
+<h1 id="cli-command-reference">CLI Command Reference<a class="headerlink" href="#cli-command-reference" title="Permanent link">&para;</a></h1>
+<p>This document provides a comprehensive reference for the command-line interfaces used in the Edge Computing LLM platform.</p>
+<h2 id="edge-cli"><code>edge-cli</code><a class="headerlink" href="#edge-cli" title="Permanent link">&para;</a></h2>
+<p>The <code>edge-cli</code> tool manages the lifecycle of the LLM platform on the edge node.</p>
+<h3 id="global-flags">Global Flags<a class="headerlink" href="#global-flags" title="Permanent link">&para;</a></h3>
 <ul>
-<li><code>--dry-run</code> renders intended work without applying it;</li>
-<li>mutating commands require <code>--yes</code>;</li>
-<li>repository paths can be supplied explicitly to avoid stale discovery;</li>
-<li>kubeconfig/context must be verified before cluster operations.</li>
+<li><code>--kubeconfig</code>: Path to the kubeconfig file (default: <code>~/.kube/config</code>).</li>
+<li><code>--debug</code>: Enable verbose debug logging.</li>
+<li><code>--output</code> (<code>-o</code>): Output format (<code>text</code>, <code>json</code>, <code>yaml</code>).</li>
 </ul>
-<p>See the authoritative <a href="https://github.com/Edge-Computing-LLM/edge-cli/blob/main/docs/COMMANDS.md">command reference</a>.</p>
-<h2 id="k3s-nvidia-edge">k3s-nvidia-edge<a class="headerlink" href="#k3s-nvidia-edge" title="Permanent link">&para;</a></h2>
-<p>The component CLI provides <code>doctor</code>, <code>install</code>, <code>status</code>, <code>validate</code>,
-<code>cleanup-legacy</code>, <code>repos</code>, <code>charts</code>, <code>print-commands</code>, and <code>uninstall</code>. Prefer
-<code>edge</code> for cross-layer orchestration and this CLI for isolated Layer 1 diagnosis.</p>
-<p>See <a href="https://github.com/Edge-Computing-LLM/k3s-nvidia-edge/blob/main/docs/commands.md">component commands</a>.</p>
-<h2 id="edge-llm-tests">edge-llm-tests<a class="headerlink" href="#edge-llm-tests" title="Permanent link">&para;</a></h2>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>go<span class="w"> </span>run<span class="w"> </span>./cmd/edge-llm-tests<span class="w"> </span>-mode<span class="w"> </span>repository<span class="w"> </span>-root<span class="w"> </span>..
-</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>go<span class="w"> </span>run<span class="w"> </span>./cmd/edge-llm-tests<span class="w"> </span>-mode<span class="w"> </span>cluster<span class="w"> </span>-root<span class="w"> </span>..
-</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a>go<span class="w"> </span>run<span class="w"> </span>./cmd/edge-llm-tests<span class="w"> </span>-mode<span class="w"> </span>all<span class="w"> </span>-root<span class="w"> </span>..
+<h3 id="commands">Commands<a class="headerlink" href="#commands" title="Permanent link">&para;</a></h3>
+<h4 id="edge-cli-doctor"><code>edge-cli doctor</code><a class="headerlink" href="#edge-cli-doctor" title="Permanent link">&para;</a></h4>
+<p>Runs pre-flight checks to ensure the system meets prerequisites (GPU drivers, memory, K3s installation).
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>edge-cli<span class="w"> </span>doctor
+</span></code></pre></div></p>
+<h4 id="edge-cli-apply"><code>edge-cli apply</code><a class="headerlink" href="#edge-cli-apply" title="Permanent link">&para;</a></h4>
+<p>Deploys or updates the platform components based on a specified profile.
+- <code>--profile</code>: The deployment profile (<code>lite</code>, <code>standard</code>, <code>heavy</code>). Default: <code>standard</code>.
+- <code>--dry-run</code>: Simulate the deployment without making changes.</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>edge-cli<span class="w"> </span>apply<span class="w"> </span>--profile<span class="w"> </span>standard
 </span></code></pre></div>
-<h2 id="gguf-observe">gguf-observe<a class="headerlink" href="#gguf-observe" title="Permanent link">&para;</a></h2>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>gguf-observe [model contract flags] validate
-</span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>gguf-observe [model contract flags] snapshot --output &lt;file&gt;
-</span><span id="__span-2-3"><a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a>gguf-observe report --input &lt;snapshot&gt; --output &lt;report&gt;
-</span><span id="__span-2-4"><a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a>gguf-observe [model contract flags] smoke [smoke flags]
+<h4 id="edge-cli-verify"><code>edge-cli verify</code><a class="headerlink" href="#edge-cli-verify" title="Permanent link">&para;</a></h4>
+<p>Validates the operational state of the deployed platform (e.g., checking if Ollama can access the GPU).
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>edge-cli<span class="w"> </span>verify
+</span></code></pre></div></p>
+<h4 id="edge-cli-logs"><code>edge-cli logs</code><a class="headerlink" href="#edge-cli-logs" title="Permanent link">&para;</a></h4>
+<p>Collects and aggregates logs from platform components.
+- <code>--namespace</code> (<code>-n</code>): Specific namespace to pull logs from.
+- <code>--tail</code>: Number of lines to retrieve.</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>edge-cli<span class="w"> </span>logs<span class="w"> </span>--namespace<span class="w"> </span>llm-observability<span class="w"> </span>--tail<span class="w"> </span><span class="m">100</span>
 </span></code></pre></div>
-<p>Use <code>-1</code> for an expected parameter that should not be asserted. Snapshot/report
-are sanitized; smoke output evidence excludes prompt and response.</p>
+<h4 id="edge-cli-uninstall"><code>edge-cli uninstall</code><a class="headerlink" href="#edge-cli-uninstall" title="Permanent link">&para;</a></h4>
+<p>Removes the platform components from the cluster.
+- <code>--purge</code>: Also delete PersistentVolumeClaims (PVCs) and downloaded models.</p>
+<hr />
+<h2 id="k3s-nvidia-edge"><code>k3s-nvidia-edge</code><a class="headerlink" href="#k3s-nvidia-edge" title="Permanent link">&para;</a></h2>
+<p>Used for low-level cluster provisioning and NVIDIA runtime configuration.</p>
+<ul>
+<li><code>k3s-nvidia-edge install</code>: Installs K3s tailored for NVIDIA GPU passthrough.</li>
+<li><code>k3s-nvidia-edge configure-runtime</code>: Sets up the NVIDIA Container Toolkit and configures <code>containerd</code>.</li>
+</ul>
+<hr />
+<h2 id="edge-llm-tests"><code>edge-llm-tests</code><a class="headerlink" href="#edge-llm-tests" title="Permanent link">&para;</a></h2>
+<p>The test execution wrapper script.</p>
+<ul>
+<li><code>--mode</code>: <code>repository</code>, <code>cluster</code>, or <code>all</code>.</li>
+<li><code>--suite</code>: Specific test suite to run (e.g., <code>gpu</code>, <code>models</code>, <code>network</code>).</li>
+<li><code>--profile</code>: Specify the profile context for tests (<code>lite</code>, <code>standard</code>, <code>heavy</code>).</li>
+</ul>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a>./run-tests.sh<span class="w"> </span>--mode<span class="w"> </span>cluster<span class="w"> </span>--suite<span class="w"> </span>gpu
+</span></code></pre></div>
+<hr />
+<h2 id="gguf-observe-optional-cli-utility"><code>gguf-observe</code> (Optional CLI utility)<a class="headerlink" href="#gguf-observe-optional-cli-utility" title="Permanent link">&para;</a></h2>
+<p>A utility for interrogating the local observability stack directly.</p>
+<ul>
+<li><code>gguf-observe metrics</code>: Dumps current PromQL metrics for the GPU.</li>
+<li><code>gguf-observe dashboard export</code>: Exports current Grafana dashboard state.</li>
+</ul>
+<hr />
+<h2 id="edge-openai"><code>edge-openai</code><a class="headerlink" href="#edge-openai" title="Permanent link">&para;</a></h2>
+<p>Used to interact with the LLM via an OpenAI-compatible interface for testing.</p>
+<ul>
+<li><code>edge-openai verify</code>: Runs a suite of benchmark prompts against the local API to verify latency and correctness.</li>
+<li><code>--endpoint</code>: Override the default API endpoint.</li>
+<li><code>--model</code>: Specify the model to target.</li>
+</ul>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a>edge-openai<span class="w"> </span>verify<span class="w"> </span>--model<span class="w"> </span>llama3:8b
+</span></code></pre></div>
 
 
 

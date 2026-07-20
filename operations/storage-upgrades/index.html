@@ -29,7 +29,7 @@
     
     
       
-        <title>Storage and upgrades - Edge Computing LLM</title>
+        <title>Storage and Upgrades - Edge Computing LLM</title>
       
     
     
@@ -122,7 +122,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Storage and upgrades
+              Storage and Upgrades
             
           </span>
         </div>
@@ -1347,10 +1347,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#inspect-storage" class="md-nav__link">
+  <a href="#1-storage-management-overview" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Inspect storage
+        1. Storage Management Overview
       </span>
     </span>
   </a>
@@ -1358,10 +1358,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#backup-boundaries" class="md-nav__link">
+  <a href="#2-checking-storage-usage" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Backup boundaries
+        2. Checking Storage Usage
       </span>
     </span>
   </a>
@@ -1369,10 +1369,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#upgrade-sequence" class="md-nav__link">
+  <a href="#3-expanding-storage-pvc-resizing" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Upgrade sequence
+        3. Expanding Storage (PVC Resizing)
       </span>
     </span>
   </a>
@@ -1380,10 +1380,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#pvc-deletion-warning" class="md-nav__link">
+  <a href="#4-upgrading-the-llm-stack-helm-chart" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        PVC deletion warning
+        4. Upgrading the LLM Stack Helm Chart
       </span>
     </span>
   </a>
@@ -1391,10 +1391,21 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#disaster-recovery" class="md-nav__link">
+  <a href="#5-upgrading-k3s" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Disaster recovery
+        5. Upgrading k3s
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-backup-procedures" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        6. Backup Procedures
       </span>
     </span>
   </a>
@@ -2182,10 +2193,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#inspect-storage" class="md-nav__link">
+  <a href="#1-storage-management-overview" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Inspect storage
+        1. Storage Management Overview
       </span>
     </span>
   </a>
@@ -2193,10 +2204,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#backup-boundaries" class="md-nav__link">
+  <a href="#2-checking-storage-usage" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Backup boundaries
+        2. Checking Storage Usage
       </span>
     </span>
   </a>
@@ -2204,10 +2215,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#upgrade-sequence" class="md-nav__link">
+  <a href="#3-expanding-storage-pvc-resizing" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Upgrade sequence
+        3. Expanding Storage (PVC Resizing)
       </span>
     </span>
   </a>
@@ -2215,10 +2226,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#pvc-deletion-warning" class="md-nav__link">
+  <a href="#4-upgrading-the-llm-stack-helm-chart" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        PVC deletion warning
+        4. Upgrading the LLM Stack Helm Chart
       </span>
     </span>
   </a>
@@ -2226,10 +2237,21 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#disaster-recovery" class="md-nav__link">
+  <a href="#5-upgrading-k3s" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Disaster recovery
+        5. Upgrading k3s
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-backup-procedures" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        6. Backup Procedures
       </span>
     </span>
   </a>
@@ -2334,41 +2356,80 @@
   
 
 
-<h1 id="storage-and-upgrades">Storage and upgrades<a class="headerlink" href="#storage-and-upgrades" title="Permanent link">&para;</a></h1>
-<p>The reference stack uses k3s local-path storage for Ollama and Open WebUI. It is
-simple and node-local, but its recovery properties are limited.</p>
-<h2 id="inspect-storage">Inspect storage<a class="headerlink" href="#inspect-storage" title="Permanent link">&para;</a></h2>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>kubectl<span class="w"> </span>get<span class="w"> </span>storageclass
-</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>kubectl<span class="w"> </span>get<span class="w"> </span>pvc,pv<span class="w"> </span>-n<span class="w"> </span>llm-observability
-</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>kubectl<span class="w"> </span>describe<span class="w"> </span>pvc<span class="w"> </span>&lt;claim&gt;<span class="w"> </span>-n<span class="w"> </span>llm-observability
+<h1 id="storage-and-upgrades">Storage and Upgrades<a class="headerlink" href="#storage-and-upgrades" title="Permanent link">&para;</a></h1>
+<p>Managing persistent storage and handling upgrades are critical for maintaining a stable edge LLM platform.</p>
+<h2 id="1-storage-management-overview">1. Storage Management Overview<a class="headerlink" href="#1-storage-management-overview" title="Permanent link">&para;</a></h2>
+<p>The platform uses k3s's built-in <code>local-path-provisioner</code> to dynamically provision Persistent Volume Claims (PVCs). This maps kubernetes storage directly to the host's filesystem.</p>
+<p><strong>Key PVCs in the platform:</strong>
+- <strong>Ollama Models (<code>ollama-data</code>)</strong>: Stores all downloaded GGUF weights. Can grow very large (20GB+).
+- <strong>Open WebUI Database</strong>: Stores user accounts, chat histories, and settings.
+- <strong>Prometheus Data</strong>: Stores time-series metrics.</p>
+<h2 id="2-checking-storage-usage">2. Checking Storage Usage<a class="headerlink" href="#2-checking-storage-usage" title="Permanent link">&para;</a></h2>
+<p>To check PVC capacity and usage from Kubernetes:</p>
+<p><div class="language-bash highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>kubectl<span class="w"> </span>get<span class="w"> </span>pvc<span class="w"> </span>-n<span class="w"> </span>llm-observability
 </span></code></pre></div>
-<p>Check access mode, capacity, binding, reclaim policy, and the node that owns the
-underlying local data.</p>
-<h2 id="backup-boundaries">Backup boundaries<a class="headerlink" href="#backup-boundaries" title="Permanent link">&para;</a></h2>
-<ul>
-<li>Back up model manifests and Modelfiles separately from large GGUF weights.</li>
-<li>Export Open WebUI data according to its version-specific procedure.</li>
-<li>Preserve Grafana dashboards as code; do not rely only on its database.</li>
-<li>Save effective Helm values without Secret values.</li>
-<li>Test restoration on a separate path before trusting a backup.</li>
-</ul>
-<h2 id="upgrade-sequence">Upgrade sequence<a class="headerlink" href="#upgrade-sequence" title="Permanent link">&para;</a></h2>
+<strong>Expected Output:</strong>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>NAME                                STATUS   VOLUME                                     CAPACITY   ACCESS MODES   STORAGECLASS   AGE
+</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>llm-stack-open-webui                Bound    pvc-1234abcd-5678-efgh-ijkl-901234567890   2Gi        RWO            local-path     10d
+</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a>ollama-llm-stack-ollama-0           Bound    pvc-abcd1234-efgh-5678-ijkl-098765432109   30Gi       RWO            local-path     10d
+</span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a>prometheus-llm-stack-kube-prometheus-db-prometheus-llm-stack-kube-prometheus-prometheus-0 Bound pvc-xyz... 10Gi RWO local-path 10d
+</span></code></pre></div></p>
+<p>To find exactly where this data is stored on the host:
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>sudo<span class="w"> </span>ls<span class="w"> </span>-l<span class="w"> </span>/var/lib/rancher/k3s/storage/
+</span></code></pre></div></p>
+<h2 id="3-expanding-storage-pvc-resizing">3. Expanding Storage (PVC Resizing)<a class="headerlink" href="#3-expanding-storage-pvc-resizing" title="Permanent link">&para;</a></h2>
+<p>If you need more space for models, you can expand the Ollama PVC (assuming the host has physical space).</p>
 <ol>
-<li>Read release notes for k3s, GPU Operator, chart dependencies, Ollama, and UIs.</li>
-<li>Back up state and record component versions.</li>
-<li>Run repository tests and render the proposed charts.</li>
-<li>Upgrade Layer 1 only when required, then validate it.</li>
-<li>Upgrade Layer 2 and validate APIs, storage, metrics, and one model.</li>
-<li>Retain the previous chart revision and model profile until acceptance passes.</li>
+<li><strong>Edit the PVC</strong>:
+   <div class="language-bash highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>kubectl<span class="w"> </span>edit<span class="w"> </span>pvc<span class="w"> </span>ollama-llm-stack-ollama-0<span class="w"> </span>-n<span class="w"> </span>llm-observability
+</span></code></pre></div></li>
+<li><strong>Change the capacity</strong>:
+   Find the <code>spec.resources.requests.storage</code> field and increase it (e.g., from <code>30Gi</code> to <code>50Gi</code>).</li>
+<li><strong>Verify Expansion</strong>:
+   <div class="language-bash highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a>kubectl<span class="w"> </span>describe<span class="w"> </span>pvc<span class="w"> </span>ollama-llm-stack-ollama-0<span class="w"> </span>-n<span class="w"> </span>llm-observability
+</span></code></pre></div>
+   <em>Note: The expansion usually requires the pod to be restarted to take effect at the filesystem level.</em></li>
 </ol>
-<h2 id="pvc-deletion-warning">PVC deletion warning<a class="headerlink" href="#pvc-deletion-warning" title="Permanent link">&para;</a></h2>
-<p>Uninstalling a Helm release and deleting its namespace are separate operations.
-Deleting a PVC backed by a <code>Delete</code> reclaim policy can remove its persistent
-volume. Never include PVC deletion in routine retries.</p>
-<h2 id="disaster-recovery">Disaster recovery<a class="headerlink" href="#disaster-recovery" title="Permanent link">&para;</a></h2>
-<p>On a lost single node, rebuild the host and Layer 1, restore model/state data,
-install Layer 2 from pinned Git revisions and values, then run the full read-only
-test matrix. A recreated pod is not evidence that application data survived.</p>
+<h2 id="4-upgrading-the-llm-stack-helm-chart">4. Upgrading the LLM Stack Helm Chart<a class="headerlink" href="#4-upgrading-the-llm-stack-helm-chart" title="Permanent link">&para;</a></h2>
+<p>When a new version of the <code>llm-observability-stack</code> or its dependencies is available:</p>
+<ol>
+<li><strong>Update Helm Dependencies:</strong>
+   <div class="language-bash highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="nb">cd</span><span class="w"> </span>./deploy/helm/llm-observability-stack
+</span><span id="__span-5-2"><a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a>helm<span class="w"> </span>dependency<span class="w"> </span>update
+</span></code></pre></div></li>
+<li><strong>Apply the Upgrade:</strong>
+   <div class="language-bash highlight"><pre><span></span><code><span id="__span-6-1"><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a>helm<span class="w"> </span>upgrade<span class="w"> </span>llm-stack<span class="w"> </span>.<span class="w"> </span><span class="se">\</span>
+</span><span id="__span-6-2"><a id="__codelineno-6-2" name="__codelineno-6-2" href="#__codelineno-6-2"></a><span class="w">  </span>--namespace<span class="w"> </span>llm-observability<span class="w"> </span><span class="se">\</span>
+</span><span id="__span-6-3"><a id="__codelineno-6-3" name="__codelineno-6-3" href="#__codelineno-6-3"></a><span class="w">  </span>-f<span class="w"> </span>values.yaml<span class="w"> </span><span class="se">\</span>
+</span><span id="__span-6-4"><a id="__codelineno-6-4" name="__codelineno-6-4" href="#__codelineno-6-4"></a><span class="w">  </span>-f<span class="w"> </span>profiles/gpu.yaml
+</span></code></pre></div></li>
+<li><strong>Monitor Rollout:</strong>
+   <div class="language-bash highlight"><pre><span></span><code><span id="__span-7-1"><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a>kubectl<span class="w"> </span>get<span class="w"> </span>pods<span class="w"> </span>-n<span class="w"> </span>llm-observability<span class="w"> </span>-w
+</span></code></pre></div></li>
+</ol>
+<blockquote>
+<p>[!WARNING]
+Helm upgrades can sometimes recreate pods. While PVCs retain data, active chats or running generations will be interrupted.</p>
+</blockquote>
+<h2 id="5-upgrading-k3s">5. Upgrading k3s<a class="headerlink" href="#5-upgrading-k3s" title="Permanent link">&para;</a></h2>
+<p>Upgrading the Kubernetes distribution itself should be done carefully to avoid breaking the GPU Operator.</p>
+<ol>
+<li><strong>Check current version:</strong>
+   <div class="language-bash highlight"><pre><span></span><code><span id="__span-8-1"><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a>kubectl<span class="w"> </span>get<span class="w"> </span>nodes
+</span></code></pre></div></li>
+<li><strong>Run upgrade script:</strong>
+   <div class="language-bash highlight"><pre><span></span><code><span id="__span-9-1"><a id="__codelineno-9-1" name="__codelineno-9-1" href="#__codelineno-9-1"></a>curl<span class="w"> </span>-sfL<span class="w"> </span>https://get.k3s.io<span class="w"> </span><span class="p">|</span><span class="w"> </span><span class="nv">INSTALL_K3S_VERSION</span><span class="o">=</span>v1.29.4+k3s1<span class="w"> </span>sh<span class="w"> </span>-
+</span></code></pre></div></li>
+<li><strong>Verify:</strong>
+   Ensure the GPU Operator components (especially <code>nvidia-device-plugin-daemonset</code>) return to <code>Running</code> state after the node restarts its kubelet.</li>
+</ol>
+<h2 id="6-backup-procedures">6. Backup Procedures<a class="headerlink" href="#6-backup-procedures" title="Permanent link">&para;</a></h2>
+<p>To backup Open WebUI chats and user data, you can simply tar the directory on the host:</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-10-1"><a id="__codelineno-10-1" name="__codelineno-10-1" href="#__codelineno-10-1"></a><span class="c1"># Find the exact directory name first</span>
+</span><span id="__span-10-2"><a id="__codelineno-10-2" name="__codelineno-10-2" href="#__codelineno-10-2"></a>sudo<span class="w"> </span>ls<span class="w"> </span>/var/lib/rancher/k3s/storage/<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>open-webui
+</span><span id="__span-10-3"><a id="__codelineno-10-3" name="__codelineno-10-3" href="#__codelineno-10-3"></a><span class="c1"># Backup</span>
+</span><span id="__span-10-4"><a id="__codelineno-10-4" name="__codelineno-10-4" href="#__codelineno-10-4"></a>sudo<span class="w"> </span>tar<span class="w"> </span>-czvf<span class="w"> </span>open-webui-backup.tar.gz<span class="w"> </span>/var/lib/rancher/k3s/storage/pvc-&lt;ID&gt;-open-webui/
+</span></code></pre></div>
 
 
 

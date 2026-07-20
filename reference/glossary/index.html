@@ -1995,6 +1995,23 @@
         
       
       
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Glossary
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
       <a href="././" class="md-nav__link md-nav__link--active">
         
   
@@ -2010,6 +2027,81 @@
   
 
       </a>
+      
+        
+
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#a-c" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        A-C
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#d-g" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        D-G
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#h-m" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        H-M
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#n-q" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        N-Q
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#r-z" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        R-Z
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
       
     </li>
   
@@ -2066,6 +2158,11 @@
                       
                     
                     
+                      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+                      <div class="md-sidebar-button__wrapper">
+                        <label class="md-sidebar-button" for="__toc"></label>
+                      </div>
+                    
                   
                   <div class="md-sidebar__inner">
                     
@@ -2077,6 +2174,69 @@
   
     
   
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#a-c" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        A-C
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#d-g" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        D-G
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#h-m" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        H-M
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#n-q" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        N-Q
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#r-z" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        R-Z
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
   
 </nav>
                   </div>
@@ -2173,65 +2333,48 @@
 
 
 <h1 id="glossary">Glossary<a class="headerlink" href="#glossary" title="Permanent link">&para;</a></h1>
-<dl>
-<dt><strong>DCGM</strong></dt>
-<dd>
-<p>NVIDIA Data Center GPU Manager; the exporter exposes supported GPU metrics to Prometheus.</p>
-</dd>
-<dt><strong>GGUF</strong></dt>
-<dd>
-<p>A file format commonly used for quantized model weights and metadata.</p>
-</dd>
-<dt><strong>GPU Operator</strong></dt>
-<dd>
-<p>NVIDIA's Kubernetes operator for managing GPU runtime components and device discovery.</p>
-</dd>
-<dt><strong>Layer 1</strong></dt>
-<dd>
-<p>The k3s/NVIDIA substrate owned by <code>k3s-nvidia-edge</code>.</p>
-</dd>
-<dt><strong>Layer 2</strong></dt>
-<dd>
-<p>The inference and telemetry workloads owned by <code>llm-observability-stack</code>.</p>
-</dd>
-<dt><strong>MIG</strong></dt>
-<dd>
-<p>Multi-Instance GPU, hardware partitioning available only on supported NVIDIA GPUs.</p>
-</dd>
-<dt><strong>Modelfile</strong></dt>
-<dd>
-<p>Ollama's declarative recipe for a base model and runtime parameters.</p>
-</dd>
-<dt><strong>Operational ceiling</strong></dt>
-<dd>
-<p>A measured threshold used by validation; it is not necessarily enforced isolation.</p>
-</dd>
-<dt><strong>Partial offload</strong></dt>
-<dd>
-<p>Execution where some model layers use the GPU and the remainder use system RAM/CPU.</p>
-</dd>
-<dt><strong>Profile</strong></dt>
-<dd>
-<p>A versioned Helm values overlay for a hardware, model, or environment scenario.</p>
-</dd>
-<dt><strong>PVC</strong></dt>
-<dd>
-<p>PersistentVolumeClaim, the Kubernetes request binding an application to storage.</p>
-</dd>
-<dt><strong>RuntimeClass</strong></dt>
-<dd>
-<p>A Kubernetes object selecting a container runtime handler such as NVIDIA.</p>
-</dd>
-<dt><strong>Sanitized evidence</strong></dt>
-<dd>
-<p>A bounded result that proves selected facts while excluding secrets, identity,
-  addresses, raw logs, prompts, responses, and weights.</p>
-</dd>
-<dt><strong>ServiceMonitor</strong></dt>
-<dd>
-<p>A Prometheus Operator resource describing how Prometheus discovers a service target.</p>
-</dd>
-</dl>
+<p>This glossary defines key terms and acronyms used throughout the Edge Computing LLM platform documentation.</p>
+<h2 id="a-c">A-C<a class="headerlink" href="#a-c" title="Permanent link">&para;</a></h2>
+<p><strong>Air-gapped Environment</strong>
+A secure network environment completely disconnected from the public internet. The platform supports installation in air-gapped scenarios using pre-downloaded images.</p>
+<p><strong>Containerd</strong>
+An industry-standard container runtime. K3s uses containerd by default, which we configure to support the NVIDIA runtime wrapper.</p>
+<p><strong>CUDA</strong>
+Compute Unified Device Architecture. A parallel computing platform and API model created by NVIDIA, essential for running LLMs on GPUs.</p>
+<h2 id="d-g">D-G<a class="headerlink" href="#d-g" title="Permanent link">&para;</a></h2>
+<p><strong>DCGM (Data Center GPU Manager)</strong>
+A suite of tools for managing and monitoring NVIDIA GPUs. The <code>dcgm-exporter</code> exposes GPU metrics (temperature, utilization, VRAM usage) to Prometheus.</p>
+<p><strong>Edge Node</strong>
+A physical computer (often a small form factor server, workstation, or ruggedized device) located physically close to the data source or end user, rather than in a centralized cloud data center.</p>
+<p><strong>GGUF (GPT-Generated Unified Format)</strong>
+A binary file format used to store quantized LLM models. It allows models to be run efficiently on edge devices using CPU or GPU acceleration. It is the primary format used by Ollama.</p>
+<p><strong>GPU Operator</strong>
+A Kubernetes component developed by NVIDIA that automates the management of all NVIDIA software components needed to provision GPUs.</p>
+<h2 id="h-m">H-M<a class="headerlink" href="#h-m" title="Permanent link">&para;</a></h2>
+<p><strong>Helm</strong>
+A package manager for Kubernetes. The platform uses Helm charts internally to deploy complex applications like the observability stack.</p>
+<p><strong>Inference</strong>
+The process of running data through a trained machine learning model to make a prediction or generate text.</p>
+<p><strong>K3s</strong>
+A lightweight, fully compliant Kubernetes distribution built for IoT and Edge computing.</p>
+<p><strong>LLM (Large Language Model)</strong>
+A type of artificial intelligence model designed to understand and generate human language. Examples include Llama 3, Mistral, and Qwen.</p>
+<h2 id="n-q">N-Q<a class="headerlink" href="#n-q" title="Permanent link">&para;</a></h2>
+<p><strong>NetworkPolicy</strong>
+A Kubernetes resource that controls the traffic flow between pods, providing network isolation and security.</p>
+<p><strong>Ollama</strong>
+An open-source project that simplifies running LLMs locally. It serves as the core inference engine in our platform.</p>
+<p><strong>Open WebUI</strong>
+A user-friendly web interface for interacting with LLMs, similar to ChatGPT, that connects to the local Ollama backend.</p>
+<p><strong>Quantization</strong>
+A technique to reduce the precision of the numbers used to represent a model's weights (e.g., from 16-bit floats to 4-bit integers). This drastically reduces VRAM requirements with minimal loss in quality, crucial for edge computing.</p>
+<h2 id="r-z">R-Z<a class="headerlink" href="#r-z" title="Permanent link">&para;</a></h2>
+<p><strong>RBAC (Role-Based Access Control)</strong>
+A method of regulating access to computer or network resources based on the roles of individual users within an enterprise. In Kubernetes, it controls what service accounts can do.</p>
+<p><strong>Taint and Toleration</strong>
+Kubernetes concepts. A node is "tainted" to repel pods that do not have a matching "toleration". We use this to ensure only GPU-workloads run on GPU nodes if clustering multiple devices.</p>
+<p><strong>VRAM (Video Random Access Memory)</strong>
+The memory located on the graphics card. LLMs must be loaded into VRAM for fast inference. VRAM capacity is the primary constraint in edge LLM deployments.</p>
 
 
 

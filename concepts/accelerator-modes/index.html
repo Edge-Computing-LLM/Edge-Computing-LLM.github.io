@@ -937,10 +937,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#automatic-mode" class="md-nav__link">
+  <a href="#supported-modes-overview" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Automatic mode
+        Supported Modes Overview
       </span>
     </span>
   </a>
@@ -948,10 +948,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#nvidia-mode" class="md-nav__link">
+  <a href="#decision-flowchart" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        NVIDIA mode
+        Decision Flowchart
       </span>
     </span>
   </a>
@@ -959,10 +959,38 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#cpu-mode" class="md-nav__link">
+  <a href="#nvidia-mode-accelerator-nvidia" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        CPU mode
+        NVIDIA Mode (<code>--accelerator nvidia</code>)
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="NVIDIA Mode (--accelerator nvidia)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#verifying-nvidia-contracts" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Verifying NVIDIA Contracts
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#cpu-mode-accelerator-cpu" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        CPU Mode (<code>--accelerator cpu</code>)
       </span>
     </span>
   </a>
@@ -970,13 +998,30 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#mixed-cpugpu-offload" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Mixed CPU/GPU Offload
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Mixed CPU&#x2f;GPU Offload">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
   <a href="#vram-guardrails" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        VRAM guardrails
+        VRAM Guardrails
       </span>
     </span>
   </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
       
@@ -2171,10 +2216,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#automatic-mode" class="md-nav__link">
+  <a href="#supported-modes-overview" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Automatic mode
+        Supported Modes Overview
       </span>
     </span>
   </a>
@@ -2182,10 +2227,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#nvidia-mode" class="md-nav__link">
+  <a href="#decision-flowchart" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        NVIDIA mode
+        Decision Flowchart
       </span>
     </span>
   </a>
@@ -2193,10 +2238,38 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#cpu-mode" class="md-nav__link">
+  <a href="#nvidia-mode-accelerator-nvidia" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        CPU mode
+        NVIDIA Mode (<code>--accelerator nvidia</code>)
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="NVIDIA Mode (--accelerator nvidia)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#verifying-nvidia-contracts" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Verifying NVIDIA Contracts
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#cpu-mode-accelerator-cpu" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        CPU Mode (<code>--accelerator cpu</code>)
       </span>
     </span>
   </a>
@@ -2204,13 +2277,30 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#mixed-cpugpu-offload" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Mixed CPU/GPU Offload
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Mixed CPU&#x2f;GPU Offload">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
   <a href="#vram-guardrails" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        VRAM guardrails
+        VRAM Guardrails
       </span>
     </span>
   </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
       
@@ -2309,40 +2399,110 @@
 
 
 <h1 id="accelerator-modes">Accelerator modes<a class="headerlink" href="#accelerator-modes" title="Permanent link">&para;</a></h1>
-<p>The CLI and charts distinguish GPU-backed execution, automatic detection, and
-CPU fallback. Choose explicitly when repeatability matters.</p>
-<h2 id="automatic-mode">Automatic mode<a class="headerlink" href="#automatic-mode" title="Permanent link">&para;</a></h2>
-<p>Automatic detection is convenient for a known single-node host. It probes host
-and cluster capabilities, then selects a supported path. It does not guarantee
-that an interrupted first install left every runtime component healthy; run the
-doctor and inspect its decision before applying.</p>
-<h2 id="nvidia-mode">NVIDIA mode<a class="headerlink" href="#nvidia-mode" title="Permanent link">&para;</a></h2>
-<p>NVIDIA mode requires all of these contracts:</p>
-<ul>
-<li>host driver responds to <code>nvidia-smi</code>;</li>
-<li>k3s/containerd has an NVIDIA-capable runtime;</li>
-<li>a relevant RuntimeClass exists;</li>
-<li>the node advertises <code>nvidia.com/gpu</code>;</li>
-<li>GPU Operator components are Ready;</li>
-<li>the workload profile requests the intended runtime/resource behavior.</li>
-</ul>
-<h2 id="cpu-mode">CPU mode<a class="headerlink" href="#cpu-mode" title="Permanent link">&para;</a></h2>
-<p>CPU fallback avoids NVIDIA scheduling and sets Ollama to CPU execution. It is
-useful for functional validation or unsupported hardware, but latency and memory
-behavior differ. A passing CPU smoke test does not validate GPU integration.</p>
-<h2 id="vram-guardrails">VRAM guardrails<a class="headerlink" href="#vram-guardrails" title="Permanent link">&para;</a></h2>
-<p>Ollama's <code>num_gpu</code> controls a number of offloaded layers, not megabytes. To stay
-near a target:</p>
+<p>The CLI and Helm charts distinguish between GPU-backed execution, automatic detection, and CPU fallback. Understanding these modes is critical for ensuring reliable inference performance, optimal resource utilization, and successful workload scheduling.</p>
+<p>You can explicitly choose the execution mode using the CLI flag <code>--accelerator &lt;mode&gt;</code> when installing or upgrading. Choose explicitly when repeatability matters.</p>
+<h2 id="supported-modes-overview">Supported Modes Overview<a class="headerlink" href="#supported-modes-overview" title="Permanent link">&para;</a></h2>
+<p>The Edge LLM Stack supports three primary execution modes:</p>
 <ol>
-<li>unload other models;</li>
-<li>record idle GPU usage;</li>
-<li>select a small quantized model and low context/batch settings;</li>
-<li>start with a conservative layer count;</li>
-<li>load once and measure <code>nvidia-smi</code> plus <code>ollama ps</code>;</li>
-<li>reduce layers if total observed usage exceeds the operational guardrail.</li>
+<li><strong>Auto Mode (<code>--accelerator auto</code>)</strong>: The default behavior. Dynamically detects capabilities.</li>
+<li><strong>NVIDIA Mode (<code>--accelerator nvidia</code>)</strong>: Forces GPU scheduling and requires the NVIDIA stack.</li>
+<li><strong>CPU Mode (<code>--accelerator cpu</code>)</strong>: Bypasses GPU scheduling and relies entirely on system RAM and CPU.</li>
 </ol>
-<p>MIG is the mechanism for a true hardware partition on supported GPUs. Consumer
-GPUs without MIG cannot turn <code>num_gpu</code> into a strict VRAM cap.</p>
+<h2 id="decision-flowchart">Decision Flowchart<a class="headerlink" href="#decision-flowchart" title="Permanent link">&para;</a></h2>
+<p>The following diagram illustrates how the <code>auto</code> detection logic selects the final runtime mode.</p>
+<pre class="mermaid"><code>flowchart TD
+    Start[User runs edge-cli install]
+    Flag{Is --accelerator set?}
+
+    Flag -- "Yes (nvidia)" --&gt; CheckNVIDIA
+    Flag -- "Yes (cpu)" --&gt; SetCPU
+    Flag -- "Yes (auto) / Default" --&gt; ProbeHost
+
+    ProbeHost[Probe Host Capabilities] --&gt; CheckSMI{nvidia-smi works?}
+    CheckSMI -- No --&gt; SetCPU
+    CheckSMI -- Yes --&gt; CheckNode{Node advertises nvidia.com/gpu?}
+    CheckNode -- No --&gt; SetCPU
+    CheckNode -- Yes --&gt; CheckRuntime{nvidia RuntimeClass exists?}
+    CheckRuntime -- No --&gt; SetCPU
+    CheckRuntime -- Yes --&gt; SetNVIDIA
+
+    CheckNVIDIA[Verify NVIDIA Contracts] --&gt; ValidNVIDIA{Contracts valid?}
+    ValidNVIDIA -- Yes --&gt; SetNVIDIA
+    ValidNVIDIA -- No --&gt; Fail[Fail Installation]
+
+    SetNVIDIA[Deploy with NVIDIA RuntimeClass] --&gt; DeployGPU[Ollama Pod scheduled with GPU limits]
+    SetCPU[Deploy with default RuntimeClass] --&gt; DeployCPU[Ollama Pod scheduled on CPU only]</code></pre>
+<blockquote>
+<p>[!NOTE]
+The <code>auto</code> mode is convenient for a known single-node host. It probes host and cluster capabilities, then selects a supported path. It does not guarantee that an interrupted first install left every runtime component healthy. Run <code>edge-cli doctor</code> and inspect its decision before applying.</p>
+</blockquote>
+<h2 id="nvidia-mode-accelerator-nvidia">NVIDIA Mode (<code>--accelerator nvidia</code>)<a class="headerlink" href="#nvidia-mode-accelerator-nvidia" title="Permanent link">&para;</a></h2>
+<p>NVIDIA mode is the recommended path for production-like performance. It requires all of the following contracts to be satisfied:</p>
+<ol>
+<li><strong>Host Driver</strong>: The host driver responds successfully to <code>nvidia-smi</code>.</li>
+<li><strong>Container Runtime</strong>: k3s and containerd have an NVIDIA-capable runtime configured (e.g., <code>nvidia-container-runtime</code>).</li>
+<li><strong>RuntimeClass</strong>: A relevant <code>RuntimeClass</code> resource named <code>nvidia</code> exists in the cluster.</li>
+<li><strong>Node Capacity</strong>: The node actively advertises <code>nvidia.com/gpu</code> capacity.</li>
+<li><strong>Operator Readiness</strong>: GPU Operator components in the <code>gpu-operator</code> namespace are in a <code>Ready</code> state.</li>
+<li><strong>Workload Profile</strong>: The <code>llm-observability-stack</code> Helm values request the intended runtime and resource behavior.</li>
+</ol>
+<h3 id="verifying-nvidia-contracts">Verifying NVIDIA Contracts<a class="headerlink" href="#verifying-nvidia-contracts" title="Permanent link">&para;</a></h3>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="c1"># 1. Check host driver</span>
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>nvidia-smi
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>
+</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="c1"># Expected output should show driver version and CUDA version:</span>
+</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a><span class="c1"># +-----------------------------------------------------------------------------------------+</span>
+</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a><span class="c1"># | NVIDIA-SMI 535.104.05             Driver Version: 535.104.05   CUDA Version: 12.2     |</span>
+</span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a><span class="c1"># |-----------------------------------------+------------------------+----------------------+</span>
+</span><span id="__span-0-8"><a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a>
+</span><span id="__span-0-9"><a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a><span class="c1"># 2. Check Node Capacity</span>
+</span><span id="__span-0-10"><a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a>kubectl<span class="w"> </span>get<span class="w"> </span>nodes<span class="w"> </span>-o<span class="w"> </span><span class="nv">jsonpath</span><span class="o">=</span><span class="s1">&#39;{.items[*].status.allocatable}&#39;</span><span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-o<span class="w"> </span><span class="s1">&#39;nvidia.com/gpu&#39;</span>
+</span><span id="__span-0-11"><a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a>
+</span><span id="__span-0-12"><a id="__codelineno-0-12" name="__codelineno-0-12" href="#__codelineno-0-12"></a><span class="c1"># Expected output:</span>
+</span><span id="__span-0-13"><a id="__codelineno-0-13" name="__codelineno-0-13" href="#__codelineno-0-13"></a><span class="c1"># nvidia.com/gpu</span>
+</span><span id="__span-0-14"><a id="__codelineno-0-14" name="__codelineno-0-14" href="#__codelineno-0-14"></a>
+</span><span id="__span-0-15"><a id="__codelineno-0-15" name="__codelineno-0-15" href="#__codelineno-0-15"></a><span class="c1"># 3. Check RuntimeClass</span>
+</span><span id="__span-0-16"><a id="__codelineno-0-16" name="__codelineno-0-16" href="#__codelineno-0-16"></a>kubectl<span class="w"> </span>get<span class="w"> </span>runtimeclass<span class="w"> </span>nvidia
+</span><span id="__span-0-17"><a id="__codelineno-0-17" name="__codelineno-0-17" href="#__codelineno-0-17"></a>
+</span><span id="__span-0-18"><a id="__codelineno-0-18" name="__codelineno-0-18" href="#__codelineno-0-18"></a><span class="c1"># Expected output:</span>
+</span><span id="__span-0-19"><a id="__codelineno-0-19" name="__codelineno-0-19" href="#__codelineno-0-19"></a><span class="c1"># NAME     HANDLER   AGE</span>
+</span><span id="__span-0-20"><a id="__codelineno-0-20" name="__codelineno-0-20" href="#__codelineno-0-20"></a><span class="c1"># nvidia   nvidia    5d</span>
+</span></code></pre></div>
+<blockquote>
+<p>[!IMPORTANT]
+If any of these contracts fail when <code>--accelerator nvidia</code> is explicitly passed, the installation will abort.</p>
+</blockquote>
+<h2 id="cpu-mode-accelerator-cpu">CPU Mode (<code>--accelerator cpu</code>)<a class="headerlink" href="#cpu-mode-accelerator-cpu" title="Permanent link">&para;</a></h2>
+<p>CPU fallback avoids NVIDIA scheduling and sets Ollama to CPU execution. It is useful for:
+- Functional validation of the application stack.
+- Environments with unsupported or broken hardware.
+- CI/CD pipelines without physical GPUs.</p>
+<blockquote>
+<p>[!WARNING]
+Latency and memory behavior differ drastically in CPU mode. A passing CPU smoke test validates API integration and chart rendering, but it does <strong>not</strong> validate GPU integration, VRAM limits, or realistic inference latency.</p>
+</blockquote>
+<h2 id="mixed-cpugpu-offload">Mixed CPU/GPU Offload<a class="headerlink" href="#mixed-cpugpu-offload" title="Permanent link">&para;</a></h2>
+<p>Ollama supports mixed execution. When running in NVIDIA mode, models that are too large to fit entirely in GPU VRAM will overflow to system RAM. </p>
+<p>This is controlled by the <code>num_gpu</code> parameter, which determines the number of model layers offloaded to the GPU.</p>
+<ul>
+<li><strong><code>num_gpu = 0</code></strong>: Pure CPU execution (effectively CPU mode).</li>
+<li><strong><code>num_gpu = N</code></strong>: N layers are processed on the GPU, the rest on the CPU.</li>
+<li><strong><code>num_gpu = -1</code> (or max)</strong>: All layers are offloaded to the GPU (fails if VRAM is insufficient).</li>
+</ul>
+<h3 id="vram-guardrails">VRAM Guardrails<a class="headerlink" href="#vram-guardrails" title="Permanent link">&para;</a></h3>
+<p>Ollama's <code>num_gpu</code> controls a number of offloaded layers, not explicit megabytes. To stay near a specific target (especially on smaller Edge devices):</p>
+<ol>
+<li><strong>Unload other models</strong>: Ensure the GPU memory is clear.</li>
+<li><strong>Record idle GPU usage</strong>: Run <code>nvidia-smi</code> to see baseline usage (e.g., display servers).</li>
+<li><strong>Select a quantized model</strong>: Choose a small quantized GGUF model and use low context/batch settings.</li>
+<li><strong>Start conservative</strong>: Start with a conservative layer count in your <code>Modelfile</code> or API request.</li>
+<li><strong>Measure</strong>: Load the model once and measure using both <code>nvidia-smi</code> and <code>ollama ps</code>.</li>
+<li><strong>Adjust</strong>: Reduce layers if total observed usage exceeds the operational guardrail.</li>
+</ol>
+<blockquote>
+<p>[!TIP]
+MIG (Multi-Instance GPU) is the mechanism for a true hardware partition on supported enterprise GPUs. Consumer GPUs (like RTX series) without MIG cannot turn <code>num_gpu</code> into a strict hard VRAM cap, so leave headroom for driver spikes.</p>
+</blockquote>
 
 
 

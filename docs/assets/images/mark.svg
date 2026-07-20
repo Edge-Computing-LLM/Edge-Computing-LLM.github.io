@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
-  <title id="title">Edge Computing LLM</title>
-  <desc id="desc">A connected edge node surrounding a GPU core</desc>
-  <defs><linearGradient id="g" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#7c3aed"/><stop offset="1" stop-color="#06b6d4"/></linearGradient></defs>
-  <rect width="128" height="128" rx="28" fill="#111827"/>
-  <path d="M25 35h22M81 35h22M25 93h22M81 93h22M35 25v22M93 25v22M35 81v22M93 81v22" stroke="#67e8f9" stroke-width="7" stroke-linecap="round"/>
-  <rect x="40" y="40" width="48" height="48" rx="10" fill="url(#g)" stroke="#fff" stroke-width="4"/>
-  <path d="M53 67l8 8 15-23" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
-</svg>

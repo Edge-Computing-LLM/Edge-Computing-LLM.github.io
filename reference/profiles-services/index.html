@@ -29,7 +29,7 @@
     
     
       
-        <title>Profiles and services - Edge Computing LLM</title>
+        <title>Profiles and Service Catalog - Edge Computing LLM</title>
       
     
     
@@ -87,7 +87,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#profiles-and-services" class="md-skip">
+        <a href="#profiles-and-service-catalog" class="md-skip">
           Skip to content
         </a>
       
@@ -122,7 +122,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Profiles and services
+              Profiles and Service Catalog
             
           </span>
         </div>
@@ -1964,32 +1964,110 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#values-profiles" class="md-nav__link">
+  <a href="#configuration-profiles" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Values profiles
+        Configuration Profiles
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Configuration Profiles">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-lite-profile" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        1. Lite Profile
       </span>
     </span>
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
-  <a href="#service-roles" class="md-nav__link">
+        
+          <li class="md-nav__item">
+  <a href="#2-standard-profile" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Service roles
+        2. Standard Profile
       </span>
     </span>
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
-  <a href="#storage" class="md-nav__link">
+        
+          <li class="md-nav__item">
+  <a href="#3-heavy-profile" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Storage
+        3. Heavy Profile
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#service-catalog" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Service Catalog
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Service Catalog">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#namespace-gpu-operator" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Namespace: <code>gpu-operator</code>
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#namespace-llm-observability" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Namespace: <code>llm-observability</code>
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#namespace-default-or-app" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Namespace: <code>default</code> (or <code>app</code>)
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#helm-values-and-composition" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Helm Values and Composition
       </span>
     </span>
   </a>
@@ -2160,32 +2238,110 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#values-profiles" class="md-nav__link">
+  <a href="#configuration-profiles" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Values profiles
+        Configuration Profiles
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Configuration Profiles">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-lite-profile" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        1. Lite Profile
       </span>
     </span>
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
-  <a href="#service-roles" class="md-nav__link">
+        
+          <li class="md-nav__item">
+  <a href="#2-standard-profile" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Service roles
+        2. Standard Profile
       </span>
     </span>
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
-  <a href="#storage" class="md-nav__link">
+        
+          <li class="md-nav__item">
+  <a href="#3-heavy-profile" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Storage
+        3. Heavy Profile
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#service-catalog" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Service Catalog
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Service Catalog">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#namespace-gpu-operator" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Namespace: <code>gpu-operator</code>
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#namespace-llm-observability" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Namespace: <code>llm-observability</code>
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#namespace-default-or-app" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Namespace: <code>default</code> (or <code>app</code>)
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#helm-values-and-composition" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Helm Values and Composition
       </span>
     </span>
   </a>
@@ -2288,119 +2444,125 @@
   
 
 
-<h1 id="profiles-and-services">Profiles and services<a class="headerlink" href="#profiles-and-services" title="Permanent link">&para;</a></h1>
-<h2 id="values-profiles">Values profiles<a class="headerlink" href="#values-profiles" title="Permanent link">&para;</a></h2>
+<h1 id="profiles-and-service-catalog">Profiles and Service Catalog<a class="headerlink" href="#profiles-and-service-catalog" title="Permanent link">&para;</a></h1>
+<p>This document details the configuration profiles and the comprehensive catalog of services deployed in the Edge Computing LLM platform.</p>
+<h2 id="configuration-profiles">Configuration Profiles<a class="headerlink" href="#configuration-profiles" title="Permanent link">&para;</a></h2>
+<p>The platform supports three primary profiles to accommodate different edge hardware capabilities.</p>
+<h3 id="1-lite-profile">1. Lite Profile<a class="headerlink" href="#1-lite-profile" title="Permanent link">&para;</a></h3>
+<p>Designed for edge nodes with limited VRAM (4GB - 8GB).
+- <strong>Target Hardware:</strong> Jetson Orin Nano, low-end consumer GPUs.
+- <strong>Models:</strong> Quantized small models (e.g., Qwen 1.5B, Phi-3 Mini).
+- <strong>Features:</strong> Minimal observability, no heavy metric scraping.</p>
+<h3 id="2-standard-profile">2. Standard Profile<a class="headerlink" href="#2-standard-profile" title="Permanent link">&para;</a></h3>
+<p>Designed for typical edge servers and workstations (12GB - 24GB VRAM).
+- <strong>Target Hardware:</strong> RTX 3060/4070, A2 Tensor Core GPU.
+- <strong>Models:</strong> Mid-size models (e.g., Llama 3 8B, Mistral 7B).
+- <strong>Features:</strong> Full observability stack (Prometheus + Grafana), Open WebUI enabled.</p>
+<h3 id="3-heavy-profile">3. Heavy Profile<a class="headerlink" href="#3-heavy-profile" title="Permanent link">&para;</a></h3>
+<p>Designed for powerful edge clusters (24GB+ VRAM).
+- <strong>Target Hardware:</strong> RTX 3090/4090, A100.
+- <strong>Models:</strong> Large models or multiple concurrent smaller models (e.g., Mixtral 8x7B, Llama 3 70B Quantized).
+- <strong>Features:</strong> High-frequency metrics scraping, advanced log aggregation, High Availability (HA) web interfaces.</p>
+<hr />
+<h2 id="service-catalog">Service Catalog<a class="headerlink" href="#service-catalog" title="Permanent link">&para;</a></h2>
+<h3 id="namespace-gpu-operator">Namespace: <code>gpu-operator</code><a class="headerlink" href="#namespace-gpu-operator" title="Permanent link">&para;</a></h3>
+<p>Manages the NVIDIA hardware integration.</p>
 <table>
 <thead>
 <tr>
-<th>File</th>
-<th>Intent</th>
+<th>Service / Component</th>
+<th>Type</th>
+<th>Description</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><code>values.yaml</code></td>
-<td>chart defaults; not necessarily a complete local deployment</td>
+<td><code>nvidia-device-plugin</code></td>
+<td>DaemonSet</td>
+<td>Exposes GPU resources (<code>nvidia.com/gpu</code>) to the kubelet.</td>
 </tr>
 <tr>
-<td><code>values.geforce-940m-k3s.yaml</code></td>
-<td>conservative NVIDIA edge hardware profile</td>
+<td><code>nvidia-dcgm-exporter</code></td>
+<td>DaemonSet</td>
+<td>Collects and exposes GPU telemetry metrics. Port: <code>9400</code></td>
 </tr>
 <tr>
-<td><code>values.gemma-3-1b-geforce-940m-k3s.yaml</code></td>
-<td>Gemma model overlay</td>
-</tr>
-<tr>
-<td><code>values.llama3.2-1b-geforce-940m-k3s.yaml</code></td>
-<td>Llama 3.2 model overlay</td>
-</tr>
-<tr>
-<td><code>values.cpu-k3s.yaml</code></td>
-<td>CPU-only fallback</td>
-</tr>
-<tr>
-<td><code>values.local-k3s.example.yaml</code></td>
-<td>example site-local composition</td>
-</tr>
-<tr>
-<td><code>values.validation-k3s.yaml</code></td>
-<td>validation-oriented profile</td>
-</tr>
-<tr>
-<td><code>values.enterprise-pilot-k3s.yaml</code></td>
-<td>broader pilot composition requiring hardening</td>
-</tr>
-<tr>
-<td><code>values.full-stack-nvidia.example.yaml</code></td>
-<td>full NVIDIA example, not low-resource default</td>
+<td><code>gpu-feature-discovery</code></td>
+<td>DaemonSet</td>
+<td>Labels nodes with GPU capabilities (memory, architecture).</td>
 </tr>
 </tbody>
 </table>
-<p>Qwen profile artifacts and the current complete list live in the
-<a href="https://github.com/Edge-Computing-LLM/llm-observability-stack">stack repository</a>.</p>
-<h2 id="service-roles">Service roles<a class="headerlink" href="#service-roles" title="Permanent link">&para;</a></h2>
+<h3 id="namespace-llm-observability">Namespace: <code>llm-observability</code><a class="headerlink" href="#namespace-llm-observability" title="Permanent link">&para;</a></h3>
+<p>Houses the core inference engine and monitoring tools.</p>
 <table>
 <thead>
 <tr>
-<th>Component</th>
-<th>Purpose</th>
-<th>Default access</th>
+<th>Service</th>
+<th>Type</th>
+<th>Internal Port</th>
+<th>Description</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Ollama</td>
-<td>model registry and inference API</td>
-<td>internal ClusterIP; port-forward 11434</td>
+<td><code>ollama</code></td>
+<td>ClusterIP</td>
+<td><code>11434</code></td>
+<td>The core LLM inference engine.</td>
 </tr>
 <tr>
-<td>Open WebUI</td>
-<td>browser chat interface</td>
-<td>internal ClusterIP; local port-forward</td>
+<td><code>prometheus</code></td>
+<td>ClusterIP</td>
+<td><code>9090</code></td>
+<td>Time-series database for metrics collection.</td>
 </tr>
 <tr>
-<td>Prometheus</td>
-<td>metric storage/query and rules</td>
-<td>internal ClusterIP; port-forward 9090</td>
+<td><code>grafana</code></td>
+<td>ClusterIP</td>
+<td><code>80</code></td>
+<td>Visualization dashboards for GPU and LLM metrics.</td>
 </tr>
 <tr>
-<td>Grafana</td>
-<td>dashboards</td>
-<td>internal ClusterIP; port-forward 3000</td>
-</tr>
-<tr>
-<td>OpenTelemetry Collector</td>
-<td>telemetry receive/process/export</td>
-<td>internal endpoints</td>
-</tr>
-<tr>
-<td>Redis</td>
-<td>optional application state/cache</td>
-<td>internal only</td>
-</tr>
-<tr>
-<td>kube-state-metrics</td>
-<td>Kubernetes object state metrics</td>
-<td>Prometheus scrape</td>
-</tr>
-<tr>
-<td>node-exporter</td>
-<td>host metrics</td>
-<td>Prometheus scrape</td>
-</tr>
-<tr>
-<td>DCGM exporter</td>
-<td>NVIDIA GPU metrics</td>
-<td>Prometheus scrape</td>
+<td><code>kube-state-metrics</code></td>
+<td>ClusterIP</td>
+<td><code>8080</code></td>
+<td>Exposes cluster-level object metrics.</td>
 </tr>
 </tbody>
 </table>
-<p>Discover actual names and ports with <code>kubectl get services</code> because chart
-dependency naming can change between versions.</p>
-<h2 id="storage">Storage<a class="headerlink" href="#storage" title="Permanent link">&para;</a></h2>
-<p>The validated local profile used persistent claims for Ollama and Open WebUI on
-k3s local-path storage. Capacity and reclaim behavior are deployment inputs;
-inspect the live objects before backup or deletion.</p>
+<h3 id="namespace-default-or-app">Namespace: <code>default</code> (or <code>app</code>)<a class="headerlink" href="#namespace-default-or-app" title="Permanent link">&para;</a></h3>
+<p>Houses the user-facing applications.</p>
+<table>
+<thead>
+<tr>
+<th>Service</th>
+<th>Type</th>
+<th>Internal Port</th>
+<th>External Port (NodePort/Ingress)</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>open-webui</code></td>
+<td>NodePort</td>
+<td><code>8080</code></td>
+<td><code>30080</code></td>
+<td>The primary web interface for interacting with models.</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="helm-values-and-composition">Helm Values and Composition<a class="headerlink" href="#helm-values-and-composition" title="Permanent link">&para;</a></h2>
+<p>The deployment relies on Helm values overlays to compose the final state based on the profile.</p>
+<ul>
+<li><strong>Base Values:</strong> Located in <code>charts/base-values.yaml</code>. Contains common configurations.</li>
+<li><strong>Profile Overlays:</strong> Located in <code>charts/profiles/&lt;profile&gt;.yaml</code>. Overrides resources, model lists, and replicas.</li>
+</ul>
+<p>Example of Profile Composition:
+<code>helm upgrade --install ollama ./ollama-chart -f base-values.yaml -f profiles/standard.yaml</code></p>
+<p>This composition is handled automatically by the <code>edge-cli apply</code> command.</p>
 
 
 

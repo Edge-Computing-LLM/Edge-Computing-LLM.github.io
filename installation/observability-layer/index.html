@@ -29,7 +29,7 @@
     
     
       
-        <title>LLM and observability layer - Edge Computing LLM</title>
+        <title>Observability and Application Layer Installation - Edge Computing LLM</title>
       
     
     
@@ -87,7 +87,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#llm-and-observability-layer" class="md-skip">
+        <a href="#observability-and-application-layer-installation" class="md-skip">
           Skip to content
         </a>
       
@@ -122,7 +122,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              LLM and observability layer
+              Observability and Application Layer Installation
             
           </span>
         </div>
@@ -1087,10 +1087,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#build-dependencies-and-validate" class="md-nav__link">
+  <a href="#1-stack-components" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Build dependencies and validate
+        1. Stack Components
       </span>
     </span>
   </a>
@@ -1098,10 +1098,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#install-a-profile" class="md-nav__link">
+  <a href="#2-helm-dependency-build-process" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Install a profile
+        2. Helm Dependency Build Process
       </span>
     </span>
   </a>
@@ -1109,10 +1109,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#rollout-gates" class="md-nav__link">
+  <a href="#3-profile-selection-and-values-composition" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Rollout gates
+        3. Profile Selection and Values Composition
       </span>
     </span>
   </a>
@@ -1120,10 +1120,88 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#values-composition" class="md-nav__link">
+  <a href="#4-deployment-commands" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Values composition
+        4. Deployment Commands
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="4. Deployment Commands">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#using-edge-cli-recommended" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Using edge-cli (Recommended)
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#using-helm-directly" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Using Helm Directly
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-rollout-verification" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        5. Rollout Verification
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="5. Rollout Verification">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#verifying-services" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Verifying Services
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-servicemonitor-and-metrics-verification" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        6. ServiceMonitor and Metrics Verification
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-configuration-flow" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        7. Configuration Flow
       </span>
     </span>
   </a>
@@ -2171,10 +2249,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#build-dependencies-and-validate" class="md-nav__link">
+  <a href="#1-stack-components" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Build dependencies and validate
+        1. Stack Components
       </span>
     </span>
   </a>
@@ -2182,10 +2260,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#install-a-profile" class="md-nav__link">
+  <a href="#2-helm-dependency-build-process" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Install a profile
+        2. Helm Dependency Build Process
       </span>
     </span>
   </a>
@@ -2193,10 +2271,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#rollout-gates" class="md-nav__link">
+  <a href="#3-profile-selection-and-values-composition" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Rollout gates
+        3. Profile Selection and Values Composition
       </span>
     </span>
   </a>
@@ -2204,10 +2282,88 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#values-composition" class="md-nav__link">
+  <a href="#4-deployment-commands" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Values composition
+        4. Deployment Commands
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="4. Deployment Commands">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#using-edge-cli-recommended" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Using edge-cli (Recommended)
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#using-helm-directly" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Using Helm Directly
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-rollout-verification" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        5. Rollout Verification
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="5. Rollout Verification">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#verifying-services" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Verifying Services
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-servicemonitor-and-metrics-verification" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        6. ServiceMonitor and Metrics Verification
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-configuration-flow" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        7. Configuration Flow
       </span>
     </span>
   </a>
@@ -2310,55 +2466,91 @@
   
 
 
-<h1 id="llm-and-observability-layer">LLM and observability layer<a class="headerlink" href="#llm-and-observability-layer" title="Permanent link">&para;</a></h1>
-<p>Layer 2 deploys inference, UI, metrics, traces, exporters, and dashboards after
-the accelerator substrate is healthy.</p>
-<h2 id="build-dependencies-and-validate">Build dependencies and validate<a class="headerlink" href="#build-dependencies-and-validate" title="Permanent link">&para;</a></h2>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nb">cd</span><span class="w"> </span><span class="s2">&quot;</span><span class="nv">$EDGE_WORKSPACE</span><span class="s2">/llm-observability-stack&quot;</span>
-</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>helm<span class="w"> </span>dependency<span class="w"> </span>build<span class="w"> </span>charts/kube-prometheus-stack
-</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>helm<span class="w"> </span>dependency<span class="w"> </span>build<span class="w"> </span>.
-</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>helm<span class="w"> </span>lint<span class="w"> </span>.
-</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>helm<span class="w"> </span>template<span class="w"> </span>llm-observability-stack<span class="w"> </span>.<span class="w"> </span><span class="se">\</span>
-</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a><span class="w">  </span>--namespace<span class="w"> </span>llm-observability<span class="w"> </span><span class="se">\</span>
-</span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a><span class="w">  </span>-f<span class="w"> </span>values.geforce-940m-k3s.yaml<span class="w"> </span>&gt;<span class="w"> </span>/tmp/edge-rendered.yaml
+<h1 id="observability-and-application-layer-installation">Observability and Application Layer Installation<a class="headerlink" href="#observability-and-application-layer-installation" title="Permanent link">&para;</a></h1>
+<p>This guide covers deploying the core application stack, which includes Ollama, Open WebUI, and a comprehensive observability suite (Prometheus, Grafana, OpenTelemetry).</p>
+<h2 id="1-stack-components">1. Stack Components<a class="headerlink" href="#1-stack-components" title="Permanent link">&para;</a></h2>
+<p>The <code>llm-observability-stack</code> helm chart manages:
+- <strong>Ollama</strong>: The LLM inference engine.
+- <strong>Open WebUI</strong>: A ChatGPT-like web interface for interacting with models.
+- <strong>OpenTelemetry Collector</strong>: Ingests traces and metrics.
+- <strong>Prometheus Ecosystem</strong>: Prometheus, Alertmanager, Node Exporter, Kube State Metrics.
+- <strong>Grafana</strong>: Visualization dashboards for GPU and LLM metrics.</p>
+<h2 id="2-helm-dependency-build-process">2. Helm Dependency Build Process<a class="headerlink" href="#2-helm-dependency-build-process" title="Permanent link">&para;</a></h2>
+<p>Our stack uses a master Helm chart (<code>llm-observability-stack</code>) that depends on several sub-charts. Before deploying, you must build these dependencies.</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nb">cd</span><span class="w"> </span>/media/waqasm86/External1/Waqas-Projects/Project-Linux-Kubernetes-Nvidia/Project-Edge-Computing-LLM/edge-llm-tests/deploy/helm/llm-observability-stack
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>helm<span class="w"> </span>dependency<span class="w"> </span>build
 </span></code></pre></div>
-<p>Inspect the render for unexpected node selectors, host paths, service types, and
-secrets. Remove the temporary file after review if it contains private values.</p>
-<h2 id="install-a-profile">Install a profile<a class="headerlink" href="#install-a-profile" title="Permanent link">&para;</a></h2>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>helm<span class="w"> </span>upgrade<span class="w"> </span>--install<span class="w"> </span>llm-observability-stack<span class="w"> </span>.<span class="w"> </span><span class="se">\</span>
-</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="w">  </span>--namespace<span class="w"> </span>llm-observability<span class="w"> </span><span class="se">\</span>
-</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a><span class="w">  </span>--create-namespace<span class="w"> </span><span class="se">\</span>
-</span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a><span class="w">  </span>-f<span class="w"> </span>values.geforce-940m-k3s.yaml
+<p><strong>Expected Output:</strong>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>Hang tight while we grab the latest from your chart repositories...
+</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>...Successfully got an update from the &quot;prometheus-community&quot; chart repository
+</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a>Update Complete. ⎈Happy Helming!⎈
+</span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a>Saving 4 charts
+</span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a>Downloading kube-prometheus-stack from repo https://prometheus-community.github.io/helm-charts
+</span><span id="__span-1-6"><a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a>...
+</span></code></pre></div></p>
+<h2 id="3-profile-selection-and-values-composition">3. Profile Selection and Values Composition<a class="headerlink" href="#3-profile-selection-and-values-composition" title="Permanent link">&para;</a></h2>
+<p>The platform supports different operational modes defined via Helm values files:
+- <code>values.yaml</code>: Base configuration.
+- <code>profiles/gpu.yaml</code>: Overrides for GPU deployments (e.g., sets <code>nvidia.com/gpu: 1</code> requests, configures RuntimeClass).
+- <code>profiles/cpu.yaml</code>: Overrides for CPU-only deployments (removes GPU limits, adjusts threading).</p>
+<p>When deploying, Helm overlays these files in order.</p>
+<h2 id="4-deployment-commands">4. Deployment Commands<a class="headerlink" href="#4-deployment-commands" title="Permanent link">&para;</a></h2>
+<p>We deploy the stack into the <code>llm-observability</code> namespace.</p>
+<h3 id="using-edge-cli-recommended">Using edge-cli (Recommended)<a class="headerlink" href="#using-edge-cli-recommended" title="Permanent link">&para;</a></h3>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="nb">cd</span><span class="w"> </span>/media/waqasm86/External1/Waqas-Projects/Project-Linux-Kubernetes-Nvidia/Project-Edge-Computing-LLM/edge-cli
+</span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>go<span class="w"> </span>run<span class="w"> </span>main.go<span class="w"> </span>install<span class="w"> </span>--profile<span class="w"> </span>gpu
 </span></code></pre></div>
-<p>Model-specific overlays are applied after the hardware profile:</p>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>helm<span class="w"> </span>upgrade<span class="w"> </span>--install<span class="w"> </span>llm-observability-stack<span class="w"> </span>.<span class="w"> </span><span class="se">\</span>
-</span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a><span class="w">  </span>--namespace<span class="w"> </span>llm-observability<span class="w"> </span><span class="se">\</span>
-</span><span id="__span-2-3"><a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a><span class="w">  </span>--create-namespace<span class="w"> </span><span class="se">\</span>
-</span><span id="__span-2-4"><a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a><span class="w">  </span>-f<span class="w"> </span>values.geforce-940m-k3s.yaml<span class="w"> </span><span class="se">\</span>
-</span><span id="__span-2-5"><a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a><span class="w">  </span>-f<span class="w"> </span>values.gemma-3-1b-geforce-940m-k3s.yaml
+<h3 id="using-helm-directly">Using Helm Directly<a class="headerlink" href="#using-helm-directly" title="Permanent link">&para;</a></h3>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>kubectl<span class="w"> </span>create<span class="w"> </span>namespace<span class="w"> </span>llm-observability
+</span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a>
+</span><span id="__span-3-3"><a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a>helm<span class="w"> </span>upgrade<span class="w"> </span>--install<span class="w"> </span>llm-stack<span class="w"> </span>./deploy/helm/llm-observability-stack<span class="w"> </span><span class="se">\</span>
+</span><span id="__span-3-4"><a id="__codelineno-3-4" name="__codelineno-3-4" href="#__codelineno-3-4"></a><span class="w">  </span>--namespace<span class="w"> </span>llm-observability<span class="w"> </span><span class="se">\</span>
+</span><span id="__span-3-5"><a id="__codelineno-3-5" name="__codelineno-3-5" href="#__codelineno-3-5"></a><span class="w">  </span>-f<span class="w"> </span>./deploy/helm/llm-observability-stack/values.yaml<span class="w"> </span><span class="se">\</span>
+</span><span id="__span-3-6"><a id="__codelineno-3-6" name="__codelineno-3-6" href="#__codelineno-3-6"></a><span class="w">  </span>-f<span class="w"> </span>./deploy/helm/llm-observability-stack/profiles/gpu.yaml
 </span></code></pre></div>
-<p>Later files override earlier files. Keep secrets in a separate untracked values
-file or Kubernetes Secret, never in a committed overlay.</p>
-<h2 id="rollout-gates">Rollout gates<a class="headerlink" href="#rollout-gates" title="Permanent link">&para;</a></h2>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>helm<span class="w"> </span>status<span class="w"> </span>llm-observability-stack<span class="w"> </span>-n<span class="w"> </span>llm-observability
-</span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a>kubectl<span class="w"> </span>get<span class="w"> </span>pods<span class="w"> </span>-n<span class="w"> </span>llm-observability
-</span><span id="__span-3-3"><a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a>kubectl<span class="w"> </span>get<span class="w"> </span>services<span class="w"> </span>-n<span class="w"> </span>llm-observability
-</span><span id="__span-3-4"><a id="__codelineno-3-4" name="__codelineno-3-4" href="#__codelineno-3-4"></a>kubectl<span class="w"> </span>get<span class="w"> </span>pvc<span class="w"> </span>-n<span class="w"> </span>llm-observability
-</span><span id="__span-3-5"><a id="__codelineno-3-5" name="__codelineno-3-5" href="#__codelineno-3-5"></a>kubectl<span class="w"> </span>get<span class="w"> </span>prometheus,servicemonitor,prometheusrule<span class="w"> </span>-n<span class="w"> </span>llm-observability
-</span><span id="__span-3-6"><a id="__codelineno-3-6" name="__codelineno-3-6" href="#__codelineno-3-6"></a>kubectl<span class="w"> </span>get<span class="w"> </span>events<span class="w"> </span>-n<span class="w"> </span>llm-observability<span class="w"> </span>--sort-by<span class="o">=</span><span class="s1">&#39;.lastTimestamp&#39;</span>
+<h2 id="5-rollout-verification">5. Rollout Verification<a class="headerlink" href="#5-rollout-verification" title="Permanent link">&para;</a></h2>
+<p>After deploying, verify the pods are running. Initializing Ollama and Open WebUI may take a few minutes as container images are pulled.</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a>kubectl<span class="w"> </span>get<span class="w"> </span>pods<span class="w"> </span>-n<span class="w"> </span>llm-observability
 </span></code></pre></div>
-<p>Do not treat <code>Running</code> as sufficient. Multi-container pods must show all
-containers Ready, PVCs must be Bound, and metrics targets must be healthy.</p>
-<h2 id="values-composition">Values composition<a class="headerlink" href="#values-composition" title="Permanent link">&para;</a></h2>
-<p>Use this order:</p>
-<ol>
-<li>root defaults;</li>
-<li>environment/hardware profile;</li>
-<li>model profile;</li>
-<li>untracked site-local security and storage values.</li>
-</ol>
-<p>Capture <code>helm get values --all</code> privately after a successful deployment so an
-operator can explain the effective state.</p>
+<p><strong>Expected Output:</strong>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a>NAME                                                        READY   STATUS    RESTARTS   AGE
+</span><span id="__span-5-2"><a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a>llm-stack-grafana-7b89f89b5c-k2p8x                          2/2     Running   0          5m
+</span><span id="__span-5-3"><a id="__codelineno-5-3" name="__codelineno-5-3" href="#__codelineno-5-3"></a>llm-stack-kube-prometheus-operator-5d4b8f5d5-9m2p4          1/1     Running   0          5m
+</span><span id="__span-5-4"><a id="__codelineno-5-4" name="__codelineno-5-4" href="#__codelineno-5-4"></a>llm-stack-kube-state-metrics-845b4c9794-x6v2m               1/1     Running   0          5m
+</span><span id="__span-5-5"><a id="__codelineno-5-5" name="__codelineno-5-5" href="#__codelineno-5-5"></a>llm-stack-open-webui-6b586d6d87-j4h9s                       1/1     Running   0          5m
+</span><span id="__span-5-6"><a id="__codelineno-5-6" name="__codelineno-5-6" href="#__codelineno-5-6"></a>llm-stack-opentelemetry-collector-0                         1/1     Running   0          5m
+</span><span id="__span-5-7"><a id="__codelineno-5-7" name="__codelineno-5-7" href="#__codelineno-5-7"></a>llm-stack-prometheus-node-exporter-4x2s9                    1/1     Running   0          5m
+</span><span id="__span-5-8"><a id="__codelineno-5-8" name="__codelineno-5-8" href="#__codelineno-5-8"></a>ollama-0                                                    1/1     Running   0          5m
+</span><span id="__span-5-9"><a id="__codelineno-5-9" name="__codelineno-5-9" href="#__codelineno-5-9"></a>alertmanager-llm-stack-kube-prometheus-alertmanager-0       2/2     Running   0          4m
+</span><span id="__span-5-10"><a id="__codelineno-5-10" name="__codelineno-5-10" href="#__codelineno-5-10"></a>prometheus-llm-stack-kube-prometheus-prometheus-0           2/2     Running   0          4m
+</span></code></pre></div></p>
+<h3 id="verifying-services">Verifying Services<a class="headerlink" href="#verifying-services" title="Permanent link">&para;</a></h3>
+<p>Check that all expected services and ports are exposed:</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-6-1"><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a>kubectl<span class="w"> </span>get<span class="w"> </span>svc<span class="w"> </span>-n<span class="w"> </span>llm-observability
+</span></code></pre></div>
+<p><strong>Key Services:</strong>
+- <code>ollama</code>: port <code>11434</code>
+- <code>llm-stack-open-webui</code>: port <code>80</code> (target 8080)
+- <code>llm-stack-grafana</code>: port <code>80</code>
+- <code>llm-stack-kube-prometheus-prometheus</code>: port <code>9090</code>
+- <code>llm-stack-opentelemetry-collector</code>: ports <code>4317/4318/8888</code></p>
+<h2 id="6-servicemonitor-and-metrics-verification">6. ServiceMonitor and Metrics Verification<a class="headerlink" href="#6-servicemonitor-and-metrics-verification" title="Permanent link">&para;</a></h2>
+<p>The stack uses <code>ServiceMonitors</code> to tell Prometheus what to scrape.</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-7-1"><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a>kubectl<span class="w"> </span>get<span class="w"> </span>servicemonitors<span class="w"> </span>-n<span class="w"> </span>llm-observability
+</span></code></pre></div>
+<p>To ensure Prometheus is successfully scraping Ollama, you can port-forward Prometheus and check the targets:</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-8-1"><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a>kubectl<span class="w"> </span>port-forward<span class="w"> </span>svc/llm-stack-kube-prometheus-prometheus<span class="w"> </span>-n<span class="w"> </span>llm-observability<span class="w"> </span><span class="m">9090</span>:9090
+</span></code></pre></div>
+<p>Visit <code>http://localhost:9090/targets</code> in your browser. You should see <code>ollama</code> listed as <code>UP</code>.</p>
+<h2 id="7-configuration-flow">7. Configuration Flow<a class="headerlink" href="#7-configuration-flow" title="Permanent link">&para;</a></h2>
+<pre class="mermaid"><code>graph TD
+    A[Values.yaml] --&gt; B{Helm Template}
+    C[profiles/gpu.yaml] --&gt; B
+    B --&gt; D(llm-observability namespace)
+    D --&gt; E[Ollama Pods]
+    D --&gt; F[Open WebUI]
+    D --&gt; G[Prometheus/Grafana]
+    E --&gt;|Exposes Metrics| G</code></pre>
 
 
 

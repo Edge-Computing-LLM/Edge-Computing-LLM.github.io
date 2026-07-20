@@ -29,7 +29,7 @@
     
     
       
-        <title>Operations runbook - Edge Computing LLM</title>
+        <title>Operations Runbook - Edge Computing LLM</title>
       
     
     
@@ -122,7 +122,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Operations runbook
+              Operations Runbook
             
           </span>
         </div>
@@ -1266,10 +1266,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#before-a-change" class="md-nav__link">
+  <a href="#1-pre-change-checklist" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Before a change
+        1. Pre-Change Checklist
       </span>
     </span>
   </a>
@@ -1277,10 +1277,110 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#change-flow" class="md-nav__link">
+  <a href="#2-health-check-commands" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Change flow
+        2. Health Check Commands
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2. Health Check Commands">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#kubernetes-node-health" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Kubernetes Node Health
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#gpu-operator-health" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        GPU Operator Health
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#llm-stack-health" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        LLM Stack Health
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#api-health" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        API Health
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-maintenance-workflow" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        3. Maintenance Workflow
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3. Maintenance Workflow">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#updating-helm-deployments" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Updating Helm Deployments
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#restarting-services" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Restarting Services
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-rollback-procedures" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        4. Rollback Procedures
       </span>
     </span>
   </a>
@@ -1288,10 +1388,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#health-checks" class="md-nav__link">
+  <a href="#5-end-of-window-verification" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Health checks
+        5. End-of-Window Verification
       </span>
     </span>
   </a>
@@ -1299,21 +1399,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#rollback" class="md-nav__link">
+  <a href="#6-incident-response" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Rollback
-      </span>
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#end-of-window" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        End of window
+        6. Incident Response
       </span>
     </span>
   </a>
@@ -2182,10 +2271,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#before-a-change" class="md-nav__link">
+  <a href="#1-pre-change-checklist" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Before a change
+        1. Pre-Change Checklist
       </span>
     </span>
   </a>
@@ -2193,10 +2282,110 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#change-flow" class="md-nav__link">
+  <a href="#2-health-check-commands" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Change flow
+        2. Health Check Commands
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2. Health Check Commands">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#kubernetes-node-health" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Kubernetes Node Health
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#gpu-operator-health" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        GPU Operator Health
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#llm-stack-health" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        LLM Stack Health
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#api-health" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        API Health
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-maintenance-workflow" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        3. Maintenance Workflow
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3. Maintenance Workflow">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#updating-helm-deployments" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Updating Helm Deployments
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#restarting-services" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Restarting Services
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-rollback-procedures" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        4. Rollback Procedures
       </span>
     </span>
   </a>
@@ -2204,10 +2393,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#health-checks" class="md-nav__link">
+  <a href="#5-end-of-window-verification" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Health checks
+        5. End-of-Window Verification
       </span>
     </span>
   </a>
@@ -2215,21 +2404,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#rollback" class="md-nav__link">
+  <a href="#6-incident-response" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Rollback
-      </span>
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#end-of-window" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        End of window
+        6. Incident Response
       </span>
     </span>
   </a>
@@ -2334,60 +2512,80 @@
   
 
 
-<h1 id="operations-runbook">Operations runbook<a class="headerlink" href="#operations-runbook" title="Permanent link">&para;</a></h1>
-<p>Use this sequence at the beginning and end of every maintenance window.</p>
-<h2 id="before-a-change">Before a change<a class="headerlink" href="#before-a-change" title="Permanent link">&para;</a></h2>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>kubectl<span class="w"> </span>config<span class="w"> </span>current-context
-</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>kubectl<span class="w"> </span>get<span class="w"> </span>nodes
-</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>helm<span class="w"> </span>list<span class="w"> </span>-A
-</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>kubectl<span class="w"> </span>get<span class="w"> </span>pods<span class="w"> </span>-A
-</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>kubectl<span class="w"> </span>get<span class="w"> </span>pvc<span class="w"> </span>-A
-</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>kubectl<span class="w"> </span>get<span class="w"> </span>events<span class="w"> </span>-A<span class="w"> </span>--field-selector<span class="w"> </span><span class="nv">type</span><span class="o">=</span>Warning
-</span></code></pre></div>
-<p>Then run the control-plane diagnostics:</p>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="nb">cd</span><span class="w"> </span><span class="s2">&quot;</span><span class="nv">$EDGE_WORKSPACE</span><span class="s2">/edge-cli&quot;</span>
-</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>./bin/edge<span class="w"> </span>doctor
-</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a>./bin/edge<span class="w"> </span>status
-</span></code></pre></div>
-<p>Confirm the source worktrees are clean and pull only after reviewing upstream
-changes. Pin release inputs when reproducibility matters.</p>
-<h2 id="change-flow">Change flow<a class="headerlink" href="#change-flow" title="Permanent link">&para;</a></h2>
+<h1 id="operations-runbook">Operations Runbook<a class="headerlink" href="#operations-runbook" title="Permanent link">&para;</a></h1>
+<p>This runbook outlines the standard operating procedures for managing the Edge LLM platform, performing maintenance, and executing health checks.</p>
+<h2 id="1-pre-change-checklist">1. Pre-Change Checklist<a class="headerlink" href="#1-pre-change-checklist" title="Permanent link">&para;</a></h2>
+<p>Before performing any upgrades, configuration changes, or scaling operations:</p>
 <ol>
-<li>Update chart dependencies.</li>
-<li>Run unit tests, vet, chart lint, and template rendering.</li>
-<li>Use the CLI dry run or <code>helm diff</code> if available.</li>
-<li>Apply one ownership layer at a time.</li>
-<li>Wait for readiness before continuing.</li>
-<li>Run platform validation, then model validation.</li>
-<li>Capture a sanitized summary and versions.</li>
+<li><strong>Verify Current State</strong>: Ensure all namespaces (<code>gpu-operator</code>, <code>llm-observability</code>) are fully ready.</li>
+<li><strong>Snapshot Storage</strong>: If possible, take a filesystem snapshot of <code>/var/lib/rancher/k3s/storage</code> (where PVCs are stored).</li>
+<li><strong>Check Resource Utilization</strong>: Ensure there is sufficient disk space and memory available on the node before initiating pulls for large images/models.</li>
 </ol>
-<h2 id="health-checks">Health checks<a class="headerlink" href="#health-checks" title="Permanent link">&para;</a></h2>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>kubectl<span class="w"> </span>get<span class="w"> </span>nodes
-</span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>kubectl<span class="w"> </span>get<span class="w"> </span>pods<span class="w"> </span>-n<span class="w"> </span>gpu-operator
-</span><span id="__span-2-3"><a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a>kubectl<span class="w"> </span>get<span class="w"> </span>pods<span class="w"> </span>-n<span class="w"> </span>llm-observability
-</span><span id="__span-2-4"><a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a>kubectl<span class="w"> </span>get<span class="w"> </span>pvc<span class="w"> </span>-n<span class="w"> </span>llm-observability
-</span><span id="__span-2-5"><a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a>kubectl<span class="w"> </span>top<span class="w"> </span>nodes
-</span><span id="__span-2-6"><a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a>kubectl<span class="w"> </span>top<span class="w"> </span>pods<span class="w"> </span>-A<span class="w"> </span>--containers
+<h2 id="2-health-check-commands">2. Health Check Commands<a class="headerlink" href="#2-health-check-commands" title="Permanent link">&para;</a></h2>
+<p>Use these commands to perform a comprehensive health check of the platform.</p>
+<h3 id="kubernetes-node-health">Kubernetes Node Health<a class="headerlink" href="#kubernetes-node-health" title="Permanent link">&para;</a></h3>
+<p><div class="language-bash highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>kubectl<span class="w"> </span>get<span class="w"> </span>nodes
 </span></code></pre></div>
-<p>Metrics-server data is point-in-time. Use Prometheus for trends and alerting.</p>
-<h2 id="rollback">Rollback<a class="headerlink" href="#rollback" title="Permanent link">&para;</a></h2>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>helm<span class="w"> </span><span class="nb">history</span><span class="w"> </span>&lt;release&gt;<span class="w"> </span>-n<span class="w"> </span>&lt;namespace&gt;
-</span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a>helm<span class="w"> </span>rollback<span class="w"> </span>&lt;release&gt;<span class="w"> </span>&lt;revision&gt;<span class="w"> </span>-n<span class="w"> </span>&lt;namespace&gt;
-</span><span id="__span-3-3"><a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a>kubectl<span class="w"> </span>rollout<span class="w"> </span>status<span class="w"> </span>deployment/&lt;name&gt;<span class="w"> </span>-n<span class="w"> </span>&lt;namespace&gt;
+<strong>Expected Output:</strong> <code>Ready</code> status.</p>
+<h3 id="gpu-operator-health">GPU Operator Health<a class="headerlink" href="#gpu-operator-health" title="Permanent link">&para;</a></h3>
+<p><div class="language-bash highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>kubectl<span class="w"> </span>get<span class="w"> </span>pods<span class="w"> </span>-n<span class="w"> </span>gpu-operator<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-v<span class="w"> </span>Running
 </span></code></pre></div>
-<p>Rollback one release at a time and verify the dependency beneath it remains
-compatible. A chart rollback does not roll back host drivers, k3s, model files,
-or PVC contents.</p>
-<h2 id="end-of-window">End of window<a class="headerlink" href="#end-of-window" title="Permanent link">&para;</a></h2>
-<ul>
-<li>all intended pods are Ready;</li>
-<li>no new Warning events remain unexplained;</li>
-<li>Layer 1 reports an allocatable GPU in NVIDIA mode;</li>
-<li>Ollama lists the intended model and processor split;</li>
-<li>Prometheus targets and alerts are reviewed;</li>
-<li>no temporary port-forward or sensitive capture remains;</li>
-<li>changes, versions, and rollback decision are documented.</li>
-</ul>
+<strong>Expected Output:</strong> Only <code>Completed</code> pods (like <code>nvidia-cuda-validator</code>) should appear. No <code>CrashLoopBackOff</code> or <code>Error</code>.</p>
+<p>Verify device plugin allocation:
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>kubectl<span class="w"> </span>get<span class="w"> </span>nodes<span class="w"> </span>-o<span class="w"> </span><span class="nv">jsonpath</span><span class="o">=</span><span class="s1">&#39;{.items[*].status.allocatable.nvidia\.com/gpu}&#39;</span>
+</span></code></pre></div>
+<strong>Expected Output:</strong> <code>1</code> (or more, depending on your GPUs).</p>
+<h3 id="llm-stack-health">LLM Stack Health<a class="headerlink" href="#llm-stack-health" title="Permanent link">&para;</a></h3>
+<p><div class="language-bash highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>kubectl<span class="w"> </span>get<span class="w"> </span>pods<span class="w"> </span>-n<span class="w"> </span>llm-observability
+</span></code></pre></div>
+<strong>Expected Output:</strong> All pods <code>1/1</code> or <code>2/2</code> <code>Running</code>.</p>
+<h3 id="api-health">API Health<a class="headerlink" href="#api-health" title="Permanent link">&para;</a></h3>
+<p><div class="language-bash highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a>curl<span class="w"> </span>-s<span class="w"> </span>http://localhost:11434/api/tags<span class="w"> </span><span class="p">|</span><span class="w"> </span>jq<span class="w"> </span>.
+</span></code></pre></div>
+<strong>Expected Output:</strong> A JSON payload listing loaded models.</p>
+<h2 id="3-maintenance-workflow">3. Maintenance Workflow<a class="headerlink" href="#3-maintenance-workflow" title="Permanent link">&para;</a></h2>
+<h3 id="updating-helm-deployments">Updating Helm Deployments<a class="headerlink" href="#updating-helm-deployments" title="Permanent link">&para;</a></h3>
+<p>When modifying <code>values.yaml</code> or deploying an updated chart version:</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a>helm<span class="w"> </span>upgrade<span class="w"> </span>llm-stack<span class="w"> </span>./deploy/helm/llm-observability-stack<span class="w"> </span>-n<span class="w"> </span>llm-observability<span class="w"> </span>-f<span class="w"> </span>./deploy/helm/llm-observability-stack/values.yaml<span class="w"> </span>-f<span class="w"> </span>./deploy/helm/llm-observability-stack/profiles/gpu.yaml
+</span></code></pre></div>
+<p>Wait for rollout:
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-6-1"><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a>kubectl<span class="w"> </span>rollout<span class="w"> </span>status<span class="w"> </span>statefulset/ollama<span class="w"> </span>-n<span class="w"> </span>llm-observability
+</span><span id="__span-6-2"><a id="__codelineno-6-2" name="__codelineno-6-2" href="#__codelineno-6-2"></a>kubectl<span class="w"> </span>rollout<span class="w"> </span>status<span class="w"> </span>deployment/llm-stack-open-webui<span class="w"> </span>-n<span class="w"> </span>llm-observability
+</span></code></pre></div></p>
+<h3 id="restarting-services">Restarting Services<a class="headerlink" href="#restarting-services" title="Permanent link">&para;</a></h3>
+<p>If a service becomes unresponsive but the pod is technically "Running":</p>
+<p><strong>Restart Ollama:</strong>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-7-1"><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a>kubectl<span class="w"> </span>rollout<span class="w"> </span>restart<span class="w"> </span>statefulset/ollama<span class="w"> </span>-n<span class="w"> </span>llm-observability
+</span></code></pre></div></p>
+<p><strong>Restart WebUI:</strong>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-8-1"><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a>kubectl<span class="w"> </span>rollout<span class="w"> </span>restart<span class="w"> </span>deployment/llm-stack-open-webui<span class="w"> </span>-n<span class="w"> </span>llm-observability
+</span></code></pre></div></p>
+<h2 id="4-rollback-procedures">4. Rollback Procedures<a class="headerlink" href="#4-rollback-procedures" title="Permanent link">&para;</a></h2>
+<p>If a Helm upgrade introduces instability:</p>
+<ol>
+<li><strong>Identify Revision History:</strong>
+   <div class="language-bash highlight"><pre><span></span><code><span id="__span-9-1"><a id="__codelineno-9-1" name="__codelineno-9-1" href="#__codelineno-9-1"></a>helm<span class="w"> </span><span class="nb">history</span><span class="w"> </span>llm-stack<span class="w"> </span>-n<span class="w"> </span>llm-observability
+</span></code></pre></div></li>
+<li><strong>Rollback to Previous Revision:</strong>
+   <div class="language-bash highlight"><pre><span></span><code><span id="__span-10-1"><a id="__codelineno-10-1" name="__codelineno-10-1" href="#__codelineno-10-1"></a>helm<span class="w"> </span>rollback<span class="w"> </span>llm-stack<span class="w"> </span>&lt;REVISION_NUMBER&gt;<span class="w"> </span>-n<span class="w"> </span>llm-observability
+</span></code></pre></div></li>
+<li><strong>Verify Rollback:</strong>
+   Ensure pods recreate and reach <code>Running</code> state.</li>
+</ol>
+<h2 id="5-end-of-window-verification">5. End-of-Window Verification<a class="headerlink" href="#5-end-of-window-verification" title="Permanent link">&para;</a></h2>
+<p>After completing maintenance:
+1. Run the Health Check commands (Section 2).
+2. Load a small model via the API to verify inference paths are open.
+   <div class="language-bash highlight"><pre><span></span><code><span id="__span-11-1"><a id="__codelineno-11-1" name="__codelineno-11-1" href="#__codelineno-11-1"></a>curl<span class="w"> </span>-X<span class="w"> </span>POST<span class="w"> </span>http://localhost:11434/api/generate<span class="w"> </span>-d<span class="w"> </span><span class="s1">&#39;{&quot;model&quot;: &quot;llama3.2:1b&quot;, &quot;prompt&quot;: &quot;Test&quot;, &quot;stream&quot;: false}&#39;</span>
+</span></code></pre></div>
+3. Open Grafana and confirm metrics are still flowing from Ollama and the GPU exporter.</p>
+<h2 id="6-incident-response">6. Incident Response<a class="headerlink" href="#6-incident-response" title="Permanent link">&para;</a></h2>
+<p><strong>Symptom: OOMKilled Pods</strong>
+- <strong>Action</strong>: Check <code>dmesg -T | grep -i oom</code> on host. Reduce model size or limit context length in Modelfile.</p>
+<p><strong>Symptom: Model Loading Extremely Slow</strong>
+- <strong>Action</strong>: Verify <code>nvidia.com/gpu</code> is assigned to Ollama pod. Check <code>kubectl describe pod ollama-0 -n llm-observability</code>. If not, it's loading into CPU RAM instead of VRAM.</p>
+<p><strong>Symptom: Grafana Missing GPU Metrics</strong>
+- <strong>Action</strong>: Restart DCGM exporter: <code>kubectl delete pod -l app=nvidia-dcgm-exporter -n gpu-operator</code>.</p>
 
 
 

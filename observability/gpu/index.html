@@ -1520,10 +1520,32 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#three-views" class="md-nav__link">
+  <a href="#three-views-of-gpu-state" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Three views
+        Three Views of GPU State
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#dcgm-exporter-setup" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        DCGM Exporter Setup
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#core-gpu-metric-catalog" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Core GPU Metric Catalog
       </span>
     </span>
   </a>
@@ -1534,7 +1556,7 @@
   <a href="#operational-measurements" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Operational measurements
+        Operational Measurements
       </span>
     </span>
   </a>
@@ -1545,21 +1567,27 @@
   <a href="#guardrail-alerting" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Guardrail alerting
+        Guardrail Alerting
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Guardrail Alerting">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#example-prometheus-alerting-rules" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Example Prometheus Alerting Rules
       </span>
     </span>
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
-  <a href="#dcgm-limitations" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        DCGM limitations
-      </span>
-    </span>
-  </a>
+        
+      </ul>
+    </nav>
   
 </li>
       
@@ -2171,10 +2199,32 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#three-views" class="md-nav__link">
+  <a href="#three-views-of-gpu-state" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Three views
+        Three Views of GPU State
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#dcgm-exporter-setup" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        DCGM Exporter Setup
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#core-gpu-metric-catalog" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Core GPU Metric Catalog
       </span>
     </span>
   </a>
@@ -2185,7 +2235,7 @@
   <a href="#operational-measurements" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Operational measurements
+        Operational Measurements
       </span>
     </span>
   </a>
@@ -2196,21 +2246,27 @@
   <a href="#guardrail-alerting" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Guardrail alerting
+        Guardrail Alerting
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Guardrail Alerting">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#example-prometheus-alerting-rules" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Example Prometheus Alerting Rules
       </span>
     </span>
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
-  <a href="#dcgm-limitations" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        DCGM limitations
-      </span>
-    </span>
-  </a>
+        
+      </ul>
+    </nav>
   
 </li>
       
@@ -2307,9 +2363,13 @@
 
 
 <h1 id="gpu-observability">GPU observability<a class="headerlink" href="#gpu-observability" title="Permanent link">&para;</a></h1>
-<p>GPU telemetry comes from the NVIDIA substrate and DCGM exporter. The exact
-metric set depends on hardware, driver, and DCGM support.</p>
-<h2 id="three-views">Three views<a class="headerlink" href="#three-views" title="Permanent link">&para;</a></h2>
+<p>GPU telemetry comes from the NVIDIA substrate via the <code>DCGM exporter</code> (Data Center GPU Manager). The exact metric set exposed to Prometheus depends on your specific hardware, the NVIDIA driver version, and DCGM feature support.</p>
+<blockquote>
+<p>[!IMPORTANT]
+Some older consumer GPUs (e.g., earlier GeForce GTX series) expose only a subset of DCGM fields. Treat absent metrics as unsupported until verified, rather than assuming they are zeros. Keep host <code>nvidia-smi</code> and runtime checks in your acceptance matrix.</p>
+</blockquote>
+<h2 id="three-views-of-gpu-state">Three Views of GPU State<a class="headerlink" href="#three-views-of-gpu-state" title="Permanent link">&para;</a></h2>
+<p>To properly diagnose an issue, you must verify the GPU state across three distinct layers. Use all three; none is sufficient alone.</p>
 <table>
 <thead>
 <tr>
@@ -2320,40 +2380,83 @@ metric set depends on hardware, driver, and DCGM support.</p>
 </thead>
 <tbody>
 <tr>
-<td>Host</td>
+<td><strong>Host Layer</strong></td>
 <td><code>nvidia-smi</code></td>
-<td>driver sees the device and reports point-in-time usage</td>
+<td>The physical driver sees the device, firmware is loaded, and reports point-in-time hardware usage.</td>
 </tr>
 <tr>
-<td>Kubernetes</td>
-<td>node capacity + RuntimeClass + operator pods</td>
-<td>scheduler can expose the resource</td>
+<td><strong>Kubernetes Layer</strong></td>
+<td><code>kubectl describe node</code></td>
+<td>The Kubelet sees the resource (<code>nvidia.com/gpu: 1</code>), and the scheduler can expose it to pods.</td>
 </tr>
 <tr>
-<td>Model runtime</td>
+<td><strong>Model Runtime</strong></td>
 <td><code>ollama ps</code></td>
-<td>intended model is resident and its CPU/GPU split</td>
+<td>The intended model is resident in memory, and you can see its CPU/GPU offload split.</td>
 </tr>
 </tbody>
 </table>
-<p>Use all three. None is sufficient alone.</p>
-<h2 id="operational-measurements">Operational measurements<a class="headerlink" href="#operational-measurements" title="Permanent link">&para;</a></h2>
-<p>Record:</p>
+<h2 id="dcgm-exporter-setup">DCGM Exporter Setup<a class="headerlink" href="#dcgm-exporter-setup" title="Permanent link">&para;</a></h2>
+<p>The DCGM exporter is deployed as a DaemonSet within the <code>gpu-operator</code> namespace. It runs on every node equipped with an NVIDIA GPU and exposes metrics on port <code>9400</code>.</p>
+<p>A Prometheus <code>ServiceMonitor</code> automatically discovers this endpoint. You can manually verify the exporter:</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="c1"># Port-forward the DCGM exporter service</span>
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>kubectl<span class="w"> </span>port-forward<span class="w"> </span>svc/nvidia-dcgm-exporter<span class="w"> </span>-n<span class="w"> </span>gpu-operator<span class="w"> </span><span class="m">9400</span>:9400<span class="w"> </span><span class="p">&amp;</span>
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>
+</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="c1"># Fetch the raw metrics</span>
+</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>curl<span class="w"> </span>-s<span class="w"> </span>http://127.0.0.1:9400/metrics<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>DCGM_FI_DEV_GPU_UTIL
+</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>
+</span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a><span class="c1"># Expected output format:</span>
+</span><span id="__span-0-8"><a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a><span class="c1"># # HELP DCGM_FI_DEV_GPU_UTIL GPU utilization (in %).</span>
+</span><span id="__span-0-9"><a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a><span class="c1"># # TYPE DCGM_FI_DEV_GPU_UTIL gauge</span>
+</span><span id="__span-0-10"><a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a><span class="c1"># DCGM_FI_DEV_GPU_UTIL{gpu=&quot;0&quot;,UUID=&quot;GPU-...&quot;,device=&quot;nvidia0&quot;} 0</span>
+</span></code></pre></div>
+<h2 id="core-gpu-metric-catalog">Core GPU Metric Catalog<a class="headerlink" href="#core-gpu-metric-catalog" title="Permanent link">&para;</a></h2>
+<p>These are the most critical metrics to track for LLM inference stability:</p>
 <ul>
-<li>idle VRAM baseline before model load;</li>
-<li>peak and steady usage during a controlled smoke request;</li>
-<li>model profile, quantization, context, batch, and offloaded layer count;</li>
-<li>temperature/throttling observations during sustained runs;</li>
-<li>system RAM and swap behavior.</li>
+<li><code>DCGM_FI_DEV_GPU_UTIL</code>: Overall GPU processing utilization (percentage).</li>
+<li><code>DCGM_FI_DEV_FB_USED</code>: Framebuffer (VRAM) used in megabytes.</li>
+<li><code>DCGM_FI_DEV_FB_TOTAL</code>: Total available VRAM.</li>
+<li><code>DCGM_FI_DEV_GPU_TEMP</code>: Current GPU core temperature in Celsius.</li>
+<li><code>DCGM_FI_DEV_POWER_USAGE</code>: Current power draw in Watts.</li>
 </ul>
-<h2 id="guardrail-alerting">Guardrail alerting<a class="headerlink" href="#guardrail-alerting" title="Permanent link">&para;</a></h2>
-<p>A 900 MiB operating target on a 1 GiB device should leave margin for the display,
-driver, and measurement noise. Alert before the target, not at the physical
-limit. A software parameter cannot enforce hard isolation on a non-MIG GPU.</p>
-<h2 id="dcgm-limitations">DCGM limitations<a class="headerlink" href="#dcgm-limitations" title="Permanent link">&para;</a></h2>
-<p>Some older consumer GPUs expose only a subset of DCGM fields. Treat absent
-metrics as unsupported until verified, not as zeros. Keep host <code>nvidia-smi</code> and
-runtime checks in the acceptance matrix.</p>
+<h2 id="operational-measurements">Operational Measurements<a class="headerlink" href="#operational-measurements" title="Permanent link">&para;</a></h2>
+<p>When deploying a new model to the edge, record a baseline:</p>
+<ol>
+<li><strong>Idle Baseline</strong>: Record VRAM usage (<code>DCGM_FI_DEV_FB_USED</code>) before any model is loaded. This accounts for OS display servers and driver overhead.</li>
+<li><strong>Peak Usage</strong>: Record peak and steady VRAM usage during a controlled smoke request.</li>
+<li><strong>Model Configuration</strong>: Document the model profile, quantization level (e.g., Q4_K_M), context window size, batch size, and offloaded layer count (<code>num_gpu</code>).</li>
+<li><strong>Thermals</strong>: Observe temperature (<code>DCGM_FI_DEV_GPU_TEMP</code>) and any throttling during sustained, back-to-back request runs.</li>
+<li><strong>System RAM</strong>: Observe system RAM and swap behavior. If VRAM is exhausted, Ollama may push layers to system RAM, causing extreme latency spikes.</li>
+</ol>
+<h2 id="guardrail-alerting">Guardrail Alerting<a class="headerlink" href="#guardrail-alerting" title="Permanent link">&para;</a></h2>
+<p>A 900 MiB operating target on a 1 GiB device should leave a healthy margin for the display, driver, and measurement noise. </p>
+<blockquote>
+<p>[!TIP]
+Alert <strong>before</strong> you hit the target limit, not at the physical limit. A software parameter cannot enforce hard hardware isolation on a non-MIG GPU.</p>
+</blockquote>
+<h3 id="example-prometheus-alerting-rules">Example Prometheus Alerting Rules<a class="headerlink" href="#example-prometheus-alerting-rules" title="Permanent link">&para;</a></h3>
+<p>You can configure Prometheus rules to alert when GPU health degrades:</p>
+<div class="language-yaml highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="nt">groups</span><span class="p">:</span>
+</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">gpu-alerts</span>
+</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a><span class="w">  </span><span class="nt">rules</span><span class="p">:</span>
+</span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a><span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">alert</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">HighGPUTemperature</span>
+</span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a><span class="w">    </span><span class="nt">expr</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">DCGM_FI_DEV_GPU_TEMP &gt; 85</span>
+</span><span id="__span-1-6"><a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a><span class="w">    </span><span class="nt">for</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">5m</span>
+</span><span id="__span-1-7"><a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a><span class="w">    </span><span class="nt">labels</span><span class="p">:</span>
+</span><span id="__span-1-8"><a id="__codelineno-1-8" name="__codelineno-1-8" href="#__codelineno-1-8"></a><span class="w">      </span><span class="nt">severity</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">warning</span>
+</span><span id="__span-1-9"><a id="__codelineno-1-9" name="__codelineno-1-9" href="#__codelineno-1-9"></a><span class="w">    </span><span class="nt">annotations</span><span class="p">:</span>
+</span><span id="__span-1-10"><a id="__codelineno-1-10" name="__codelineno-1-10" href="#__codelineno-1-10"></a><span class="w">      </span><span class="nt">summary</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;GPU</span><span class="nv"> </span><span class="s">{{</span><span class="nv"> </span><span class="s">$labels.gpu</span><span class="nv"> </span><span class="s">}}</span><span class="nv"> </span><span class="s">is</span><span class="nv"> </span><span class="s">running</span><span class="nv"> </span><span class="s">hot&quot;</span>
+</span><span id="__span-1-11"><a id="__codelineno-1-11" name="__codelineno-1-11" href="#__codelineno-1-11"></a><span class="w">      </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;GPU</span><span class="nv"> </span><span class="s">temperature</span><span class="nv"> </span><span class="s">is</span><span class="nv"> </span><span class="s">&gt;</span><span class="nv"> </span><span class="s">85C</span><span class="nv"> </span><span class="s">for</span><span class="nv"> </span><span class="s">5</span><span class="nv"> </span><span class="s">minutes.</span><span class="nv"> </span><span class="s">Check</span><span class="nv"> </span><span class="s">cooling.&quot;</span>
+</span><span id="__span-1-12"><a id="__codelineno-1-12" name="__codelineno-1-12" href="#__codelineno-1-12"></a>
+</span><span id="__span-1-13"><a id="__codelineno-1-13" name="__codelineno-1-13" href="#__codelineno-1-13"></a><span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">alert</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">VRAMNearCapacity</span>
+</span><span id="__span-1-14"><a id="__codelineno-1-14" name="__codelineno-1-14" href="#__codelineno-1-14"></a><span class="w">    </span><span class="nt">expr</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">(DCGM_FI_DEV_FB_USED / DCGM_FI_DEV_FB_TOTAL) * 100 &gt; 90</span>
+</span><span id="__span-1-15"><a id="__codelineno-1-15" name="__codelineno-1-15" href="#__codelineno-1-15"></a><span class="w">    </span><span class="nt">for</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">2m</span>
+</span><span id="__span-1-16"><a id="__codelineno-1-16" name="__codelineno-1-16" href="#__codelineno-1-16"></a><span class="w">    </span><span class="nt">labels</span><span class="p">:</span>
+</span><span id="__span-1-17"><a id="__codelineno-1-17" name="__codelineno-1-17" href="#__codelineno-1-17"></a><span class="w">      </span><span class="nt">severity</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">warning</span>
+</span><span id="__span-1-18"><a id="__codelineno-1-18" name="__codelineno-1-18" href="#__codelineno-1-18"></a><span class="w">    </span><span class="nt">annotations</span><span class="p">:</span>
+</span><span id="__span-1-19"><a id="__codelineno-1-19" name="__codelineno-1-19" href="#__codelineno-1-19"></a><span class="w">      </span><span class="nt">summary</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;GPU</span><span class="nv"> </span><span class="s">{{</span><span class="nv"> </span><span class="s">$labels.gpu</span><span class="nv"> </span><span class="s">}}</span><span class="nv"> </span><span class="s">VRAM</span><span class="nv"> </span><span class="s">&gt;</span><span class="nv"> </span><span class="s">90%&quot;</span>
+</span><span id="__span-1-20"><a id="__codelineno-1-20" name="__codelineno-1-20" href="#__codelineno-1-20"></a><span class="w">      </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;VRAM</span><span class="nv"> </span><span class="s">is</span><span class="nv"> </span><span class="s">nearing</span><span class="nv"> </span><span class="s">exhaustion.</span><span class="nv"> </span><span class="s">The</span><span class="nv"> </span><span class="s">model</span><span class="nv"> </span><span class="s">may</span><span class="nv"> </span><span class="s">swap</span><span class="nv"> </span><span class="s">to</span><span class="nv"> </span><span class="s">system</span><span class="nv"> </span><span class="s">RAM</span><span class="nv"> </span><span class="s">or</span><span class="nv"> </span><span class="s">crash.&quot;</span>
+</span></code></pre></div>
 
 
 

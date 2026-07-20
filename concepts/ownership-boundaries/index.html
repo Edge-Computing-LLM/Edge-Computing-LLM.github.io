@@ -910,10 +910,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#rules-that-prevent-drift" class="md-nav__link">
+  <a href="#layer-ownership-matrix" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Rules that prevent drift
+        Layer Ownership Matrix
       </span>
     </span>
   </a>
@@ -921,13 +921,135 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#change-routing" class="md-nav__link">
+  <a href="#failure-routing-decision-tree" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Change routing
+        Failure Routing Decision Tree
       </span>
     </span>
   </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#detailed-troubleshooting-scenarios" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Detailed Troubleshooting Scenarios
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Detailed Troubleshooting Scenarios">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-nvidia-smi-fails-on-the-host" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        1. <code>nvidia-smi</code> fails on the host
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2-nvidia-runtimeclass-is-missing-or-node-has-no-allocatable-gpu" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        2. NVIDIA RuntimeClass is missing or Node has no allocatable GPU
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3-ollama-pod-is-pending-after-gpu-readiness" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        3. Ollama pod is pending after GPU readiness
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4-model-serves-but-violates-processorprofile-contract" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        4. Model serves but violates processor/profile contract
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#rules-that-prevent-drift" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Rules that Prevent Drift
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#change-routing-examples" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Change Routing Examples
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Change Routing Examples">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#adding-a-new-model" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Adding a New Model
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#upgrading-prometheus" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Upgrading Prometheus
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#fixing-a-gpu-driver-issue" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Fixing a GPU Driver Issue
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
       
@@ -2149,10 +2271,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#rules-that-prevent-drift" class="md-nav__link">
+  <a href="#layer-ownership-matrix" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Rules that prevent drift
+        Layer Ownership Matrix
       </span>
     </span>
   </a>
@@ -2160,13 +2282,135 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#change-routing" class="md-nav__link">
+  <a href="#failure-routing-decision-tree" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Change routing
+        Failure Routing Decision Tree
       </span>
     </span>
   </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#detailed-troubleshooting-scenarios" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Detailed Troubleshooting Scenarios
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Detailed Troubleshooting Scenarios">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-nvidia-smi-fails-on-the-host" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        1. <code>nvidia-smi</code> fails on the host
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2-nvidia-runtimeclass-is-missing-or-node-has-no-allocatable-gpu" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        2. NVIDIA RuntimeClass is missing or Node has no allocatable GPU
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3-ollama-pod-is-pending-after-gpu-readiness" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        3. Ollama pod is pending after GPU readiness
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4-model-serves-but-violates-processorprofile-contract" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        4. Model serves but violates processor/profile contract
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#rules-that-prevent-drift" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Rules that Prevent Drift
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#change-routing-examples" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Change Routing Examples
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Change Routing Examples">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#adding-a-new-model" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Adding a New Model
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#upgrading-prometheus" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Upgrading Prometheus
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#fixing-a-gpu-driver-issue" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Fixing a GPU Driver Issue
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
       
@@ -2265,71 +2509,114 @@
 
 
 <h1 id="ownership-boundaries">Ownership boundaries<a class="headerlink" href="#ownership-boundaries" title="Permanent link">&para;</a></h1>
-<p>Route a failure to the lowest layer that cannot satisfy its contract.</p>
+<p>The Edge Computing LLM project is composed of several independent layers. Clear ownership boundaries ensure that a GPU driver failure is not confused with a model-serving failure, and that validation tools do not unexpectedly mutate cluster state.</p>
+<blockquote>
+<p>[!IMPORTANT]
+The golden rule of troubleshooting this stack: Route a failure to the lowest layer that cannot satisfy its contract.</p>
+</blockquote>
+<h2 id="layer-ownership-matrix">Layer Ownership Matrix<a class="headerlink" href="#layer-ownership-matrix" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
 <tr>
-<th>Symptom</th>
-<th>First owner</th>
-<th>Reason</th>
+<th>Layer</th>
+<th>Component</th>
+<th>Owner / Maintainer</th>
+<th>Primary Responsibility</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><code>nvidia-smi</code> fails on the host</td>
-<td>Host administrator</td>
-<td>The Kubernetes stack cannot repair a missing host driver</td>
+<td><strong>Layer 0</strong></td>
+<td>Host OS, Kernel, Drivers</td>
+<td>Host Administrator</td>
+<td>Provide a healthy Linux environment, storage, and raw hardware access (<code>nvidia-smi</code>).</td>
 </tr>
 <tr>
-<td>NVIDIA RuntimeClass is missing</td>
+<td><strong>Layer 1</strong></td>
+<td>k3s, NVIDIA Runtime</td>
 <td><code>k3s-nvidia-edge</code></td>
-<td>Container runtime integration belongs to Layer 1</td>
+<td>Provide a Kubernetes cluster capable of scheduling GPU workloads (<code>RuntimeClass</code>).</td>
 </tr>
 <tr>
-<td>Node has no allocatable GPU</td>
-<td><code>k3s-nvidia-edge</code></td>
-<td>Device discovery/operator readiness belongs to Layer 1</td>
-</tr>
-<tr>
-<td>Ollama pod is pending after GPU readiness</td>
+<td><strong>Layer 2</strong></td>
+<td>Ollama, Open WebUI, Stack</td>
 <td><code>llm-observability-stack</code></td>
-<td>Workload scheduling and values belong to Layer 2</td>
+<td>Provide model serving, API endpoints, user interfaces, and workload scheduling.</td>
 </tr>
 <tr>
-<td>Model is absent from <code>/api/tags</code></td>
+<td><strong>Layer 3</strong></td>
+<td>Telemetry, Metrics, Alerts</td>
 <td><code>llm-observability-stack</code></td>
-<td>Model registration belongs to Layer 2</td>
+<td>Provide scraping, data storage, and visualization dashboards.</td>
 </tr>
 <tr>
-<td>Model serves but violates processor/profile contract</td>
-<td><code>gguf-observability</code> for diagnosis</td>
-<td>It validates the served-model contract without mutating runtime</td>
+<td><strong>Validation</strong></td>
+<td>Contract Tests, Diagnostics</td>
+<td><code>edge-llm-tests</code>, <code>gguf-observability</code></td>
+<td>Read-only verification of contracts without mutating state.</td>
 </tr>
 <tr>
-<td>Cross-layer dependency order is wrong</td>
+<td><strong>Orchestration</strong></td>
+<td>CLI Tools</td>
 <td><code>edge-cli</code></td>
-<td>It owns orchestration and dependency gates</td>
-</tr>
-<tr>
-<td>Repository or cluster contract check is missing</td>
-<td><code>edge-llm-tests</code></td>
-<td>It owns reusable read-only test coverage</td>
+<td>Automate deployment, dependency gating, and diagnostics.</td>
 </tr>
 </tbody>
 </table>
-<h2 id="rules-that-prevent-drift">Rules that prevent drift<a class="headerlink" href="#rules-that-prevent-drift" title="Permanent link">&para;</a></h2>
+<h2 id="failure-routing-decision-tree">Failure Routing Decision Tree<a class="headerlink" href="#failure-routing-decision-tree" title="Permanent link">&para;</a></h2>
+<p>Use this flowchart to determine which repository or component is responsible when an issue occurs.</p>
+<pre class="mermaid"><code>flowchart TD
+    Start[Issue Detected] --&gt; S1{Does nvidia-smi work on host?}
+
+    S1 -- No --&gt; FailHost[Host Admin: Fix NVIDIA Driver]
+    S1 -- Yes --&gt; S2{Is nvidia.com/gpu allocatable in k3s?}
+
+    S2 -- No --&gt; FailL1[k3s-nvidia-edge: Fix GPU Operator/Runtime]
+    S2 -- Yes --&gt; S3{Is Ollama Pod Running?}
+
+    S3 -- No --&gt; FailL2A[llm-observability-stack: Check Helm values/scheduling]
+    S3 -- Yes --&gt; S4{Is Model loaded in ollama ps?}
+
+    S4 -- No --&gt; FailL2B[llm-observability-stack: Check Model registration]
+    S4 -- Yes --&gt; S5{Is Inference fast but metrics are missing?}
+
+    S5 -- Yes --&gt; FailL3[llm-observability-stack: Fix Prometheus/ServiceMonitors]
+    S5 -- No --&gt; Diagnostics[gguf-observability: Profile served model contract]</code></pre>
+<h2 id="detailed-troubleshooting-scenarios">Detailed Troubleshooting Scenarios<a class="headerlink" href="#detailed-troubleshooting-scenarios" title="Permanent link">&para;</a></h2>
+<h3 id="1-nvidia-smi-fails-on-the-host">1. <code>nvidia-smi</code> fails on the host<a class="headerlink" href="#1-nvidia-smi-fails-on-the-host" title="Permanent link">&para;</a></h3>
+<p><strong>Owner</strong>: Host administrator
+<strong>Reason</strong>: The Kubernetes stack cannot repair a missing host driver. If the kernel module is missing or mismatched with the library, Layer 0 is broken.
+<strong>Action</strong>: Reinstall the NVIDIA driver natively on Ubuntu.</p>
+<h3 id="2-nvidia-runtimeclass-is-missing-or-node-has-no-allocatable-gpu">2. NVIDIA RuntimeClass is missing or Node has no allocatable GPU<a class="headerlink" href="#2-nvidia-runtimeclass-is-missing-or-node-has-no-allocatable-gpu" title="Permanent link">&para;</a></h3>
+<p><strong>Owner</strong>: <code>k3s-nvidia-edge</code> (Layer 1)
+<strong>Reason</strong>: Container runtime integration and device discovery belong to Layer 1.
+<strong>Action</strong>: Check the <code>gpu-operator</code> namespace. Ensure the <code>nvidia-container-toolkit</code> daemonset is running successfully.</p>
+<h3 id="3-ollama-pod-is-pending-after-gpu-readiness">3. Ollama pod is pending after GPU readiness<a class="headerlink" href="#3-ollama-pod-is-pending-after-gpu-readiness" title="Permanent link">&para;</a></h3>
+<p><strong>Owner</strong>: <code>llm-observability-stack</code> (Layer 2)
+<strong>Reason</strong>: Workload scheduling, resource requests, and Helm values belong to Layer 2.
+<strong>Action</strong>: Run <code>kubectl describe pod -l app.kubernetes.io/name=ollama -n llm-observability</code>. Check if requested memory/CPU exceeds node capacity.</p>
+<h3 id="4-model-serves-but-violates-processorprofile-contract">4. Model serves but violates processor/profile contract<a class="headerlink" href="#4-model-serves-but-violates-processorprofile-contract" title="Permanent link">&para;</a></h3>
+<p><strong>Owner</strong>: <code>gguf-observability</code> (for diagnosis)
+<strong>Reason</strong>: The model serves, but it might be running on CPU instead of GPU, or using too much RAM.
+<strong>Action</strong>: Use <code>gguf-observability</code> tools to validate the served-model contract. It validates without mutating runtime.</p>
+<h2 id="rules-that-prevent-drift">Rules that Prevent Drift<a class="headerlink" href="#rules-that-prevent-drift" title="Permanent link">&para;</a></h2>
+<p>To maintain these strict ownership boundaries, all contributors and operators must adhere to these rules:</p>
 <ol>
-<li>Do not copy Helm templates into the CLI.</li>
-<li>Do not put application services in the substrate chart.</li>
-<li>Do not make validation tools install or repair resources.</li>
-<li>Do not commit model weights or secret material to any repository.</li>
-<li>Keep generated evidence schema-stable and sanitized.</li>
-<li>Prefer versioned profiles over hand-edited live objects.</li>
+<li><strong>Do not copy Helm templates into the CLI.</strong> <code>edge-cli</code> must orchestrate Helm, not replace it.</li>
+<li><strong>Do not put application services in the substrate chart.</strong> Keep <code>k3s-nvidia-edge</code> strictly for infrastructure.</li>
+<li><strong>Do not make validation tools install or repair resources.</strong> Diagnostics must remain read-only.</li>
+<li><strong>Do not commit model weights or secret material to any repository.</strong> Use <code>.gitignore</code> and persistent volumes.</li>
+<li><strong>Keep generated evidence schema-stable and sanitized.</strong> Redact sensitive prompts from logs.</li>
+<li><strong>Prefer versioned profiles over hand-edited live objects.</strong> Avoid <code>kubectl edit</code>; update the Helm <code>values.yaml</code> instead.</li>
 </ol>
-<h2 id="change-routing">Change routing<a class="headerlink" href="#change-routing" title="Permanent link">&para;</a></h2>
-<p>A new model normally touches the Layer 2 model profile and Modelfile, the GGUF
-observer catalog, the test matrix, and this documentation. It should not require
-a Layer 1 change unless the accelerator/runtime contract itself changes.</p>
+<h2 id="change-routing-examples">Change Routing Examples<a class="headerlink" href="#change-routing-examples" title="Permanent link">&para;</a></h2>
+<p>When updating the system, understand which components need changes:</p>
+<h3 id="adding-a-new-model">Adding a New Model<a class="headerlink" href="#adding-a-new-model" title="Permanent link">&para;</a></h3>
+<p>A new model normally touches the Layer 2 model profile (<code>values.yaml</code>), the GGUF observer catalog, the test matrix, and this documentation. It <strong>should not</strong> require a Layer 1 change unless the accelerator/runtime contract itself changes (e.g., needing a new CUDA version).</p>
+<h3 id="upgrading-prometheus">Upgrading Prometheus<a class="headerlink" href="#upgrading-prometheus" title="Permanent link">&para;</a></h3>
+<p>Updating the monitoring stack is a Layer 2/3 change. Update the <code>llm-observability-stack</code> Helm chart dependencies. No changes to <code>edge-cli</code> or <code>k3s-nvidia-edge</code> are required.</p>
+<h3 id="fixing-a-gpu-driver-issue">Fixing a GPU Driver Issue<a class="headerlink" href="#fixing-a-gpu-driver-issue" title="Permanent link">&para;</a></h3>
+<p>If a kernel update breaks the GPU driver, this is a Layer 0 issue. The host administrator must resolve it via <code>apt</code> or DKMS. The Kubernetes resources should automatically recover once the node advertises <code>nvidia.com/gpu</code> again.</p>
 
 
 

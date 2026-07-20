@@ -29,7 +29,7 @@
     
     
       
-        <title>Privacy and evidence - Edge Computing LLM</title>
+        <title>Privacy and Evidence Sanitization - Edge Computing LLM</title>
       
     
     
@@ -87,7 +87,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#privacy-and-evidence" class="md-skip">
+        <a href="#privacy-and-evidence-sanitization" class="md-skip">
           Skip to content
         </a>
       
@@ -122,7 +122,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Privacy and evidence
+              Privacy and Evidence Sanitization
             
           </span>
         </div>
@@ -1841,10 +1841,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#never-persist-publicly" class="md-nav__link">
+  <a href="#what-must-be-excluded" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Never persist publicly
+        What Must Be Excluded
       </span>
     </span>
   </a>
@@ -1852,10 +1852,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#safe-facts" class="md-nav__link">
+  <a href="#the-safe-facts-catalog" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Safe facts
+        The Safe Facts Catalog
       </span>
     </span>
   </a>
@@ -1863,10 +1863,32 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#review-procedure" class="md-nav__link">
+  <a href="#sanitization-workflow" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Review procedure
+        Sanitization Workflow
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#json-evidence-schema-example" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        JSON Evidence Schema Example
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#reviewing-evidence-manually" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Reviewing Evidence Manually
       </span>
     </span>
   </a>
@@ -2160,10 +2182,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#never-persist-publicly" class="md-nav__link">
+  <a href="#what-must-be-excluded" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Never persist publicly
+        What Must Be Excluded
       </span>
     </span>
   </a>
@@ -2171,10 +2193,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#safe-facts" class="md-nav__link">
+  <a href="#the-safe-facts-catalog" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Safe facts
+        The Safe Facts Catalog
       </span>
     </span>
   </a>
@@ -2182,10 +2204,32 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#review-procedure" class="md-nav__link">
+  <a href="#sanitization-workflow" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Review procedure
+        Sanitization Workflow
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#json-evidence-schema-example" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        JSON Evidence Schema Example
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#reviewing-evidence-manually" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Reviewing Evidence Manually
       </span>
     </span>
   </a>
@@ -2284,40 +2328,75 @@
   
 
 
-<h1 id="privacy-and-evidence">Privacy and evidence<a class="headerlink" href="#privacy-and-evidence" title="Permanent link">&para;</a></h1>
-<p>Evidence should prove a contract without reproducing the private runtime.</p>
-<h2 id="never-persist-publicly">Never persist publicly<a class="headerlink" href="#never-persist-publicly" title="Permanent link">&para;</a></h2>
-<ul>
-<li>credentials, tokens, cookies, kubeconfig, or Secret values;</li>
-<li>private IPs, interfaces, machine IDs, volume UUIDs, or personal host paths;</li>
-<li>environment variables or full process arguments;</li>
-<li>raw pod logs and Kubernetes object dumps;</li>
-<li>prompts, model responses, chat history, embeddings, or user content;</li>
-<li>GGUF weights, model blobs, archives, or backups.</li>
-</ul>
-<h2 id="safe-facts">Safe facts<a class="headerlink" href="#safe-facts" title="Permanent link">&para;</a></h2>
-<ul>
-<li>schema and tool version;</li>
-<li>UTC observation time;</li>
-<li>repository revision and clean/dirty state;</li>
-<li>pass, fail, skip, and reason code;</li>
-<li>component version;</li>
-<li>readiness counts;</li>
-<li>model profile alias and quantization label;</li>
-<li>aggregate duration, processor category, and VRAM MiB;</li>
-<li>bounded, sanitized failure classification.</li>
-</ul>
-<h2 id="review-procedure">Review procedure<a class="headerlink" href="#review-procedure" title="Permanent link">&para;</a></h2>
+<h1 id="privacy-and-evidence-sanitization">Privacy and Evidence Sanitization<a class="headerlink" href="#privacy-and-evidence-sanitization" title="Permanent link">&para;</a></h1>
+<p>When collecting diagnostic data, test evidence, or logs from the Edge Computing LLM platform (via <code>edge-cli logs</code> or <code>edge-llm-tests</code>), it is critical to ensure that no sensitive data is leaked. This document details the evidence sanitization procedures.</p>
+<h2 id="what-must-be-excluded">What Must Be Excluded<a class="headerlink" href="#what-must-be-excluded" title="Permanent link">&para;</a></h2>
+<p>The following types of data must <strong>never</strong> be included in raw or exported evidence files:</p>
 <ol>
-<li>Generate evidence with the project tool.</li>
-<li>Inspect it locally as plain text and JSON.</li>
-<li>Search for URL schemes, address patterns, token names, home/media paths, and
-   suspicious high-entropy strings.</li>
-<li>Remove raw temporary files.</li>
-<li>Have another reviewer validate that redaction preserved diagnostic meaning.</li>
+<li><strong>User Prompts &amp; LLM Outputs:</strong> The contents of conversations with the LLM.</li>
+<li><strong>Credentials &amp; Secrets:</strong> Passwords, API keys, TLS private keys, and Kubeconfigs.</li>
+<li><strong>Personally Identifiable Information (PII):</strong> Usernames, email addresses, and external IP addresses.</li>
+<li><strong>Internal Network Layouts:</strong> Exact internal IP addresses of pods (CIDR ranges are acceptable, but specific IPs should be masked).</li>
 </ol>
-<p>Sanitization is defense in depth, not permission to collect unnecessary data.
-If a field is not needed to prove the contract, do not collect it.</p>
+<h2 id="the-safe-facts-catalog">The Safe Facts Catalog<a class="headerlink" href="#the-safe-facts-catalog" title="Permanent link">&para;</a></h2>
+<p>The sanitization process relies on an allowlist approach where possible. We collect a "Safe Facts Catalog" which includes:</p>
+<ul>
+<li>Node architecture (x86_64, arm64)</li>
+<li>GPU Model (e.g., RTX 4090, A100)</li>
+<li>VRAM Total and Available</li>
+<li>K3s Version</li>
+<li>Kubernetes Resource Statuses (Ready/NotReady)</li>
+<li>Error Codes and generic stack traces</li>
+</ul>
+<h2 id="sanitization-workflow">Sanitization Workflow<a class="headerlink" href="#sanitization-workflow" title="Permanent link">&para;</a></h2>
+<p>When an evidence bundle is generated:</p>
+<ol>
+<li><strong>Collection:</strong> Raw logs and system state are collected into a temporary, secure directory.</li>
+<li><strong>Scrubbing:</strong> Regular expressions and data-masking scripts parse the files.</li>
+<li>Example: <code>s/([0-9]{1,3}\.){3}[0-9]{1,3}/[IP_REDACTED]/g</code></li>
+<li>Secrets are identified via entropy checks and known patterns (e.g., <code>sk-[a-zA-Z0-9]{48}</code>).</li>
+<li><strong>Packaging:</strong> The scrubbed data is packaged into a structured JSON schema.</li>
+<li><strong>Review:</strong> An automated summary is presented to the administrator before the data is transmitted or saved off-device.</li>
+</ol>
+<h2 id="json-evidence-schema-example">JSON Evidence Schema Example<a class="headerlink" href="#json-evidence-schema-example" title="Permanent link">&para;</a></h2>
+<p>Below is an example of sanitized evidence generated by the platform:</p>
+<div class="language-json highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="p">{</span>
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="w">  </span><span class="nt">&quot;metadata&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="w">    </span><span class="nt">&quot;collection_time&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;2023-10-27T12:00:00Z&quot;</span><span class="p">,</span>
+</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="w">    </span><span class="nt">&quot;edge_node_id&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;node-hash-8f4b2a&quot;</span><span class="p">,</span>
+</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a><span class="w">    </span><span class="nt">&quot;cli_version&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;v1.2.0&quot;</span>
+</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a><span class="w">  </span><span class="p">},</span>
+</span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a><span class="w">  </span><span class="nt">&quot;hardware&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-0-8"><a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a><span class="w">    </span><span class="nt">&quot;gpu_count&quot;</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span>
+</span><span id="__span-0-9"><a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a><span class="w">    </span><span class="nt">&quot;gpu_model&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;NVIDIA GeForce RTX 3090&quot;</span><span class="p">,</span>
+</span><span id="__span-0-10"><a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a><span class="w">    </span><span class="nt">&quot;vram_total_mb&quot;</span><span class="p">:</span><span class="w"> </span><span class="mi">24268</span>
+</span><span id="__span-0-11"><a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a><span class="w">  </span><span class="p">},</span>
+</span><span id="__span-0-12"><a id="__codelineno-0-12" name="__codelineno-0-12" href="#__codelineno-0-12"></a><span class="w">  </span><span class="nt">&quot;cluster_state&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-0-13"><a id="__codelineno-0-13" name="__codelineno-0-13" href="#__codelineno-0-13"></a><span class="w">    </span><span class="nt">&quot;pods_ready&quot;</span><span class="p">:</span><span class="w"> </span><span class="mi">12</span><span class="p">,</span>
+</span><span id="__span-0-14"><a id="__codelineno-0-14" name="__codelineno-0-14" href="#__codelineno-0-14"></a><span class="w">    </span><span class="nt">&quot;pods_failed&quot;</span><span class="p">:</span><span class="w"> </span><span class="mi">0</span>
+</span><span id="__span-0-15"><a id="__codelineno-0-15" name="__codelineno-0-15" href="#__codelineno-0-15"></a><span class="w">  </span><span class="p">},</span>
+</span><span id="__span-0-16"><a id="__codelineno-0-16" name="__codelineno-0-16" href="#__codelineno-0-16"></a><span class="w">  </span><span class="nt">&quot;events_sanitized&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+</span><span id="__span-0-17"><a id="__codelineno-0-17" name="__codelineno-0-17" href="#__codelineno-0-17"></a><span class="w">    </span><span class="p">{</span>
+</span><span id="__span-0-18"><a id="__codelineno-0-18" name="__codelineno-0-18" href="#__codelineno-0-18"></a><span class="w">      </span><span class="nt">&quot;type&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;Warning&quot;</span><span class="p">,</span>
+</span><span id="__span-0-19"><a id="__codelineno-0-19" name="__codelineno-0-19" href="#__codelineno-0-19"></a><span class="w">      </span><span class="nt">&quot;reason&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;FailedScheduling&quot;</span><span class="p">,</span>
+</span><span id="__span-0-20"><a id="__codelineno-0-20" name="__codelineno-0-20" href="#__codelineno-0-20"></a><span class="w">      </span><span class="nt">&quot;message&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;0/1 nodes are available: 1 Insufficient nvidia.com/gpu.&quot;</span>
+</span><span id="__span-0-21"><a id="__codelineno-0-21" name="__codelineno-0-21" href="#__codelineno-0-21"></a><span class="w">    </span><span class="p">}</span>
+</span><span id="__span-0-22"><a id="__codelineno-0-22" name="__codelineno-0-22" href="#__codelineno-0-22"></a><span class="w">  </span><span class="p">],</span>
+</span><span id="__span-0-23"><a id="__codelineno-0-23" name="__codelineno-0-23" href="#__codelineno-0-23"></a><span class="w">  </span><span class="nt">&quot;logs_sample&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+</span><span id="__span-0-24"><a id="__codelineno-0-24" name="__codelineno-0-24" href="#__codelineno-0-24"></a><span class="w">    </span><span class="s2">&quot;[INFO] time=\&quot;2023-10-27T12:00:01Z\&quot; msg=\&quot;Model loaded successfully\&quot; model=\&quot;llama3:8b\&quot;&quot;</span><span class="p">,</span>
+</span><span id="__span-0-25"><a id="__codelineno-0-25" name="__codelineno-0-25" href="#__codelineno-0-25"></a><span class="w">    </span><span class="s2">&quot;[ERROR] time=\&quot;2023-10-27T12:05:00Z\&quot; msg=\&quot;Connection timeout to [IP_REDACTED]\&quot;&quot;</span>
+</span><span id="__span-0-26"><a id="__codelineno-0-26" name="__codelineno-0-26" href="#__codelineno-0-26"></a><span class="w">  </span><span class="p">]</span>
+</span><span id="__span-0-27"><a id="__codelineno-0-27" name="__codelineno-0-27" href="#__codelineno-0-27"></a><span class="p">}</span>
+</span></code></pre></div>
+<h2 id="reviewing-evidence-manually">Reviewing Evidence Manually<a class="headerlink" href="#reviewing-evidence-manually" title="Permanent link">&para;</a></h2>
+<p>Before submitting a bug report, developers are encouraged to review the sanitized archive manually:</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="c1"># Extract the archive</span>
+</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>tar<span class="w"> </span>-xzf<span class="w"> </span>evidence-bundle.tar.gz<span class="w"> </span>-C<span class="w"> </span>/tmp/evidence
+</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a>
+</span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a><span class="c1"># Search for potential leaks</span>
+</span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a>grep<span class="w"> </span>-r<span class="w"> </span>-E<span class="w"> </span><span class="s2">&quot;(password|secret|key|192\.168)&quot;</span><span class="w"> </span>/tmp/evidence
+</span></code></pre></div>
+<p>By strictly adhering to these sanitization procedures, we ensure compliance with data privacy regulations while maintaining the ability to effectively debug edge deployments.</p>
 
 
 

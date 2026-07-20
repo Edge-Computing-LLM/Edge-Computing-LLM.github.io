@@ -29,7 +29,7 @@
     
     
       
-        <title>Access services - Edge Computing LLM</title>
+        <title>Accessing Services - Edge Computing LLM</title>
       
     
     
@@ -87,7 +87,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#access-services" class="md-skip">
+        <a href="#accessing-services" class="md-skip">
           Skip to content
         </a>
       
@@ -122,7 +122,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Access services
+              Accessing Services
             
           </span>
         </div>
@@ -1293,10 +1293,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#discover-first" class="md-nav__link">
+  <a href="#1-port-forwarding-overview" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Discover first
+        1. Port Forwarding Overview
       </span>
     </span>
   </a>
@@ -1304,10 +1304,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#common-tunnels" class="md-nav__link">
+  <a href="#2-open-webui-user-interface" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Common tunnels
+        2. Open WebUI (User Interface)
       </span>
     </span>
   </a>
@@ -1315,10 +1315,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#api-checks" class="md-nav__link">
+  <a href="#3-ollama-inference-api" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        API checks
+        3. Ollama (Inference API)
       </span>
     </span>
   </a>
@@ -1326,10 +1326,32 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#shared-access" class="md-nav__link">
+  <a href="#4-grafana-observability-dashboard" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Shared access
+        4. Grafana (Observability Dashboard)
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-prometheus-metrics-backend" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        5. Prometheus (Metrics Backend)
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-accessing-from-other-devices-on-the-lan" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        6. Accessing from Other Devices on the LAN
       </span>
     </span>
   </a>
@@ -2171,10 +2193,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#discover-first" class="md-nav__link">
+  <a href="#1-port-forwarding-overview" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Discover first
+        1. Port Forwarding Overview
       </span>
     </span>
   </a>
@@ -2182,10 +2204,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#common-tunnels" class="md-nav__link">
+  <a href="#2-open-webui-user-interface" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Common tunnels
+        2. Open WebUI (User Interface)
       </span>
     </span>
   </a>
@@ -2193,10 +2215,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#api-checks" class="md-nav__link">
+  <a href="#3-ollama-inference-api" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        API checks
+        3. Ollama (Inference API)
       </span>
     </span>
   </a>
@@ -2204,10 +2226,32 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#shared-access" class="md-nav__link">
+  <a href="#4-grafana-observability-dashboard" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Shared access
+        4. Grafana (Observability Dashboard)
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-prometheus-metrics-backend" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        5. Prometheus (Metrics Backend)
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-accessing-from-other-devices-on-the-lan" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        6. Accessing from Other Devices on the LAN
       </span>
     </span>
   </a>
@@ -2312,40 +2356,77 @@
   
 
 
-<h1 id="access-services">Access services<a class="headerlink" href="#access-services" title="Permanent link">&para;</a></h1>
-<p>The local profile keeps services inside the cluster. Use loopback port-forwarding
-for operator access and close it when finished.</p>
-<h2 id="discover-first">Discover first<a class="headerlink" href="#discover-first" title="Permanent link">&para;</a></h2>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>kubectl<span class="w"> </span>get<span class="w"> </span>services<span class="w"> </span>-n<span class="w"> </span>llm-observability
-</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>kubectl<span class="w"> </span>get<span class="w"> </span>endpointslices<span class="w"> </span>-n<span class="w"> </span>llm-observability
+<h1 id="accessing-services">Accessing Services<a class="headerlink" href="#accessing-services" title="Permanent link">&para;</a></h1>
+<p>This guide provides explicit instructions and commands for accessing the various user interfaces and APIs exposed by the Edge LLM platform.</p>
+<h2 id="1-port-forwarding-overview">1. Port Forwarding Overview<a class="headerlink" href="#1-port-forwarding-overview" title="Permanent link">&para;</a></h2>
+<p>Because this platform is designed for an edge deployment (often without a dedicated load balancer or ingress controller), we rely on <code>kubectl port-forward</code> to securely access services running inside the k3s cluster.</p>
+<h2 id="2-open-webui-user-interface">2. Open WebUI (User Interface)<a class="headerlink" href="#2-open-webui-user-interface" title="Permanent link">&para;</a></h2>
+<p>Open WebUI provides a ChatGPT-like interface for interacting with your models.</p>
+<p><strong>Command:</strong>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>kubectl<span class="w"> </span>port-forward<span class="w"> </span>svc/llm-stack-open-webui<span class="w"> </span>-n<span class="w"> </span>llm-observability<span class="w"> </span><span class="m">8080</span>:80
+</span></code></pre></div></p>
+<blockquote>
+<p>[!NOTE]
+The service exposes port 80 internally, but targets port 8080 on the container. We map it to 8080 on the host.</p>
+</blockquote>
+<p><strong>Access:</strong>
+Open your browser and navigate to: <code>http://localhost:8080</code></p>
+<p><strong>Initial Setup:</strong>
+The first user to register becomes the administrator.</p>
+<h2 id="3-ollama-inference-api">3. Ollama (Inference API)<a class="headerlink" href="#3-ollama-inference-api" title="Permanent link">&para;</a></h2>
+<p>Ollama provides a REST API compatible with OpenAI's format, making it easy to integrate with other tools.</p>
+<p><strong>Command:</strong>
+The Ollama service is configured as a NodePort or ClusterIP. To ensure reliable local access:
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>kubectl<span class="w"> </span>port-forward<span class="w"> </span>svc/ollama<span class="w"> </span>-n<span class="w"> </span>llm-observability<span class="w"> </span><span class="m">11434</span>:11434
+</span></code></pre></div></p>
+<p><strong>Health Check (Expected JSON Response):</strong>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>curl<span class="w"> </span>-s<span class="w"> </span>http://localhost:11434/api/tags<span class="w"> </span><span class="p">|</span><span class="w"> </span>jq<span class="w"> </span>.
 </span></code></pre></div>
-<h2 id="common-tunnels">Common tunnels<a class="headerlink" href="#common-tunnels" title="Permanent link">&para;</a></h2>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="c1"># Ollama</span>
-</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>kubectl<span class="w"> </span>-n<span class="w"> </span>llm-observability<span class="w"> </span>port-forward<span class="w"> </span>service/&lt;ollama-service&gt;<span class="w"> </span><span class="m">11434</span>:11434
-</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a>
-</span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a><span class="c1"># Open WebUI</span>
-</span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a>kubectl<span class="w"> </span>-n<span class="w"> </span>llm-observability<span class="w"> </span>port-forward<span class="w"> </span>service/&lt;open-webui-service&gt;<span class="w"> </span><span class="m">8080</span>:80
-</span><span id="__span-1-6"><a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a>
-</span><span id="__span-1-7"><a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a><span class="c1"># Grafana</span>
-</span><span id="__span-1-8"><a id="__codelineno-1-8" name="__codelineno-1-8" href="#__codelineno-1-8"></a>kubectl<span class="w"> </span>-n<span class="w"> </span>llm-observability<span class="w"> </span>port-forward<span class="w"> </span>service/&lt;grafana-service&gt;<span class="w"> </span><span class="m">3000</span>:80
-</span><span id="__span-1-9"><a id="__codelineno-1-9" name="__codelineno-1-9" href="#__codelineno-1-9"></a>
-</span><span id="__span-1-10"><a id="__codelineno-1-10" name="__codelineno-1-10" href="#__codelineno-1-10"></a><span class="c1"># Prometheus</span>
-</span><span id="__span-1-11"><a id="__codelineno-1-11" name="__codelineno-1-11" href="#__codelineno-1-11"></a>kubectl<span class="w"> </span>-n<span class="w"> </span>llm-observability<span class="w"> </span>port-forward<span class="w"> </span>service/&lt;prometheus-service&gt;<span class="w"> </span><span class="m">9090</span>:9090
+<div class="language-json highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="p">{</span>
+</span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a><span class="w">  </span><span class="nt">&quot;models&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+</span><span id="__span-3-3"><a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a><span class="w">    </span><span class="p">{</span>
+</span><span id="__span-3-4"><a id="__codelineno-3-4" name="__codelineno-3-4" href="#__codelineno-3-4"></a><span class="w">      </span><span class="nt">&quot;name&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;llama3.2:1b&quot;</span><span class="p">,</span>
+</span><span id="__span-3-5"><a id="__codelineno-3-5" name="__codelineno-3-5" href="#__codelineno-3-5"></a><span class="w">      </span><span class="nt">&quot;model&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;llama3.2:1b&quot;</span><span class="p">,</span>
+</span><span id="__span-3-6"><a id="__codelineno-3-6" name="__codelineno-3-6" href="#__codelineno-3-6"></a><span class="w">      </span><span class="nt">&quot;modified_at&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;2024-05-20T10:00:00.0000000Z&quot;</span><span class="p">,</span>
+</span><span id="__span-3-7"><a id="__codelineno-3-7" name="__codelineno-3-7" href="#__codelineno-3-7"></a><span class="w">      </span><span class="nt">&quot;size&quot;</span><span class="p">:</span><span class="w"> </span><span class="mi">1300000000</span><span class="p">,</span>
+</span><span id="__span-3-8"><a id="__codelineno-3-8" name="__codelineno-3-8" href="#__codelineno-3-8"></a><span class="w">      </span><span class="nt">&quot;digest&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;sha256:abcd...&quot;</span><span class="p">,</span>
+</span><span id="__span-3-9"><a id="__codelineno-3-9" name="__codelineno-3-9" href="#__codelineno-3-9"></a><span class="w">      </span><span class="nt">&quot;details&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-3-10"><a id="__codelineno-3-10" name="__codelineno-3-10" href="#__codelineno-3-10"></a><span class="w">        </span><span class="nt">&quot;parent_model&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;&quot;</span><span class="p">,</span>
+</span><span id="__span-3-11"><a id="__codelineno-3-11" name="__codelineno-3-11" href="#__codelineno-3-11"></a><span class="w">        </span><span class="nt">&quot;format&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;gguf&quot;</span><span class="p">,</span>
+</span><span id="__span-3-12"><a id="__codelineno-3-12" name="__codelineno-3-12" href="#__codelineno-3-12"></a><span class="w">        </span><span class="nt">&quot;family&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;llama&quot;</span><span class="p">,</span>
+</span><span id="__span-3-13"><a id="__codelineno-3-13" name="__codelineno-3-13" href="#__codelineno-3-13"></a><span class="w">        </span><span class="nt">&quot;families&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">&quot;llama&quot;</span><span class="p">],</span>
+</span><span id="__span-3-14"><a id="__codelineno-3-14" name="__codelineno-3-14" href="#__codelineno-3-14"></a><span class="w">        </span><span class="nt">&quot;parameter_size&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;1B&quot;</span><span class="p">,</span>
+</span><span id="__span-3-15"><a id="__codelineno-3-15" name="__codelineno-3-15" href="#__codelineno-3-15"></a><span class="w">        </span><span class="nt">&quot;quantization_level&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;Q8_0&quot;</span>
+</span><span id="__span-3-16"><a id="__codelineno-3-16" name="__codelineno-3-16" href="#__codelineno-3-16"></a><span class="w">      </span><span class="p">}</span>
+</span><span id="__span-3-17"><a id="__codelineno-3-17" name="__codelineno-3-17" href="#__codelineno-3-17"></a><span class="w">    </span><span class="p">}</span>
+</span><span id="__span-3-18"><a id="__codelineno-3-18" name="__codelineno-3-18" href="#__codelineno-3-18"></a><span class="w">  </span><span class="p">]</span>
+</span><span id="__span-3-19"><a id="__codelineno-3-19" name="__codelineno-3-19" href="#__codelineno-3-19"></a><span class="p">}</span>
+</span></code></pre></div></p>
+<h2 id="4-grafana-observability-dashboard">4. Grafana (Observability Dashboard)<a class="headerlink" href="#4-grafana-observability-dashboard" title="Permanent link">&para;</a></h2>
+<p>Grafana visualizes metrics collected from the host, GPU, and LLM inference engine.</p>
+<p><strong>Command:</strong>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a>kubectl<span class="w"> </span>port-forward<span class="w"> </span>svc/llm-stack-grafana<span class="w"> </span>-n<span class="w"> </span>llm-observability<span class="w"> </span><span class="m">3000</span>:80
+</span></code></pre></div></p>
+<p><strong>Access:</strong>
+Open your browser and navigate to: <code>http://localhost:3000</code></p>
+<p><strong>Credentials:</strong>
+- <strong>Username:</strong> <code>admin</code>
+- <strong>Password:</strong> Retrieved from the kubernetes secret created during helm installation:
+  <div class="language-bash highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a>kubectl<span class="w"> </span>get<span class="w"> </span>secret<span class="w"> </span>-n<span class="w"> </span>llm-observability<span class="w"> </span>llm-stack-grafana<span class="w"> </span>-o<span class="w"> </span><span class="nv">jsonpath</span><span class="o">=</span><span class="s2">&quot;{.data.admin-password}&quot;</span><span class="w"> </span><span class="p">|</span><span class="w"> </span>base64<span class="w"> </span>--decode<span class="w"> </span><span class="p">;</span><span class="w"> </span><span class="nb">echo</span>
+</span></code></pre></div></p>
+<h2 id="5-prometheus-metrics-backend">5. Prometheus (Metrics Backend)<a class="headerlink" href="#5-prometheus-metrics-backend" title="Permanent link">&para;</a></h2>
+<p>For querying raw metrics or debugging alert rules.</p>
+<p><strong>Command:</strong>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-6-1"><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a>kubectl<span class="w"> </span>port-forward<span class="w"> </span>svc/llm-stack-kube-prometheus-prometheus<span class="w"> </span>-n<span class="w"> </span>llm-observability<span class="w"> </span><span class="m">9090</span>:9090
+</span></code></pre></div></p>
+<p><strong>Access:</strong>
+Open your browser and navigate to: <code>http://localhost:9090</code></p>
+<h2 id="6-accessing-from-other-devices-on-the-lan">6. Accessing from Other Devices on the LAN<a class="headerlink" href="#6-accessing-from-other-devices-on-the-lan" title="Permanent link">&para;</a></h2>
+<p>If you need to access these services from another laptop or phone on the same local network, you can bind the port-forward to all interfaces (assuming your firewall allows it):</p>
+<p><div class="language-bash highlight"><pre><span></span><code><span id="__span-7-1"><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a><span class="c1"># Example for Open WebUI</span>
+</span><span id="__span-7-2"><a id="__codelineno-7-2" name="__codelineno-7-2" href="#__codelineno-7-2"></a>kubectl<span class="w"> </span>port-forward<span class="w"> </span>--address<span class="w"> </span><span class="m">0</span>.0.0.0<span class="w"> </span>svc/llm-stack-open-webui<span class="w"> </span>-n<span class="w"> </span>llm-observability<span class="w"> </span><span class="m">8080</span>:80
 </span></code></pre></div>
-<p>Open <code>http://127.0.0.1:&lt;port&gt;</code>. By default, <code>kubectl port-forward</code> listens on
-loopback; do not add <code>--address 0.0.0.0</code> to a development profile.</p>
-<h2 id="api-checks">API checks<a class="headerlink" href="#api-checks" title="Permanent link">&para;</a></h2>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>curl<span class="w"> </span>--fail<span class="w"> </span>http://127.0.0.1:11434/api/tags
-</span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>curl<span class="w"> </span>--fail<span class="w"> </span>http://127.0.0.1:9090/-/ready
-</span><span id="__span-2-3"><a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a>curl<span class="w"> </span>--fail<span class="w"> </span>http://127.0.0.1:3000/api/health
-</span></code></pre></div>
-<p>Avoid <code>curl -v</code> in evidence collection because verbose output can expose
-authorization headers.</p>
-<h2 id="shared-access">Shared access<a class="headerlink" href="#shared-access" title="Permanent link">&para;</a></h2>
-<p>For multi-user access, do not replace port-forwarding with a bare NodePort.
-Design TLS termination, authentication, authorization, network policies,
-rate limits, session security, and secret management together. Review
-<a href="../../security/hardening/">Hardening</a>.</p>
+Then, on the other device, navigate to <code>http://&lt;UBUNTU_HOST_IP&gt;:8080</code>.</p>
 
 
 

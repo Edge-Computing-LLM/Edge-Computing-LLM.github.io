@@ -29,7 +29,7 @@
     
     
       
-        <title>Prepare Ubuntu - Edge Computing LLM</title>
+        <title>Preparing the Ubuntu Host for the LLM Platform - Edge Computing LLM</title>
       
     
     
@@ -87,7 +87,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#prepare-ubuntu" class="md-skip">
+        <a href="#preparing-the-ubuntu-host-for-the-llm-platform" class="md-skip">
           Skip to content
         </a>
       
@@ -122,7 +122,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Prepare Ubuntu
+              Preparing the Ubuntu Host for the LLM Platform
             
           </span>
         </div>
@@ -1033,10 +1033,60 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#1-stabilize-the-host" class="md-nav__link">
+  <a href="#1-system-requirements-and-checks" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        1. Stabilize the host
+        1. System Requirements and Checks
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. System Requirements and Checks">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#kernel-and-os-verification" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Kernel and OS Verification
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#disk-space-planning" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Disk Space Planning
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#swap-management" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Swap Management
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-nvidia-driver-verification" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        2. NVIDIA Driver Verification
       </span>
     </span>
   </a>
@@ -1044,10 +1094,88 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#2-verify-the-driver" class="md-nav__link">
+  <a href="#3-k3s-installation-and-verification" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        2. Verify the driver
+        3. k3s Installation and Verification
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3. k3s Installation and Verification">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#installation" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Installation
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#verification" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Verification
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-installing-tooling-helm-go" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        4. Installing Tooling (Helm &amp; Go)
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="4. Installing Tooling (Helm &amp; Go)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#helm-installation" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Helm Installation
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#go-installation" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Go Installation
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-network-configuration-verification" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        5. Network Configuration Verification
       </span>
     </span>
   </a>
@@ -1055,32 +1183,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#3-verify-k3s-and-networking" class="md-nav__link">
+  <a href="#6-systemd-service-checks" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        3. Verify k3s and networking
-      </span>
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#4-preserve-a-clean-baseline" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        4. Preserve a clean baseline
-      </span>
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#k3s-packaged-components" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        k3s packaged components
+        6. Systemd Service Checks
       </span>
     </span>
   </a>
@@ -2182,10 +2288,60 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#1-stabilize-the-host" class="md-nav__link">
+  <a href="#1-system-requirements-and-checks" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        1. Stabilize the host
+        1. System Requirements and Checks
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. System Requirements and Checks">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#kernel-and-os-verification" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Kernel and OS Verification
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#disk-space-planning" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Disk Space Planning
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#swap-management" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Swap Management
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-nvidia-driver-verification" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        2. NVIDIA Driver Verification
       </span>
     </span>
   </a>
@@ -2193,10 +2349,88 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#2-verify-the-driver" class="md-nav__link">
+  <a href="#3-k3s-installation-and-verification" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        2. Verify the driver
+        3. k3s Installation and Verification
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3. k3s Installation and Verification">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#installation" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Installation
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#verification" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Verification
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-installing-tooling-helm-go" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        4. Installing Tooling (Helm &amp; Go)
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="4. Installing Tooling (Helm &amp; Go)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#helm-installation" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Helm Installation
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#go-installation" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Go Installation
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-network-configuration-verification" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        5. Network Configuration Verification
       </span>
     </span>
   </a>
@@ -2204,32 +2438,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#3-verify-k3s-and-networking" class="md-nav__link">
+  <a href="#6-systemd-service-checks" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        3. Verify k3s and networking
-      </span>
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#4-preserve-a-clean-baseline" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        4. Preserve a clean baseline
-      </span>
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#k3s-packaged-components" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        k3s packaged components
+        6. Systemd Service Checks
       </span>
     </span>
   </a>
@@ -2332,48 +2544,134 @@
   
 
 
-<h1 id="prepare-ubuntu">Prepare Ubuntu<a class="headerlink" href="#prepare-ubuntu" title="Permanent link">&para;</a></h1>
-<p>This page describes the contract expected by the project; it is not a generic
-NVIDIA driver installer. Use the distribution and NVIDIA documentation for the
-host driver, then let the project configure Kubernetes integration.</p>
-<h2 id="1-stabilize-the-host">1. Stabilize the host<a class="headerlink" href="#1-stabilize-the-host" title="Permanent link">&para;</a></h2>
-<ul>
-<li>Apply planned OS updates and reboot before cluster changes.</li>
-<li>Disable conflicting third-party container runtime customizations.</li>
-<li>Keep system time synchronized.</li>
-<li>Reserve disk space for k3s/containerd and the local-path provisioner.</li>
-<li>Record the intended node address and network interface privately.</li>
-</ul>
-<h2 id="2-verify-the-driver">2. Verify the driver<a class="headerlink" href="#2-verify-the-driver" title="Permanent link">&para;</a></h2>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>nvidia-smi
-</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>lsmod<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span><span class="s1">&#39;^nvidia&#39;</span>
+<h1 id="preparing-the-ubuntu-host-for-the-llm-platform">Preparing the Ubuntu Host for the LLM Platform<a class="headerlink" href="#preparing-the-ubuntu-host-for-the-llm-platform" title="Permanent link">&para;</a></h1>
+<p>This comprehensive guide details the necessary steps to prepare your Ubuntu host for deploying the Edge Computing LLM platform with NVIDIA GPU support.</p>
+<h2 id="1-system-requirements-and-checks">1. System Requirements and Checks<a class="headerlink" href="#1-system-requirements-and-checks" title="Permanent link">&para;</a></h2>
+<p>Before proceeding, ensure your system meets the basic requirements.</p>
+<h3 id="kernel-and-os-verification">Kernel and OS Verification<a class="headerlink" href="#kernel-and-os-verification" title="Permanent link">&para;</a></h3>
+<p>Verify that you are running a supported Ubuntu release (22.04 LTS or newer is recommended) and check your kernel version:</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>lsb_release<span class="w"> </span>-a
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>uname<span class="w"> </span>-r
 </span></code></pre></div>
-<p>The host command must work before GPU Operator troubleshooting begins. The CUDA
-version shown by <code>nvidia-smi</code> is the maximum driver capability, not proof that a
-CUDA toolkit is installed on the host.</p>
-<h2 id="3-verify-k3s-and-networking">3. Verify k3s and networking<a class="headerlink" href="#3-verify-k3s-and-networking" title="Permanent link">&para;</a></h2>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>sudo<span class="w"> </span>systemctl<span class="w"> </span>status<span class="w"> </span>k3s<span class="w"> </span>--no-pager
-</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>kubectl<span class="w"> </span>get<span class="w"> </span>nodes<span class="w"> </span>-o<span class="w"> </span>wide
-</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a>kubectl<span class="w"> </span>get<span class="w"> </span>pods<span class="w"> </span>-n<span class="w"> </span>kube-system
-</span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a>kubectl<span class="w"> </span>get<span class="w"> </span>--raw<span class="o">=</span><span class="s1">&#39;/readyz?verbose&#39;</span>
+<p><strong>Expected Output:</strong>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>No LSB modules are available.
+</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>Distributor ID: Ubuntu
+</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a>Description:    Ubuntu 22.04.4 LTS
+</span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a>Release:        22.04
+</span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a>Codename:       jammy
+</span><span id="__span-1-6"><a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a>
+</span><span id="__span-1-7"><a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a>5.15.0-101-generic
+</span></code></pre></div></p>
+<h3 id="disk-space-planning">Disk Space Planning<a class="headerlink" href="#disk-space-planning" title="Permanent link">&para;</a></h3>
+<p>You will need adequate disk space for container images, Helm charts, and large GGUF model weights.
+- <strong>System/Containers:</strong> ~10-15GB
+- <strong>Models:</strong> 5-20GB depending on your model selection (e.g., Llama 3 8B Q4 requires ~5GB).</p>
+<p>Verify available space on your primary partition:</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>df<span class="w"> </span>-h<span class="w"> </span>/
 </span></code></pre></div>
-<p>If the host address changed after k3s installation, the node object and k3s
-service arguments can disagree. Correct the k3s node address using the intended
-interface/address, restart k3s during a maintenance window, and re-run the
-readiness checks. Never paste a real host address into a public issue.</p>
-<h2 id="4-preserve-a-clean-baseline">4. Preserve a clean baseline<a class="headerlink" href="#4-preserve-a-clean-baseline" title="Permanent link">&para;</a></h2>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>kubectl<span class="w"> </span>get<span class="w"> </span>all<span class="w"> </span>-A
-</span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>helm<span class="w"> </span>list<span class="w"> </span>-A
-</span><span id="__span-2-3"><a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a>kubectl<span class="w"> </span>get<span class="w"> </span>storageclass
-</span><span id="__span-2-4"><a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a>kubectl<span class="w"> </span>get<span class="w"> </span>pvc<span class="w"> </span>-A
+<p><strong>Expected Output:</strong>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>Filesystem      Size  Used Avail Use% Mounted on
+</span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a>/dev/nvme0n1p2  234G   45G  177G  21% /
+</span></code></pre></div></p>
+<blockquote>
+<p>[!WARNING]
+Running out of disk space during model pulls or container execution will cause pods to fail or become Evicted. Ensure at least 30GB of free space is available before starting.</p>
+</blockquote>
+<h3 id="swap-management">Swap Management<a class="headerlink" href="#swap-management" title="Permanent link">&para;</a></h3>
+<p>Kubernetes traditionally requires swap to be disabled, though k3s supports it. For optimal performance with memory-mapped LLMs, we recommend disabling swap to prevent paging VRAM/RAM to slow disks.</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a>sudo<span class="w"> </span>swapoff<span class="w"> </span>-a
 </span></code></pre></div>
-<p>Save only a private operational snapshot. Public evidence should record pass/fail
-facts and component versions, not raw object dumps.</p>
-<h2 id="k3s-packaged-components">k3s packaged components<a class="headerlink" href="#k3s-packaged-components" title="Permanent link">&para;</a></h2>
-<p>CoreDNS, metrics-server, and local-path-provisioner are normal k3s components.
-They are not Helm releases from this project. Disabling optional packaged
-components such as Traefik is a host policy choice; document it before assuming
-Ingress is available.</p>
+<p>To make this permanent, edit <code>/etc/fstab</code> and comment out the swap line:</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a>sudo<span class="w"> </span>sed<span class="w"> </span>-i<span class="w"> </span><span class="s1">&#39;/ swap / s/^\(.*\)$/#\1/g&#39;</span><span class="w"> </span>/etc/fstab
+</span></code></pre></div>
+<h2 id="2-nvidia-driver-verification">2. NVIDIA Driver Verification<a class="headerlink" href="#2-nvidia-driver-verification" title="Permanent link">&para;</a></h2>
+<p>The NVIDIA driver must be installed on the host. We do <strong>not</strong> install the CUDA toolkit or container toolkit on the host directly; the GPU Operator will handle that inside the cluster.</p>
+<p>Check if the driver is loaded:</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-6-1"><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a>nvidia-smi
+</span></code></pre></div>
+<p><strong>Expected Output:</strong>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-7-1"><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a>+-----------------------------------------------------------------------------------------+
+</span><span id="__span-7-2"><a id="__codelineno-7-2" name="__codelineno-7-2" href="#__codelineno-7-2"></a>| NVIDIA-SMI 535.183.01             Driver Version: 535.183.01     CUDA Version: 12.2     |
+</span><span id="__span-7-3"><a id="__codelineno-7-3" name="__codelineno-7-3" href="#__codelineno-7-3"></a>|-----------------------------------------+------------------------+----------------------+
+</span><span id="__span-7-4"><a id="__codelineno-7-4" name="__codelineno-7-4" href="#__codelineno-7-4"></a>| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+</span><span id="__span-7-5"><a id="__codelineno-7-5" name="__codelineno-7-5" href="#__codelineno-7-5"></a>| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+</span><span id="__span-7-6"><a id="__codelineno-7-6" name="__codelineno-7-6" href="#__codelineno-7-6"></a>|                                         |                        |               MIG M. |
+</span><span id="__span-7-7"><a id="__codelineno-7-7" name="__codelineno-7-7" href="#__codelineno-7-7"></a>|=========================================+========================+======================|
+</span><span id="__span-7-8"><a id="__codelineno-7-8" name="__codelineno-7-8" href="#__codelineno-7-8"></a>|   0  NVIDIA GeForce RTX 3060        Off |   00000000:01:00.0  On |                  N/A |
+</span><span id="__span-7-9"><a id="__codelineno-7-9" name="__codelineno-7-9" href="#__codelineno-7-9"></a>|  0%   45C    P8             14W /  170W |     558MiB /  12288MiB |      1%      Default |
+</span><span id="__span-7-10"><a id="__codelineno-7-10" name="__codelineno-7-10" href="#__codelineno-7-10"></a>|                                         |                        |                  N/A |
+</span><span id="__span-7-11"><a id="__codelineno-7-11" name="__codelineno-7-11" href="#__codelineno-7-11"></a>+-----------------------------------------+------------------------+----------------------+
+</span></code></pre></div></p>
+<p>If <code>nvidia-smi</code> is not found, install the driver:</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-8-1"><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a>sudo<span class="w"> </span>ubuntu-drivers<span class="w"> </span>autoinstall
+</span><span id="__span-8-2"><a id="__codelineno-8-2" name="__codelineno-8-2" href="#__codelineno-8-2"></a>sudo<span class="w"> </span>reboot
+</span></code></pre></div>
+<h2 id="3-k3s-installation-and-verification">3. k3s Installation and Verification<a class="headerlink" href="#3-k3s-installation-and-verification" title="Permanent link">&para;</a></h2>
+<p>k3s is our chosen lightweight Kubernetes distribution.</p>
+<h3 id="installation">Installation<a class="headerlink" href="#installation" title="Permanent link">&para;</a></h3>
+<p>Install k3s without the built-in Traefik ingress (we use node ports or explicit port forwards for simplicity) and without local-storage (if using a different provisioner, though local-path is fine for edge).</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-9-1"><a id="__codelineno-9-1" name="__codelineno-9-1" href="#__codelineno-9-1"></a>curl<span class="w"> </span>-sfL<span class="w"> </span>https://get.k3s.io<span class="w"> </span><span class="p">|</span><span class="w"> </span>sh<span class="w"> </span>-s<span class="w"> </span>-<span class="w"> </span>--disable<span class="w"> </span>traefik<span class="w"> </span>--write-kubeconfig-mode<span class="w"> </span><span class="m">644</span>
+</span></code></pre></div>
+<h3 id="verification">Verification<a class="headerlink" href="#verification" title="Permanent link">&para;</a></h3>
+<p>Check the node status:</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-10-1"><a id="__codelineno-10-1" name="__codelineno-10-1" href="#__codelineno-10-1"></a>kubectl<span class="w"> </span>get<span class="w"> </span>nodes
+</span></code></pre></div>
+<p><strong>Expected Output:</strong>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-11-1"><a id="__codelineno-11-1" name="__codelineno-11-1" href="#__codelineno-11-1"></a>NAME          STATUS   ROLES                  AGE   VERSION
+</span><span id="__span-11-2"><a id="__codelineno-11-2" name="__codelineno-11-2" href="#__codelineno-11-2"></a>ubuntu-host   Ready    control-plane,master   1m    v1.29.3+k3s1
+</span></code></pre></div></p>
+<p>Check the core k3s components:</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-12-1"><a id="__codelineno-12-1" name="__codelineno-12-1" href="#__codelineno-12-1"></a>kubectl<span class="w"> </span>get<span class="w"> </span>pods<span class="w"> </span>-n<span class="w"> </span>kube-system
+</span></code></pre></div>
+<p><strong>Expected Output:</strong>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-13-1"><a id="__codelineno-13-1" name="__codelineno-13-1" href="#__codelineno-13-1"></a>NAME                                      READY   STATUS    RESTARTS   AGE
+</span><span id="__span-13-2"><a id="__codelineno-13-2" name="__codelineno-13-2" href="#__codelineno-13-2"></a>coredns-6799fbcd5-xg9pk                   1/1     Running   0          2m
+</span><span id="__span-13-3"><a id="__codelineno-13-3" name="__codelineno-13-3" href="#__codelineno-13-3"></a>local-path-provisioner-84db5d44d9-b42lm   1/1     Running   0          2m
+</span><span id="__span-13-4"><a id="__codelineno-13-4" name="__codelineno-13-4" href="#__codelineno-13-4"></a>metrics-server-67c658944b-4qtz8           1/1     Running   0          2m
+</span></code></pre></div></p>
+<h2 id="4-installing-tooling-helm-go">4. Installing Tooling (Helm &amp; Go)<a class="headerlink" href="#4-installing-tooling-helm-go" title="Permanent link">&para;</a></h2>
+<h3 id="helm-installation">Helm Installation<a class="headerlink" href="#helm-installation" title="Permanent link">&para;</a></h3>
+<p>Helm is required to deploy the GPU Operator and our custom LLM Observability Stack.</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-14-1"><a id="__codelineno-14-1" name="__codelineno-14-1" href="#__codelineno-14-1"></a>curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>get_helm.sh<span class="w"> </span>https://raw.githubusercontent.com/helm/helm/main/scripts/get-helm-3
+</span><span id="__span-14-2"><a id="__codelineno-14-2" name="__codelineno-14-2" href="#__codelineno-14-2"></a>chmod<span class="w"> </span><span class="m">700</span><span class="w"> </span>get_helm.sh
+</span><span id="__span-14-3"><a id="__codelineno-14-3" name="__codelineno-14-3" href="#__codelineno-14-3"></a>./get_helm.sh
+</span></code></pre></div>
+<p>Verify installation:</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-15-1"><a id="__codelineno-15-1" name="__codelineno-15-1" href="#__codelineno-15-1"></a>helm<span class="w"> </span>version
+</span></code></pre></div>
+<h3 id="go-installation">Go Installation<a class="headerlink" href="#go-installation" title="Permanent link">&para;</a></h3>
+<p>Go is required to build and run the <code>edge-cli</code> tool.</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-16-1"><a id="__codelineno-16-1" name="__codelineno-16-1" href="#__codelineno-16-1"></a>wget<span class="w"> </span>https://go.dev/dl/go1.22.2.linux-amd64.tar.gz
+</span><span id="__span-16-2"><a id="__codelineno-16-2" name="__codelineno-16-2" href="#__codelineno-16-2"></a>sudo<span class="w"> </span>rm<span class="w"> </span>-rf<span class="w"> </span>/usr/local/go
+</span><span id="__span-16-3"><a id="__codelineno-16-3" name="__codelineno-16-3" href="#__codelineno-16-3"></a>sudo<span class="w"> </span>tar<span class="w"> </span>-C<span class="w"> </span>/usr/local<span class="w"> </span>-xzf<span class="w"> </span>go1.22.2.linux-amd64.tar.gz
+</span><span id="__span-16-4"><a id="__codelineno-16-4" name="__codelineno-16-4" href="#__codelineno-16-4"></a><span class="nb">echo</span><span class="w"> </span><span class="s1">&#39;export PATH=$PATH:/usr/local/go/bin&#39;</span><span class="w"> </span>&gt;&gt;<span class="w"> </span>~/.bashrc
+</span><span id="__span-16-5"><a id="__codelineno-16-5" name="__codelineno-16-5" href="#__codelineno-16-5"></a><span class="nb">source</span><span class="w"> </span>~/.bashrc
+</span></code></pre></div>
+<p>Verify installation:</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-17-1"><a id="__codelineno-17-1" name="__codelineno-17-1" href="#__codelineno-17-1"></a>go<span class="w"> </span>version
+</span></code></pre></div>
+<p><strong>Expected Output:</strong>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-18-1"><a id="__codelineno-18-1" name="__codelineno-18-1" href="#__codelineno-18-1"></a>go version go1.22.2 linux/amd64
+</span></code></pre></div></p>
+<h2 id="5-network-configuration-verification">5. Network Configuration Verification<a class="headerlink" href="#5-network-configuration-verification" title="Permanent link">&para;</a></h2>
+<p>Ensure your host networking allows traffic on standard k3s ports (e.g., 6443 for API server) if accessing remotely. For local edge access, ensure <code>localhost</code> resolution is working correctly.</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-19-1"><a id="__codelineno-19-1" name="__codelineno-19-1" href="#__codelineno-19-1"></a>ping<span class="w"> </span>-c<span class="w"> </span><span class="m">2</span><span class="w"> </span>localhost
+</span></code></pre></div>
+<blockquote>
+<p>[!TIP]
+If you plan to access services from other machines on the LAN, ensure the host's UFW (Uncomplicated Firewall) is either disabled or configured to allow incoming connections to NodePorts.</p>
+</blockquote>
+<h2 id="6-systemd-service-checks">6. Systemd Service Checks<a class="headerlink" href="#6-systemd-service-checks" title="Permanent link">&para;</a></h2>
+<p>Verify that the k3s service is active and enabled to start on boot:</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-20-1"><a id="__codelineno-20-1" name="__codelineno-20-1" href="#__codelineno-20-1"></a>systemctl<span class="w"> </span>status<span class="w"> </span>k3s
+</span></code></pre></div>
+<p><strong>Expected Output:</strong>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-21-1"><a id="__codelineno-21-1" name="__codelineno-21-1" href="#__codelineno-21-1"></a>● k3s.service - Lightweight Kubernetes
+</span><span id="__span-21-2"><a id="__codelineno-21-2" name="__codelineno-21-2" href="#__codelineno-21-2"></a>     Loaded: loaded (/etc/systemd/system/k3s.service; enabled; vendor preset: enabled)
+</span><span id="__span-21-3"><a id="__codelineno-21-3" name="__codelineno-21-3" href="#__codelineno-21-3"></a>     Active: active (running) since Mon 2024-05-20 10:00:00 UTC; 5min ago
+</span><span id="__span-21-4"><a id="__codelineno-21-4" name="__codelineno-21-4" href="#__codelineno-21-4"></a>       Docs: https://k3s.io
+</span></code></pre></div></p>
+<p>You are now ready to install the NVIDIA Layer.</p>
 
 
 

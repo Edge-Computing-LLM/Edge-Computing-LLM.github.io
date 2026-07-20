@@ -29,7 +29,7 @@
     
     
       
-        <title>Add a GGUF model - Edge Computing LLM</title>
+        <title>Guide: Adding a New Model - Edge Computing LLM</title>
       
     
     
@@ -87,7 +87,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#add-a-gguf-model" class="md-skip">
+        <a href="#guide-adding-a-new-model" class="md-skip">
           Skip to content
         </a>
       
@@ -122,7 +122,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Add a GGUF model
+              Guide: Adding a New Model
             
           </span>
         </div>
@@ -1695,10 +1695,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#1-establish-provenance" class="md-nav__link">
+  <a href="#overview" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        1. Establish provenance
+        Overview
       </span>
     </span>
   </a>
@@ -1706,10 +1706,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#2-add-deployment-artifacts" class="md-nav__link">
+  <a href="#step-1-create-a-modelfile" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        2. Add deployment artifacts
+        Step 1: Create a Modelfile
       </span>
     </span>
   </a>
@@ -1717,10 +1717,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#3-tune-on-the-target-class" class="md-nav__link">
+  <a href="#step-2-add-values-overlay" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        3. Tune on the target class
+        Step 2: Add Values Overlay
       </span>
     </span>
   </a>
@@ -1728,10 +1728,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#4-extend-validation" class="md-nav__link">
+  <a href="#step-3-update-gguf-observability-catalog" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        4. Extend validation
+        Step 3: Update GGUF Observability Catalog
       </span>
     </span>
   </a>
@@ -1739,10 +1739,32 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#5-document-and-review" class="md-nav__link">
+  <a href="#step-4-update-the-test-matrix" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        5. Document and review
+        Step 4: Update the Test Matrix
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#step-5-testing-the-model-locally" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Step 5: Testing the Model Locally
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#step-6-documentation" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Step 6: Documentation
       </span>
     </span>
   </a>
@@ -2182,10 +2204,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#1-establish-provenance" class="md-nav__link">
+  <a href="#overview" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        1. Establish provenance
+        Overview
       </span>
     </span>
   </a>
@@ -2193,10 +2215,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#2-add-deployment-artifacts" class="md-nav__link">
+  <a href="#step-1-create-a-modelfile" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        2. Add deployment artifacts
+        Step 1: Create a Modelfile
       </span>
     </span>
   </a>
@@ -2204,10 +2226,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#3-tune-on-the-target-class" class="md-nav__link">
+  <a href="#step-2-add-values-overlay" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        3. Tune on the target class
+        Step 2: Add Values Overlay
       </span>
     </span>
   </a>
@@ -2215,10 +2237,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#4-extend-validation" class="md-nav__link">
+  <a href="#step-3-update-gguf-observability-catalog" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        4. Extend validation
+        Step 3: Update GGUF Observability Catalog
       </span>
     </span>
   </a>
@@ -2226,10 +2248,32 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#5-document-and-review" class="md-nav__link">
+  <a href="#step-4-update-the-test-matrix" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        5. Document and review
+        Step 4: Update the Test Matrix
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#step-5-testing-the-model-locally" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Step 5: Testing the Model Locally
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#step-6-documentation" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Step 6: Documentation
       </span>
     </span>
   </a>
@@ -2330,40 +2374,96 @@
   
 
 
-<h1 id="add-a-gguf-model">Add a GGUF model<a class="headerlink" href="#add-a-gguf-model" title="Permanent link">&para;</a></h1>
-<p>Adding a model is primarily a Layer 2 and validation-catalog change.</p>
-<h2 id="1-establish-provenance">1. Establish provenance<a class="headerlink" href="#1-establish-provenance" title="Permanent link">&para;</a></h2>
-<p>Record the upstream project, license, exact filename/tag, quantization, checksum,
-and any redistribution restriction. Do not add the weight to Git.</p>
-<h2 id="2-add-deployment-artifacts">2. Add deployment artifacts<a class="headerlink" href="#2-add-deployment-artifacts" title="Permanent link">&para;</a></h2>
-<p>In <code>llm-observability-stack</code>:</p>
+<h1 id="guide-adding-a-new-model">Guide: Adding a New Model<a class="headerlink" href="#guide-adding-a-new-model" title="Permanent link">&para;</a></h1>
+<p>This guide outlines the end-to-end process for adding a new LLM (Large Language Model) to the Edge Computing platform.</p>
+<h2 id="overview">Overview<a class="headerlink" href="#overview" title="Permanent link">&para;</a></h2>
+<p>Adding a model involves several steps across multiple repositories:
+1. Creating a Modelfile.
+2. Updating Helm values overlays.
+3. Updating the observability catalog.
+4. Adding tests to the matrix.
+5. Documenting the model.</p>
+<h2 id="step-1-create-a-modelfile">Step 1: Create a Modelfile<a class="headerlink" href="#step-1-create-a-modelfile" title="Permanent link">&para;</a></h2>
+<p>The <code>edge-computing-openai</code> repository (or the designated models repo) contains Modelfiles that define how Ollama should run the model.</p>
 <ol>
-<li>add a model-qualified Modelfile;</li>
-<li>add a values overlay that selects the served alias and source;</li>
-<li>use conservative context, batch, and GPU layers;</li>
-<li>update chart/readme profile references;</li>
-<li>render all supported profiles to ensure no regression.</li>
+<li>Navigate to the models directory:
+   <div class="language-bash highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nb">cd</span><span class="w"> </span>edge-computing-openai/models
+</span></code></pre></div></li>
+<li>Create a new directory for the model (e.g., <code>mistral-nemo</code>).</li>
+<li>Create a <code>Modelfile</code>:
+   <div class="language-dockerfile highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="k">FROM</span><span class="w"> </span><span class="s">mistral-nemo:12b-instruct-2407-q4_K_M</span>
+</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>
+</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a><span class="c"># Set context window</span>
+</span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a>PARAMETER<span class="w"> </span>num_ctx<span class="w"> </span><span class="m">8192</span>
+</span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a>
+</span><span id="__span-1-6"><a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a><span class="c"># Set system prompt</span>
+</span><span id="__span-1-7"><a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a>SYSTEM<span class="w"> </span><span class="s2">&quot;&quot;&quot;</span>
+</span><span id="__span-1-8"><a id="__codelineno-1-8" name="__codelineno-1-8" href="#__codelineno-1-8"></a>You<span class="w"> </span>are<span class="w"> </span>a<span class="w"> </span>helpful,<span class="w"> </span>secure,<span class="w"> </span>and<span class="w"> </span>precise<span class="w"> </span>AI<span class="w"> </span>assistant<span class="w"> </span>running<span class="w"> </span>on<span class="w"> </span>an<span class="w"> </span>edge<span class="w"> </span>device.
+</span><span id="__span-1-9"><a id="__codelineno-1-9" name="__codelineno-1-9" href="#__codelineno-1-9"></a>Always<span class="w"> </span>provide<span class="w"> </span>factual<span class="w"> </span>information<span class="w"> </span>and<span class="w"> </span>decline<span class="w"> </span>requests<span class="w"> </span>that<span class="w"> </span>violate<span class="w"> </span>safety<span class="w"> </span>guidelines.
+</span><span id="__span-1-10"><a id="__codelineno-1-10" name="__codelineno-1-10" href="#__codelineno-1-10"></a><span class="s2">&quot;&quot;&quot;</span>
+</span></code></pre></div></li>
 </ol>
-<h2 id="3-tune-on-the-target-class">3. Tune on the target class<a class="headerlink" href="#3-tune-on-the-target-class" title="Permanent link">&para;</a></h2>
-<p>Unload other models, measure idle VRAM, deploy the new profile, and increase
-offloaded layers gradually. Measure total VRAM, system RAM, processor split,
-load time, and a fixed smoke duration. Stop below the operational guardrail.</p>
-<h2 id="4-extend-validation">4. Extend validation<a class="headerlink" href="#4-extend-validation" title="Permanent link">&para;</a></h2>
-<p>No Go source change is normally required in <code>gguf-observability</code>. Supply the new
-alias and expected parameters:</p>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>./bin/gguf-observe<span class="w"> </span><span class="se">\</span>
-</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="w">  </span>--model<span class="w"> </span>&lt;served-model-name&gt;<span class="w"> </span><span class="se">\</span>
-</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="w">  </span>--vram-ceiling-mib<span class="w"> </span>&lt;ceiling&gt;<span class="w"> </span><span class="se">\</span>
-</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="w">  </span>--expected-num-gpu<span class="w"> </span>&lt;layers&gt;<span class="w"> </span><span class="se">\</span>
-</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a><span class="w">  </span>--expected-num-ctx<span class="w"> </span>&lt;context&gt;<span class="w"> </span><span class="se">\</span>
-</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a><span class="w">  </span>--expected-num-batch<span class="w"> </span>&lt;batch&gt;<span class="w"> </span><span class="se">\</span>
-</span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a><span class="w">  </span>validate
-</span></code></pre></div>
-<p>Add the profile to its catalog and the cross-repository test matrix.</p>
-<h2 id="5-document-and-review">5. Document and review<a class="headerlink" href="#5-document-and-review" title="Permanent link">&para;</a></h2>
-<p>Document supported hardware, source requirements, parameter rationale,
-limitations, and rollback. Never include the prompt/response used for smoke
-testing in committed evidence.</p>
+<h2 id="step-2-add-values-overlay">Step 2: Add Values Overlay<a class="headerlink" href="#step-2-add-values-overlay" title="Permanent link">&para;</a></h2>
+<p>Update the <code>edge-cli</code> profiles to include the new model in the appropriate tier (<code>lite</code>, <code>standard</code>, or <code>heavy</code>).</p>
+<ol>
+<li>Open <code>edge-cli/internal/config/profiles.go</code> or the relevant YAML configurations.</li>
+<li>Add the model to the profile configuration. For example, in <code>profiles/standard.yaml</code>:
+   <div class="language-yaml highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="nt">ollama</span><span class="p">:</span>
+</span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a><span class="w">  </span><span class="nt">models</span><span class="p">:</span>
+</span><span id="__span-2-3"><a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a><span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">llama3:8b</span>
+</span><span id="__span-2-4"><a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a><span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">mistral-nemo:12b</span><span class="w"> </span><span class="c1"># New model</span>
+</span><span id="__span-2-5"><a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a><span class="w">      </span><span class="nt">preload</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">true</span>
+</span></code></pre></div></li>
+</ol>
+<h2 id="step-3-update-gguf-observability-catalog">Step 3: Update GGUF Observability Catalog<a class="headerlink" href="#step-3-update-gguf-observability-catalog" title="Permanent link">&para;</a></h2>
+<p>To ensure the new model is tracked properly in Grafana dashboards, update the <code>gguf-observability</code> catalog.</p>
+<ol>
+<li>Open <code>gguf-observability/catalog/models.yaml</code>.</li>
+<li>Add the model metadata:
+   <div class="language-yaml highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">id</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">mistral-nemo-12b</span>
+</span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a><span class="w">  </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Mistral Nemo 12B</span>
+</span><span id="__span-3-3"><a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a><span class="w">  </span><span class="nt">family</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">mistral</span>
+</span><span id="__span-3-4"><a id="__codelineno-3-4" name="__codelineno-3-4" href="#__codelineno-3-4"></a><span class="w">  </span><span class="nt">quantization</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">q4_K_M</span>
+</span><span id="__span-3-5"><a id="__codelineno-3-5" name="__codelineno-3-5" href="#__codelineno-3-5"></a><span class="w">  </span><span class="nt">vram_required_mb</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">8500</span>
+</span><span id="__span-3-6"><a id="__codelineno-3-6" name="__codelineno-3-6" href="#__codelineno-3-6"></a><span class="w">  </span><span class="nt">recommended_profile</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">standard</span>
+</span></code></pre></div></li>
+</ol>
+<h2 id="step-4-update-the-test-matrix">Step 4: Update the Test Matrix<a class="headerlink" href="#step-4-update-the-test-matrix" title="Permanent link">&para;</a></h2>
+<p>Ensure the new model is validated during CI/CD.</p>
+<ol>
+<li>Open <code>edge-llm-tests/matrix/models.json</code>.</li>
+<li>Add the model entry:
+   <div class="language-json highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="p">{</span>
+</span><span id="__span-4-2"><a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a><span class="w">  </span><span class="nt">&quot;name&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;mistral-nemo:12b&quot;</span><span class="p">,</span>
+</span><span id="__span-4-3"><a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a><span class="w">  </span><span class="nt">&quot;profile&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;standard&quot;</span><span class="p">,</span>
+</span><span id="__span-4-4"><a id="__codelineno-4-4" name="__codelineno-4-4" href="#__codelineno-4-4"></a><span class="w">  </span><span class="nt">&quot;tests&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">&quot;load&quot;</span><span class="p">,</span><span class="w"> </span><span class="s2">&quot;inference&quot;</span><span class="p">,</span><span class="w"> </span><span class="s2">&quot;vram_limit&quot;</span><span class="p">]</span>
+</span><span id="__span-4-5"><a id="__codelineno-4-5" name="__codelineno-4-5" href="#__codelineno-4-5"></a><span class="p">}</span>
+</span></code></pre></div></li>
+</ol>
+<h2 id="step-5-testing-the-model-locally">Step 5: Testing the Model Locally<a class="headerlink" href="#step-5-testing-the-model-locally" title="Permanent link">&para;</a></h2>
+<p>Before committing, verify the model works on your local edge cluster:</p>
+<ol>
+<li>Apply the updated profile:
+   <div class="language-bash highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a>edge-cli<span class="w"> </span>apply<span class="w"> </span>--profile<span class="w"> </span>standard
+</span></code></pre></div></li>
+<li>Wait for the model to pull and load:
+   <div class="language-bash highlight"><pre><span></span><code><span id="__span-6-1"><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a>kubectl<span class="w"> </span>logs<span class="w"> </span>-n<span class="w"> </span>llm-observability<span class="w"> </span>deployment/ollama<span class="w"> </span>-f
+</span></code></pre></div></li>
+<li>Run inference via the CLI or Open WebUI:
+   <div class="language-bash highlight"><pre><span></span><code><span id="__span-7-1"><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a>curl<span class="w"> </span>-X<span class="w"> </span>POST<span class="w"> </span>http://localhost:11434/api/generate<span class="w"> </span>-d<span class="w"> </span><span class="s1">&#39;{</span>
+</span><span id="__span-7-2"><a id="__codelineno-7-2" name="__codelineno-7-2" href="#__codelineno-7-2"></a><span class="s1">  &quot;model&quot;: &quot;mistral-nemo:12b&quot;,</span>
+</span><span id="__span-7-3"><a id="__codelineno-7-3" name="__codelineno-7-3" href="#__codelineno-7-3"></a><span class="s1">  &quot;prompt&quot;: &quot;Explain edge computing briefly.&quot;,</span>
+</span><span id="__span-7-4"><a id="__codelineno-7-4" name="__codelineno-7-4" href="#__codelineno-7-4"></a><span class="s1">  &quot;stream&quot;: false</span>
+</span><span id="__span-7-5"><a id="__codelineno-7-5" name="__codelineno-7-5" href="#__codelineno-7-5"></a><span class="s1">}&#39;</span>
+</span></code></pre></div></li>
+</ol>
+<h2 id="step-6-documentation">Step 6: Documentation<a class="headerlink" href="#step-6-documentation" title="Permanent link">&para;</a></h2>
+<p>Update the user-facing documentation to announce the new model.</p>
+<ol>
+<li>Update <code>docs/reference/profiles-services.md</code> to list the model under the correct profile.</li>
+<li>Add any specific quirks or requirements (e.g., "Requires minimum 10GB VRAM") to <code>docs/faq.md</code>.</li>
+</ol>
+<p>Once all steps are complete, submit PRs to the respective repositories.</p>
 
 
 

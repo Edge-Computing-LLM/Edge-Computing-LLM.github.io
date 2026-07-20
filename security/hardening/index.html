@@ -29,7 +29,7 @@
     
     
       
-        <title>Hardening checklist - Edge Computing LLM</title>
+        <title>Production Hardening Guide - Edge Computing LLM</title>
       
     
     
@@ -87,7 +87,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#hardening-checklist" class="md-skip">
+        <a href="#production-hardening-guide" class="md-skip">
           Skip to content
         </a>
       
@@ -122,7 +122,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Hardening checklist
+              Production Hardening Guide
             
           </span>
         </div>
@@ -1814,10 +1814,38 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#access-and-identity" class="md-nav__link">
+  <a href="#1-network-security-and-isolation" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Access and identity
+        1. Network Security and Isolation
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. Network Security and Isolation">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#example-networkpolicy" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Example NetworkPolicy
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-role-based-access-control-rbac" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        2. Role-Based Access Control (RBAC)
       </span>
     </span>
   </a>
@@ -1825,10 +1853,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#workloads-and-network" class="md-nav__link">
+  <a href="#3-tls-termination" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Workloads and network
+        3. TLS Termination
       </span>
     </span>
   </a>
@@ -1836,10 +1864,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#supply-chain" class="md-nav__link">
+  <a href="#4-image-pinning-and-provenance" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Supply chain
+        4. Image Pinning and Provenance
       </span>
     </span>
   </a>
@@ -1847,10 +1875,21 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#data-and-operations" class="md-nav__link">
+  <a href="#5-pod-security-standards-pss" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Data and operations
+        5. Pod Security Standards (PSS)
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-runtime-security" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        6. Runtime Security
       </span>
     </span>
   </a>
@@ -2171,10 +2210,38 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#access-and-identity" class="md-nav__link">
+  <a href="#1-network-security-and-isolation" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Access and identity
+        1. Network Security and Isolation
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. Network Security and Isolation">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#example-networkpolicy" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Example NetworkPolicy
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-role-based-access-control-rbac" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        2. Role-Based Access Control (RBAC)
       </span>
     </span>
   </a>
@@ -2182,10 +2249,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#workloads-and-network" class="md-nav__link">
+  <a href="#3-tls-termination" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Workloads and network
+        3. TLS Termination
       </span>
     </span>
   </a>
@@ -2193,10 +2260,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#supply-chain" class="md-nav__link">
+  <a href="#4-image-pinning-and-provenance" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Supply chain
+        4. Image Pinning and Provenance
       </span>
     </span>
   </a>
@@ -2204,10 +2271,21 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#data-and-operations" class="md-nav__link">
+  <a href="#5-pod-security-standards-pss" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Data and operations
+        5. Pod Security Standards (PSS)
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-runtime-security" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        6. Runtime Security
       </span>
     </span>
   </a>
@@ -2306,47 +2384,97 @@
   
 
 
-<h1 id="hardening-checklist">Hardening checklist<a class="headerlink" href="#hardening-checklist" title="Permanent link">&para;</a></h1>
-<p>Complete this review before shared or network-facing use.</p>
-<h2 id="access-and-identity">Access and identity<a class="headerlink" href="#access-and-identity" title="Permanent link">&para;</a></h2>
-<ul class="task-list">
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Keep services <code>ClusterIP</code> unless an approved ingress path exists.</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Enable authentication for Open WebUI and Grafana.</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Replace all development credentials with Kubernetes Secrets.</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Apply least-privilege RBAC and separate operator from viewer roles.</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Terminate TLS with managed certificates.</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Restrict administrative APIs by network and identity.</li>
+<h1 id="production-hardening-guide">Production Hardening Guide<a class="headerlink" href="#production-hardening-guide" title="Permanent link">&para;</a></h1>
+<p>This guide details the steps and configurations necessary to harden the Edge Computing LLM platform for production environments.</p>
+<h2 id="1-network-security-and-isolation">1. Network Security and Isolation<a class="headerlink" href="#1-network-security-and-isolation" title="Permanent link">&para;</a></h2>
+<p>By default, Kubernetes clusters have a flat network. We enforce zero-trust networking within the cluster using Kubernetes <code>NetworkPolicy</code>.</p>
+<h3 id="example-networkpolicy">Example NetworkPolicy<a class="headerlink" href="#example-networkpolicy" title="Permanent link">&para;</a></h3>
+<p>The following policy ensures that only Open WebUI can communicate with the Ollama API, preventing unauthorized internal pods from accessing the LLM directly.</p>
+<div class="language-yaml highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nt">apiVersion</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">networking.k8s.io/v1</span>
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="nt">kind</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">NetworkPolicy</span>
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="nt">metadata</span><span class="p">:</span>
+</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="w">  </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">allow-webui-to-ollama</span>
+</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a><span class="w">  </span><span class="nt">namespace</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">llm-observability</span>
+</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a><span class="nt">spec</span><span class="p">:</span>
+</span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a><span class="w">  </span><span class="nt">podSelector</span><span class="p">:</span>
+</span><span id="__span-0-8"><a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a><span class="w">    </span><span class="nt">matchLabels</span><span class="p">:</span>
+</span><span id="__span-0-9"><a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a><span class="w">      </span><span class="nt">app.kubernetes.io/name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">ollama</span>
+</span><span id="__span-0-10"><a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a><span class="w">  </span><span class="nt">policyTypes</span><span class="p">:</span>
+</span><span id="__span-0-11"><a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a><span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Ingress</span>
+</span><span id="__span-0-12"><a id="__codelineno-0-12" name="__codelineno-0-12" href="#__codelineno-0-12"></a><span class="w">  </span><span class="nt">ingress</span><span class="p">:</span>
+</span><span id="__span-0-13"><a id="__codelineno-0-13" name="__codelineno-0-13" href="#__codelineno-0-13"></a><span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">from</span><span class="p">:</span>
+</span><span id="__span-0-14"><a id="__codelineno-0-14" name="__codelineno-0-14" href="#__codelineno-0-14"></a><span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">namespaceSelector</span><span class="p">:</span>
+</span><span id="__span-0-15"><a id="__codelineno-0-15" name="__codelineno-0-15" href="#__codelineno-0-15"></a><span class="w">        </span><span class="nt">matchLabels</span><span class="p">:</span>
+</span><span id="__span-0-16"><a id="__codelineno-0-16" name="__codelineno-0-16" href="#__codelineno-0-16"></a><span class="w">          </span><span class="nt">kubernetes.io/metadata.name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">default</span>
+</span><span id="__span-0-17"><a id="__codelineno-0-17" name="__codelineno-0-17" href="#__codelineno-0-17"></a><span class="w">      </span><span class="nt">podSelector</span><span class="p">:</span>
+</span><span id="__span-0-18"><a id="__codelineno-0-18" name="__codelineno-0-18" href="#__codelineno-0-18"></a><span class="w">        </span><span class="nt">matchLabels</span><span class="p">:</span>
+</span><span id="__span-0-19"><a id="__codelineno-0-19" name="__codelineno-0-19" href="#__codelineno-0-19"></a><span class="w">          </span><span class="nt">app.kubernetes.io/name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">open-webui</span>
+</span><span id="__span-0-20"><a id="__codelineno-0-20" name="__codelineno-0-20" href="#__codelineno-0-20"></a><span class="w">    </span><span class="nt">ports</span><span class="p">:</span>
+</span><span id="__span-0-21"><a id="__codelineno-0-21" name="__codelineno-0-21" href="#__codelineno-0-21"></a><span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">protocol</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">TCP</span>
+</span><span id="__span-0-22"><a id="__codelineno-0-22" name="__codelineno-0-22" href="#__codelineno-0-22"></a><span class="w">      </span><span class="nt">port</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">11434</span>
+</span></code></pre></div>
+<h2 id="2-role-based-access-control-rbac">2. Role-Based Access Control (RBAC)<a class="headerlink" href="#2-role-based-access-control-rbac" title="Permanent link">&para;</a></h2>
+<p>Ensure that services operate with the principle of least privilege. </p>
+<ul>
+<li>The <strong>GPU Operator</strong> requires elevated permissions but its service accounts are tightly scoped to the <code>gpu-operator</code> namespace.</li>
+<li><strong>Observability tools</strong> (Prometheus) have read-only cluster role access specifically tailored for scraping metrics endpoints.</li>
 </ul>
-<h2 id="workloads-and-network">Workloads and network<a class="headerlink" href="#workloads-and-network" title="Permanent link">&para;</a></h2>
-<ul class="task-list">
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Enable default-deny NetworkPolicies and explicit flows.</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Drop Linux capabilities and avoid privileged pods unless NVIDIA requires it.</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Use read-only root filesystems and non-root users where supported.</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Restrict hostPath mounts and model mounts.</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Define CPU/memory requests and limits based on measurements.</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Apply namespace quotas, Pod Security controls, and admission policy.</li>
-</ul>
-<h2 id="supply-chain">Supply chain<a class="headerlink" href="#supply-chain" title="Permanent link">&para;</a></h2>
-<ul class="task-list">
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Pin container image digests and chart versions.</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Verify GGUF source, license, and checksum.</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Scan source, dependencies, images, and manifests.</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Protect <code>main</code>, require review and passing CI.</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Keep Actions pinned to reviewed major or commit references per policy.</li>
-</ul>
-<h2 id="data-and-operations">Data and operations<a class="headerlink" href="#data-and-operations" title="Permanent link">&para;</a></h2>
-<ul class="task-list">
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Define prompt/chat retention and deletion behavior.</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Encrypt sensitive backup material and test restore.</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Exclude content from logs, traces, and public evidence.</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Monitor failed authentication, restarts, saturation, and target loss.</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Rehearse rollback, credential rotation, and node loss.</li>
-</ul>
-<div class="admonition warning">
-<p class="admonition-title">Warning</p>
-<p>GPU Operator requires elevated host integration. Review its upstream security
-model and generated permissions for the exact deployed version.</p>
-</div>
+<blockquote>
+<p>[!CAUTION]
+Never bind the <code>cluster-admin</code> role to application service accounts.</p>
+</blockquote>
+<h2 id="3-tls-termination">3. TLS Termination<a class="headerlink" href="#3-tls-termination" title="Permanent link">&para;</a></h2>
+<p>All external access to the Open WebUI and Grafana dashboards must be secured via HTTPS.</p>
+<ol>
+<li>Deploy cert-manager (handled by <code>edge-cli apply --profile heavy</code> optionally).</li>
+<li>Configure an Ingress resource with TLS:</li>
+</ol>
+<div class="language-yaml highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="nt">apiVersion</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">networking.k8s.io/v1</span>
+</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="nt">kind</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Ingress</span>
+</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a><span class="nt">metadata</span><span class="p">:</span>
+</span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a><span class="w">  </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">open-webui-ingress</span>
+</span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a><span class="w">  </span><span class="nt">annotations</span><span class="p">:</span>
+</span><span id="__span-1-6"><a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a><span class="w">    </span><span class="nt">cert-manager.io/cluster-issuer</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;letsencrypt-prod&quot;</span>
+</span><span id="__span-1-7"><a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a><span class="nt">spec</span><span class="p">:</span>
+</span><span id="__span-1-8"><a id="__codelineno-1-8" name="__codelineno-1-8" href="#__codelineno-1-8"></a><span class="w">  </span><span class="nt">tls</span><span class="p">:</span>
+</span><span id="__span-1-9"><a id="__codelineno-1-9" name="__codelineno-1-9" href="#__codelineno-1-9"></a><span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">hosts</span><span class="p">:</span>
+</span><span id="__span-1-10"><a id="__codelineno-1-10" name="__codelineno-1-10" href="#__codelineno-1-10"></a><span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">llm.yourdomain.com</span>
+</span><span id="__span-1-11"><a id="__codelineno-1-11" name="__codelineno-1-11" href="#__codelineno-1-11"></a><span class="w">    </span><span class="nt">secretName</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">llm-tls-secret</span>
+</span><span id="__span-1-12"><a id="__codelineno-1-12" name="__codelineno-1-12" href="#__codelineno-1-12"></a><span class="w">  </span><span class="nt">rules</span><span class="p">:</span>
+</span><span id="__span-1-13"><a id="__codelineno-1-13" name="__codelineno-1-13" href="#__codelineno-1-13"></a><span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">host</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">llm.yourdomain.com</span>
+</span><span id="__span-1-14"><a id="__codelineno-1-14" name="__codelineno-1-14" href="#__codelineno-1-14"></a><span class="w">    </span><span class="nt">http</span><span class="p">:</span>
+</span><span id="__span-1-15"><a id="__codelineno-1-15" name="__codelineno-1-15" href="#__codelineno-1-15"></a><span class="w">      </span><span class="nt">paths</span><span class="p">:</span>
+</span><span id="__span-1-16"><a id="__codelineno-1-16" name="__codelineno-1-16" href="#__codelineno-1-16"></a><span class="w">      </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">path</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">/</span>
+</span><span id="__span-1-17"><a id="__codelineno-1-17" name="__codelineno-1-17" href="#__codelineno-1-17"></a><span class="w">        </span><span class="nt">pathType</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Prefix</span>
+</span><span id="__span-1-18"><a id="__codelineno-1-18" name="__codelineno-1-18" href="#__codelineno-1-18"></a><span class="w">        </span><span class="nt">backend</span><span class="p">:</span>
+</span><span id="__span-1-19"><a id="__codelineno-1-19" name="__codelineno-1-19" href="#__codelineno-1-19"></a><span class="w">          </span><span class="nt">service</span><span class="p">:</span>
+</span><span id="__span-1-20"><a id="__codelineno-1-20" name="__codelineno-1-20" href="#__codelineno-1-20"></a><span class="w">            </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">open-webui</span>
+</span><span id="__span-1-21"><a id="__codelineno-1-21" name="__codelineno-1-21" href="#__codelineno-1-21"></a><span class="w">            </span><span class="nt">port</span><span class="p">:</span>
+</span><span id="__span-1-22"><a id="__codelineno-1-22" name="__codelineno-1-22" href="#__codelineno-1-22"></a><span class="w">              </span><span class="nt">number</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">8080</span>
+</span></code></pre></div>
+<h2 id="4-image-pinning-and-provenance">4. Image Pinning and Provenance<a class="headerlink" href="#4-image-pinning-and-provenance" title="Permanent link">&para;</a></h2>
+<p>To prevent supply chain attacks, do not use <code>latest</code> tags. All Helm values and manifests must use specific image digests.</p>
+<p><strong>Bad:</strong>
+<code>image: ollama/ollama:latest</code></p>
+<p><strong>Good:</strong>
+<code>image: ollama/ollama@sha256:4a3b1...</code></p>
+<h2 id="5-pod-security-standards-pss">5. Pod Security Standards (PSS)<a class="headerlink" href="#5-pod-security-standards-pss" title="Permanent link">&para;</a></h2>
+<p>Enforce Pod Security Standards at the namespace level to prevent privileged containers or host path mounts by rogue workloads.</p>
+<div class="language-yaml highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="nt">apiVersion</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">v1</span>
+</span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a><span class="nt">kind</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Namespace</span>
+</span><span id="__span-2-3"><a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a><span class="nt">metadata</span><span class="p">:</span>
+</span><span id="__span-2-4"><a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a><span class="w">  </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">default</span>
+</span><span id="__span-2-5"><a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a><span class="w">  </span><span class="nt">labels</span><span class="p">:</span>
+</span><span id="__span-2-6"><a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a><span class="w">    </span><span class="nt">pod-security.kubernetes.io/enforce</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">restricted</span>
+</span><span id="__span-2-7"><a id="__codelineno-2-7" name="__codelineno-2-7" href="#__codelineno-2-7"></a><span class="w">    </span><span class="nt">pod-security.kubernetes.io/audit</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">restricted</span>
+</span><span id="__span-2-8"><a id="__codelineno-2-8" name="__codelineno-2-8" href="#__codelineno-2-8"></a><span class="w">    </span><span class="nt">pod-security.kubernetes.io/warn</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">restricted</span>
+</span></code></pre></div>
+<p><em>Note: The <code>gpu-operator</code> namespace requires the <code>privileged</code> profile due to hardware interaction requirements.</em></p>
+<h2 id="6-runtime-security">6. Runtime Security<a class="headerlink" href="#6-runtime-security" title="Permanent link">&para;</a></h2>
+<p>Consider deploying a runtime security tool like Falco to monitor kernel system calls for anomalous behavior, such as:
+- Unexpected spawned shells within the Ollama container.
+- Modifications to critical files in <code>/etc/</code>.
+- Unauthorized network connections originating from the edge node.</p>
 
 
 

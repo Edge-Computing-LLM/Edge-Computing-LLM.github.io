@@ -29,7 +29,7 @@
     
     
       
-        <title>CPU fallback - Edge Computing LLM</title>
+        <title>CPU Fallback Mode - Edge Computing LLM</title>
       
     
     
@@ -87,7 +87,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#cpu-fallback" class="md-skip">
+        <a href="#cpu-fallback-mode" class="md-skip">
           Skip to content
         </a>
       
@@ -122,7 +122,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              CPU fallback
+              CPU Fallback Mode
             
           </span>
         </div>
@@ -1141,10 +1141,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#render-before-applying" class="md-nav__link">
+  <a href="#1-overview-of-cpu-mode" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Render before applying
+        1. Overview of CPU Mode
       </span>
     </span>
   </a>
@@ -1152,10 +1152,88 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#install" class="md-nav__link">
+  <a href="#2-deployment-commands" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Install
+        2. Deployment Commands
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2. Deployment Commands">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#using-edge-cli" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Using edge-cli
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#using-helm-directly" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Using Helm Directly
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-validating-cpu-fallback" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        3. Validating CPU Fallback
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3. Validating CPU Fallback">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#check-pod-configuration" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Check Pod Configuration
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#verify-inference-engine" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Verify Inference Engine
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-switching-between-modes" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        4. Switching Between Modes
       </span>
     </span>
   </a>
@@ -1163,21 +1241,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#validate-the-distinction" class="md-nav__link">
+  <a href="#5-performance-considerations-for-cpu-mode" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Validate the distinction
-      </span>
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#moving-back-to-nvidia" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        Moving back to NVIDIA
+        5. Performance Considerations for CPU Mode
       </span>
     </span>
   </a>
@@ -2171,10 +2238,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#render-before-applying" class="md-nav__link">
+  <a href="#1-overview-of-cpu-mode" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Render before applying
+        1. Overview of CPU Mode
       </span>
     </span>
   </a>
@@ -2182,10 +2249,88 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#install" class="md-nav__link">
+  <a href="#2-deployment-commands" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Install
+        2. Deployment Commands
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2. Deployment Commands">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#using-edge-cli" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Using edge-cli
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#using-helm-directly" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Using Helm Directly
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-validating-cpu-fallback" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        3. Validating CPU Fallback
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3. Validating CPU Fallback">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#check-pod-configuration" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Check Pod Configuration
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#verify-inference-engine" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Verify Inference Engine
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-switching-between-modes" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        4. Switching Between Modes
       </span>
     </span>
   </a>
@@ -2193,21 +2338,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#validate-the-distinction" class="md-nav__link">
+  <a href="#5-performance-considerations-for-cpu-mode" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Validate the distinction
-      </span>
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#moving-back-to-nvidia" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        Moving back to NVIDIA
+        5. Performance Considerations for CPU Mode
       </span>
     </span>
   </a>
@@ -2310,37 +2444,71 @@
   
 
 
-<h1 id="cpu-fallback">CPU fallback<a class="headerlink" href="#cpu-fallback" title="Permanent link">&para;</a></h1>
-<p>CPU mode keeps the same application topology while avoiding NVIDIA scheduling.
-Use it to validate charts, APIs, UI connectivity, and telemetry when a GPU is
-unavailable.</p>
-<h2 id="render-before-applying">Render before applying<a class="headerlink" href="#render-before-applying" title="Permanent link">&para;</a></h2>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nb">cd</span><span class="w"> </span><span class="s2">&quot;</span><span class="nv">$EDGE_WORKSPACE</span><span class="s2">/llm-observability-stack&quot;</span>
-</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>helm<span class="w"> </span>dependency<span class="w"> </span>build<span class="w"> </span>charts/kube-prometheus-stack
-</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>helm<span class="w"> </span>dependency<span class="w"> </span>build<span class="w"> </span>.
-</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>helm<span class="w"> </span>template<span class="w"> </span>llm-observability-stack<span class="w"> </span>.<span class="w"> </span><span class="se">\</span>
-</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a><span class="w">  </span>--namespace<span class="w"> </span>llm-observability<span class="w"> </span><span class="se">\</span>
-</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a><span class="w">  </span>-f<span class="w"> </span>values.cpu-k3s.yaml<span class="w"> </span>&gt;<span class="w"> </span>/tmp/edge-cpu-rendered.yaml
+<h1 id="cpu-fallback-mode">CPU Fallback Mode<a class="headerlink" href="#cpu-fallback-mode" title="Permanent link">&para;</a></h1>
+<p>This document explains how to configure and run the LLM platform in CPU-only mode. This is critical for environments where NVIDIA GPUs are unavailable, drivers fail, or for testing platform logic without requiring specialized hardware.</p>
+<h2 id="1-overview-of-cpu-mode">1. Overview of CPU Mode<a class="headerlink" href="#1-overview-of-cpu-mode" title="Permanent link">&para;</a></h2>
+<p>In CPU mode, Ollama relies entirely on system RAM and the host CPU for model inference.</p>
+<p><strong>Key Differences vs GPU Mode:</strong>
+- Inference is significantly slower (often 10x - 50x slower depending on CPU).
+- VRAM limits do not apply; instead, you are limited by system RAM.
+- The <code>nvidia.com/gpu</code> resource requests are removed from Kubernetes manifests.
+- The <code>RuntimeClass</code> is standard (not <code>nvidia</code>).</p>
+<h2 id="2-deployment-commands">2. Deployment Commands<a class="headerlink" href="#2-deployment-commands" title="Permanent link">&para;</a></h2>
+<p>To deploy the stack in CPU mode, we use the <code>profiles/cpu.yaml</code> file to override the base configurations.</p>
+<h3 id="using-edge-cli">Using edge-cli<a class="headerlink" href="#using-edge-cli" title="Permanent link">&para;</a></h3>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nb">cd</span><span class="w"> </span>/media/waqasm86/External1/Waqas-Projects/Project-Linux-Kubernetes-Nvidia/Project-Edge-Computing-LLM/edge-cli
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>go<span class="w"> </span>run<span class="w"> </span>main.go<span class="w"> </span>install<span class="w"> </span>--profile<span class="w"> </span>cpu
 </span></code></pre></div>
-<p>Confirm the render contains no NVIDIA RuntimeClass, GPU resource request, or
-GPU-only node selector.</p>
-<h2 id="install">Install<a class="headerlink" href="#install" title="Permanent link">&para;</a></h2>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>helm<span class="w"> </span>upgrade<span class="w"> </span>--install<span class="w"> </span>llm-observability-stack<span class="w"> </span>.<span class="w"> </span><span class="se">\</span>
-</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="w">  </span>--namespace<span class="w"> </span>llm-observability<span class="w"> </span>--create-namespace<span class="w"> </span><span class="se">\</span>
-</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a><span class="w">  </span>-f<span class="w"> </span>values.cpu-k3s.yaml
+<h3 id="using-helm-directly">Using Helm Directly<a class="headerlink" href="#using-helm-directly" title="Permanent link">&para;</a></h3>
+<p>If you have already deployed in GPU mode, you can upgrade the release:</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>helm<span class="w"> </span>upgrade<span class="w"> </span>--install<span class="w"> </span>llm-stack<span class="w"> </span>./deploy/helm/llm-observability-stack<span class="w"> </span><span class="se">\</span>
+</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="w">  </span>--namespace<span class="w"> </span>llm-observability<span class="w"> </span><span class="se">\</span>
+</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a><span class="w">  </span>-f<span class="w"> </span>./deploy/helm/llm-observability-stack/values.yaml<span class="w"> </span><span class="se">\</span>
+</span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a><span class="w">  </span>-f<span class="w"> </span>./deploy/helm/llm-observability-stack/profiles/cpu.yaml
 </span></code></pre></div>
-<h2 id="validate-the-distinction">Validate the distinction<a class="headerlink" href="#validate-the-distinction" title="Permanent link">&para;</a></h2>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>kubectl<span class="w"> </span>get<span class="w"> </span>pods<span class="w"> </span>-n<span class="w"> </span>llm-observability
-</span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>kubectl<span class="w"> </span>-n<span class="w"> </span>llm-observability<span class="w"> </span><span class="nb">exec</span><span class="w"> </span>&lt;ollama-pod&gt;<span class="w"> </span>--<span class="w"> </span>ollama<span class="w"> </span>ps
+<h2 id="3-validating-cpu-fallback">3. Validating CPU Fallback<a class="headerlink" href="#3-validating-cpu-fallback" title="Permanent link">&para;</a></h2>
+<p>To verify that the system is running in CPU mode, check the Ollama pod's logs and resource allocations.</p>
+<h3 id="check-pod-configuration">Check Pod Configuration<a class="headerlink" href="#check-pod-configuration" title="Permanent link">&para;</a></h3>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>kubectl<span class="w"> </span>get<span class="w"> </span>pod<span class="w"> </span>ollama-0<span class="w"> </span>-n<span class="w"> </span>llm-observability<span class="w"> </span>-o<span class="w"> </span>yaml<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-A<span class="w"> </span><span class="m">5</span><span class="w"> </span><span class="s2">&quot;resources:&quot;</span>
 </span></code></pre></div>
-<p>Record the run as <code>cpu</code>. Do not compare its latency directly with a GPU run
-unless model, quantization, context, batch, prompt, thermal state, and sampling
-settings are controlled.</p>
-<h2 id="moving-back-to-nvidia">Moving back to NVIDIA<a class="headerlink" href="#moving-back-to-nvidia" title="Permanent link">&para;</a></h2>
-<p>Re-run Layer 1 validation, render the GPU values, then use
-<code>helm upgrade --install</code> with the hardware and model overlays. Watch for a
-rollout that remains pinned to CPU because old effective values were retained.
-Use <code>helm get values</code> to verify.</p>
+<p><strong>Expected Output:</strong>
+<div class="language-yaml highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="w">    </span><span class="nt">resources</span><span class="p">:</span>
+</span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a><span class="w">      </span><span class="nt">limits</span><span class="p">:</span>
+</span><span id="__span-3-3"><a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a><span class="w">        </span><span class="nt">cpu</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;4&quot;</span>
+</span><span id="__span-3-4"><a id="__codelineno-3-4" name="__codelineno-3-4" href="#__codelineno-3-4"></a><span class="w">        </span><span class="nt">memory</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">12Gi</span>
+</span><span id="__span-3-5"><a id="__codelineno-3-5" name="__codelineno-3-5" href="#__codelineno-3-5"></a><span class="w">      </span><span class="nt">requests</span><span class="p">:</span>
+</span><span id="__span-3-6"><a id="__codelineno-3-6" name="__codelineno-3-6" href="#__codelineno-3-6"></a><span class="w">        </span><span class="nt">cpu</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;2&quot;</span>
+</span><span id="__span-3-7"><a id="__codelineno-3-7" name="__codelineno-3-7" href="#__codelineno-3-7"></a><span class="w">        </span><span class="nt">memory</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">4Gi</span>
+</span></code></pre></div>
+<em>(Notice the absence of <code>nvidia.com/gpu</code> under limits/requests)</em></p>
+<h3 id="verify-inference-engine">Verify Inference Engine<a class="headerlink" href="#verify-inference-engine" title="Permanent link">&para;</a></h3>
+<p>Run a test prompt and observe the CPU usage on the host.</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a>kubectl<span class="w"> </span><span class="nb">exec</span><span class="w"> </span>-it<span class="w"> </span>ollama-0<span class="w"> </span>-n<span class="w"> </span>llm-observability<span class="w"> </span>--<span class="w"> </span>ollama<span class="w"> </span>run<span class="w"> </span>qwen2.5:0.5b<span class="w"> </span><span class="s2">&quot;Explain kubernetes.&quot;</span>
+</span></code></pre></div>
+<p>While generating, open another terminal and run <code>top</code> or <code>htop</code>. You should see <code>ollama</code> process consuming a significant amount of CPU (e.g., 400% on a 4-core machine).</p>
+<h2 id="4-switching-between-modes">4. Switching Between Modes<a class="headerlink" href="#4-switching-between-modes" title="Permanent link">&para;</a></h2>
+<p>If you have resolved hardware issues and wish to switch back to GPU mode:</p>
+<ol>
+<li><strong>Verify GPU Operator:</strong> Ensure the GPU operator pods are healthy and the node shows <code>nvidia.com/gpu</code> capacity.</li>
+<li><strong>Redeploy with GPU Profile:</strong>
+   <div class="language-bash highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a>helm<span class="w"> </span>upgrade<span class="w"> </span>llm-stack<span class="w"> </span>./deploy/helm/llm-observability-stack<span class="w"> </span><span class="se">\</span>
+</span><span id="__span-5-2"><a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a><span class="w">  </span>--namespace<span class="w"> </span>llm-observability<span class="w"> </span><span class="se">\</span>
+</span><span id="__span-5-3"><a id="__codelineno-5-3" name="__codelineno-5-3" href="#__codelineno-5-3"></a><span class="w">  </span>-f<span class="w"> </span>./deploy/helm/llm-observability-stack/values.yaml<span class="w"> </span><span class="se">\</span>
+</span><span id="__span-5-4"><a id="__codelineno-5-4" name="__codelineno-5-4" href="#__codelineno-5-4"></a><span class="w">  </span>-f<span class="w"> </span>./deploy/helm/llm-observability-stack/profiles/gpu.yaml
+</span></code></pre></div></li>
+<li><strong>Restart Ollama Pod:</strong> Sometimes necessary to ensure the new runtime class attaches the device properly.
+   <div class="language-bash highlight"><pre><span></span><code><span id="__span-6-1"><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a>kubectl<span class="w"> </span>delete<span class="w"> </span>pod<span class="w"> </span>ollama-0<span class="w"> </span>-n<span class="w"> </span>llm-observability
+</span></code></pre></div></li>
+</ol>
+<h2 id="5-performance-considerations-for-cpu-mode">5. Performance Considerations for CPU Mode<a class="headerlink" href="#5-performance-considerations-for-cpu-mode" title="Permanent link">&para;</a></h2>
+<p>When running in CPU mode, stick to extremely small models to maintain acceptable response times:
+- <code>qwen2.5:0.5b</code>
+- <code>llama3.2:1b</code>
+- Models quantized heavily (e.g., Q2_K or Q3_K).</p>
+<blockquote>
+<p>[!WARNING]
+Attempting to run 8B+ models on CPU will result in extremely slow generation speeds (e.g., &lt; 1 token per second) and may consume all available system RAM, causing host instability.</p>
+</blockquote>
 
 
 

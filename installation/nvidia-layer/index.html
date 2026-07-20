@@ -29,7 +29,7 @@
     
     
       
-        <title>NVIDIA substrate - Edge Computing LLM</title>
+        <title>NVIDIA Layer Installation Guide - Edge Computing LLM</title>
       
     
     
@@ -87,7 +87,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#nvidia-substrate" class="md-skip">
+        <a href="#nvidia-layer-installation-guide" class="md-skip">
           Skip to content
         </a>
       
@@ -122,7 +122,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              NVIDIA substrate
+              NVIDIA Layer Installation Guide
             
           </span>
         </div>
@@ -1060,10 +1060,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#preferred-cli-path" class="md-nav__link">
+  <a href="#1-overview-of-the-gpu-operator" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Preferred CLI path
+        1. Overview of the GPU Operator
       </span>
     </span>
   </a>
@@ -1071,10 +1071,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#direct-repository-path" class="md-nav__link">
+  <a href="#2-deployment-via-edge-cli" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Direct repository path
+        2. Deployment via <code>edge-cli</code>
       </span>
     </span>
   </a>
@@ -1082,10 +1082,99 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#readiness-contract" class="md-nav__link">
+  <a href="#3-deployment-via-helm-manual-method" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Readiness contract
+        3. Deployment via Helm (Manual Method)
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3. Deployment via Helm (Manual Method)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#add-the-nvidia-helm-repository" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Add the NVIDIA Helm Repository
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#install-the-gpu-operator" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Install the GPU Operator
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-verification" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        4. Verification
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="4. Verification">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#check-pods-in-gpu-operator-namespace" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Check Pods in <code>gpu-operator</code> Namespace
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#verify-runtimeclass" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Verify RuntimeClass
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#verify-node-gpu-capacity" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Verify Node GPU Capacity
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-troubleshooting-the-nvidia-layer" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        5. Troubleshooting the NVIDIA Layer
       </span>
     </span>
   </a>
@@ -1093,10 +1182,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#why-the-layer-is-separate" class="md-nav__link">
+  <a href="#6-architecture-flow" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Why the layer is separate
+        6. Architecture Flow
       </span>
     </span>
   </a>
@@ -2171,10 +2260,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#preferred-cli-path" class="md-nav__link">
+  <a href="#1-overview-of-the-gpu-operator" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Preferred CLI path
+        1. Overview of the GPU Operator
       </span>
     </span>
   </a>
@@ -2182,10 +2271,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#direct-repository-path" class="md-nav__link">
+  <a href="#2-deployment-via-edge-cli" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Direct repository path
+        2. Deployment via <code>edge-cli</code>
       </span>
     </span>
   </a>
@@ -2193,10 +2282,99 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#readiness-contract" class="md-nav__link">
+  <a href="#3-deployment-via-helm-manual-method" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Readiness contract
+        3. Deployment via Helm (Manual Method)
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3. Deployment via Helm (Manual Method)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#add-the-nvidia-helm-repository" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Add the NVIDIA Helm Repository
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#install-the-gpu-operator" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Install the GPU Operator
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-verification" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        4. Verification
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="4. Verification">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#check-pods-in-gpu-operator-namespace" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Check Pods in <code>gpu-operator</code> Namespace
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#verify-runtimeclass" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Verify RuntimeClass
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#verify-node-gpu-capacity" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Verify Node GPU Capacity
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-troubleshooting-the-nvidia-layer" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        5. Troubleshooting the NVIDIA Layer
       </span>
     </span>
   </a>
@@ -2204,10 +2382,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#why-the-layer-is-separate" class="md-nav__link">
+  <a href="#6-architecture-flow" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Why the layer is separate
+        6. Architecture Flow
       </span>
     </span>
   </a>
@@ -2310,51 +2488,105 @@
   
 
 
-<h1 id="nvidia-substrate">NVIDIA substrate<a class="headerlink" href="#nvidia-substrate" title="Permanent link">&para;</a></h1>
-<p>Layer 1 installs and validates the Kubernetes-side NVIDIA integration. Complete
-this layer before installing an Ollama GPU profile.</p>
-<h2 id="preferred-cli-path">Preferred CLI path<a class="headerlink" href="#preferred-cli-path" title="Permanent link">&para;</a></h2>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nb">cd</span><span class="w"> </span><span class="s2">&quot;</span><span class="nv">$EDGE_WORKSPACE</span><span class="s2">/edge-cli&quot;</span>
-</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>./bin/edge<span class="w"> </span>doctor
-</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>./bin/edge<span class="w"> </span>--dry-run<span class="w"> </span>install<span class="w"> </span>infra<span class="w"> </span><span class="se">\</span>
-</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="w">  </span>--repo-path<span class="w"> </span><span class="s2">&quot;</span><span class="nv">$EDGE_WORKSPACE</span><span class="s2">/k3s-nvidia-edge&quot;</span>
-</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>./bin/edge<span class="w"> </span>install<span class="w"> </span>infra<span class="w"> </span><span class="se">\</span>
-</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a><span class="w">  </span>--repo-path<span class="w"> </span><span class="s2">&quot;</span><span class="nv">$EDGE_WORKSPACE</span><span class="s2">/k3s-nvidia-edge&quot;</span><span class="w"> </span><span class="se">\</span>
-</span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a><span class="w">  </span>--yes
+<h1 id="nvidia-layer-installation-guide">NVIDIA Layer Installation Guide<a class="headerlink" href="#nvidia-layer-installation-guide" title="Permanent link">&para;</a></h1>
+<p>This guide details the deployment of the NVIDIA GPU Operator on your k3s cluster, which automates the lifecycle of software required to provision GPUs.</p>
+<h2 id="1-overview-of-the-gpu-operator">1. Overview of the GPU Operator<a class="headerlink" href="#1-overview-of-the-gpu-operator" title="Permanent link">&para;</a></h2>
+<p>The NVIDIA GPU Operator uses the operator framework within Kubernetes to automate the management of all NVIDIA software components needed to provision GPUs. These components include:
+- NVIDIA Container Toolkit
+- NVIDIA Device Plugin
+- NVIDIA DCGM Exporter
+- Node Feature Discovery (NFD)</p>
+<h2 id="2-deployment-via-edge-cli">2. Deployment via <code>edge-cli</code><a class="headerlink" href="#2-deployment-via-edge-cli" title="Permanent link">&para;</a></h2>
+<p>The easiest way to deploy the NVIDIA layer is using our custom CLI tool.</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nb">cd</span><span class="w"> </span>/path/to/edge-cli
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>go<span class="w"> </span>run<span class="w"> </span>main.go<span class="w"> </span>install<span class="w"> </span>--profile<span class="w"> </span>gpu
 </span></code></pre></div>
-<p>Read the dry-run output before using <code>--yes</code>. The exact release and namespace
-come from the version-matched repository configuration.</p>
-<h2 id="direct-repository-path">Direct repository path<a class="headerlink" href="#direct-repository-path" title="Permanent link">&para;</a></h2>
-<p>Use the component CLI when diagnosing Layer 1 in isolation:</p>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="nb">cd</span><span class="w"> </span><span class="s2">&quot;</span><span class="nv">$EDGE_WORKSPACE</span><span class="s2">/k3s-nvidia-edge&quot;</span>
-</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>go<span class="w"> </span><span class="nb">test</span><span class="w"> </span>./...
-</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a>go<span class="w"> </span>vet<span class="w"> </span>./...
-</span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a>go<span class="w"> </span>build<span class="w"> </span>-o<span class="w"> </span>bin/k3s-nvidia-edge<span class="w"> </span>./cmd/k3s-nvidia-edge
-</span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a>./bin/k3s-nvidia-edge<span class="w"> </span>doctor
-</span><span id="__span-1-6"><a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a>./bin/k3s-nvidia-edge<span class="w"> </span>print-commands
+<p>This command runs through the preparation steps, rendering the Helm templates, and applying them.</p>
+<h2 id="3-deployment-via-helm-manual-method">3. Deployment via Helm (Manual Method)<a class="headerlink" href="#3-deployment-via-helm-manual-method" title="Permanent link">&para;</a></h2>
+<p>If you prefer to install directly via Helm, follow these steps.</p>
+<h3 id="add-the-nvidia-helm-repository">Add the NVIDIA Helm Repository<a class="headerlink" href="#add-the-nvidia-helm-repository" title="Permanent link">&para;</a></h3>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>helm<span class="w"> </span>repo<span class="w"> </span>add<span class="w"> </span>nvidia<span class="w"> </span>https://helm.ngc.nvidia.com/nvidia
+</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>helm<span class="w"> </span>repo<span class="w"> </span>update
 </span></code></pre></div>
-<p>Follow the checked-in <a href="https://github.com/Edge-Computing-LLM/k3s-nvidia-edge/blob/main/docs/installation.md">installation guide</a>
-for the current install flags.</p>
-<h2 id="readiness-contract">Readiness contract<a class="headerlink" href="#readiness-contract" title="Permanent link">&para;</a></h2>
-<p>Layer 1 is ready only when all checks pass:</p>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>kubectl<span class="w"> </span>get<span class="w"> </span>runtimeclass
-</span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>kubectl<span class="w"> </span>get<span class="w"> </span>clusterpolicy
-</span><span id="__span-2-3"><a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a>kubectl<span class="w"> </span>get<span class="w"> </span>pods<span class="w"> </span>-n<span class="w"> </span>gpu-operator
-</span><span id="__span-2-4"><a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a>kubectl<span class="w"> </span>get<span class="w"> </span>node<span class="w"> </span>-o<span class="w"> </span><span class="nv">jsonpath</span><span class="o">=</span><span class="s1">&#39;{.items[0].status.capacity.nvidia\.com/gpu}{&quot;\n&quot;}&#39;</span>
-</span><span id="__span-2-5"><a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a>kubectl<span class="w"> </span>get<span class="w"> </span>node<span class="w"> </span>-o<span class="w"> </span><span class="nv">jsonpath</span><span class="o">=</span><span class="s1">&#39;{.items[0].status.allocatable.nvidia\.com/gpu}{&quot;\n&quot;}&#39;</span>
+<h3 id="install-the-gpu-operator">Install the GPU Operator<a class="headerlink" href="#install-the-gpu-operator" title="Permanent link">&para;</a></h3>
+<p>We create a dedicated namespace and deploy the operator with specific flags optimized for our edge k3s environment. Crucially, we use <code>containerd</code> as the CRI and tell the operator not to install drivers (since they are on the host).</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>kubectl<span class="w"> </span>create<span class="w"> </span>namespace<span class="w"> </span>gpu-operator
+</span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>
+</span><span id="__span-2-3"><a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a>helm<span class="w"> </span>install<span class="w"> </span>-n<span class="w"> </span>gpu-operator<span class="w"> </span>gpu-operator<span class="w"> </span>nvidia/gpu-operator<span class="w"> </span><span class="se">\</span>
+</span><span id="__span-2-4"><a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a><span class="w">  </span>--set<span class="w"> </span>driver.enabled<span class="o">=</span><span class="nb">false</span><span class="w"> </span><span class="se">\</span>
+</span><span id="__span-2-5"><a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a><span class="w">  </span>--set<span class="w"> </span>toolkit.enabled<span class="o">=</span><span class="nb">true</span><span class="w"> </span><span class="se">\</span>
+</span><span id="__span-2-6"><a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a><span class="w">  </span>--set<span class="w"> </span>toolkit.env<span class="o">[</span><span class="m">0</span><span class="o">]</span>.name<span class="o">=</span>CONTAINERD_CONFIG<span class="w"> </span><span class="se">\</span>
+</span><span id="__span-2-7"><a id="__codelineno-2-7" name="__codelineno-2-7" href="#__codelineno-2-7"></a><span class="w">  </span>--set<span class="w"> </span>toolkit.env<span class="o">[</span><span class="m">0</span><span class="o">]</span>.value<span class="o">=</span>/var/lib/rancher/k3s/agent/etc/containerd/config.toml<span class="w"> </span><span class="se">\</span>
+</span><span id="__span-2-8"><a id="__codelineno-2-8" name="__codelineno-2-8" href="#__codelineno-2-8"></a><span class="w">  </span>--set<span class="w"> </span>toolkit.env<span class="o">[</span><span class="m">1</span><span class="o">]</span>.name<span class="o">=</span>CONTAINERD_SOCKET<span class="w"> </span><span class="se">\</span>
+</span><span id="__span-2-9"><a id="__codelineno-2-9" name="__codelineno-2-9" href="#__codelineno-2-9"></a><span class="w">  </span>--set<span class="w"> </span>toolkit.env<span class="o">[</span><span class="m">1</span><span class="o">]</span>.value<span class="o">=</span>/run/k3s/containerd/containerd.sock<span class="w"> </span><span class="se">\</span>
+</span><span id="__span-2-10"><a id="__codelineno-2-10" name="__codelineno-2-10" href="#__codelineno-2-10"></a><span class="w">  </span>--set<span class="w"> </span>toolkit.env<span class="o">[</span><span class="m">2</span><span class="o">]</span>.name<span class="o">=</span>CONTAINERD_RUNTIME_CLASS<span class="w"> </span><span class="se">\</span>
+</span><span id="__span-2-11"><a id="__codelineno-2-11" name="__codelineno-2-11" href="#__codelineno-2-11"></a><span class="w">  </span>--set<span class="w"> </span>toolkit.env<span class="o">[</span><span class="m">2</span><span class="o">]</span>.value<span class="o">=</span>nvidia<span class="w"> </span><span class="se">\</span>
+</span><span id="__span-2-12"><a id="__codelineno-2-12" name="__codelineno-2-12" href="#__codelineno-2-12"></a><span class="w">  </span>--set<span class="w"> </span>toolkit.env<span class="o">[</span><span class="m">3</span><span class="o">]</span>.name<span class="o">=</span>CONTAINERD_SET_AS_DEFAULT<span class="w"> </span><span class="se">\</span>
+</span><span id="__span-2-13"><a id="__codelineno-2-13" name="__codelineno-2-13" href="#__codelineno-2-13"></a><span class="w">  </span>--set<span class="w"> </span>toolkit.env<span class="o">[</span><span class="m">3</span><span class="o">]</span>.value<span class="o">=</span><span class="nb">true</span>
 </span></code></pre></div>
-<p>Expected invariants:</p>
-<ul>
-<li>an NVIDIA RuntimeClass is present;</li>
-<li>GPU Operator policy is ready;</li>
-<li>operator, device plugin, toolkit, feature discovery, and telemetry pods are ready;</li>
-<li>GPU capacity and allocatable count are non-zero;</li>
-<li>a purpose-built CUDA validator can complete.</li>
-</ul>
-<h2 id="why-the-layer-is-separate">Why the layer is separate<a class="headerlink" href="#why-the-layer-is-separate" title="Permanent link">&para;</a></h2>
-<p>Reinstalling Ollama cannot fix a missing runtime or device resource. Keeping
-Layer 1 independent makes rollback, upgrades, and ownership explicit and
-prevents application charts from acquiring host-level responsibilities.</p>
+<h2 id="4-verification">4. Verification<a class="headerlink" href="#4-verification" title="Permanent link">&para;</a></h2>
+<p>It's critical to ensure all components are running correctly.</p>
+<h3 id="check-pods-in-gpu-operator-namespace">Check Pods in <code>gpu-operator</code> Namespace<a class="headerlink" href="#check-pods-in-gpu-operator-namespace" title="Permanent link">&para;</a></h3>
+<p>Run the following command to see all operator pods:</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>kubectl<span class="w"> </span>get<span class="w"> </span>pods<span class="w"> </span>-n<span class="w"> </span>gpu-operator
+</span></code></pre></div>
+<p><strong>Expected Output:</strong>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a>NAME                                       READY   STATUS      RESTARTS   AGE
+</span><span id="__span-4-2"><a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a>gpu-operator-6b797b5f79-q2f2m              1/1     Running     0          5m
+</span><span id="__span-4-3"><a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a>nfd-gc-68d87b9985-5h2r5                    1/1     Running     0          5m
+</span><span id="__span-4-4"><a id="__codelineno-4-4" name="__codelineno-4-4" href="#__codelineno-4-4"></a>nfd-master-7f6b9c9c8-4zt8f                 1/1     Running     0          5m
+</span><span id="__span-4-5"><a id="__codelineno-4-5" name="__codelineno-4-5" href="#__codelineno-4-5"></a>nfd-worker-p2v8c                           1/1     Running     0          5m
+</span><span id="__span-4-6"><a id="__codelineno-4-6" name="__codelineno-4-6" href="#__codelineno-4-6"></a>nvidia-container-toolkit-daemonset-29k8f   1/1     Running     0          4m
+</span><span id="__span-4-7"><a id="__codelineno-4-7" name="__codelineno-4-7" href="#__codelineno-4-7"></a>nvidia-cuda-validator-x7v9h                0/1     Completed   0          4m
+</span><span id="__span-4-8"><a id="__codelineno-4-8" name="__codelineno-4-8" href="#__codelineno-4-8"></a>nvidia-dcgm-exporter-l8m4d                 1/1     Running     0          4m
+</span><span id="__span-4-9"><a id="__codelineno-4-9" name="__codelineno-4-9" href="#__codelineno-4-9"></a>nvidia-device-plugin-daemonset-5j2n7       1/1     Running     0          4m
+</span><span id="__span-4-10"><a id="__codelineno-4-10" name="__codelineno-4-10" href="#__codelineno-4-10"></a>nvidia-operator-validator-2c4f8            1/1     Running     0          4m
+</span></code></pre></div></p>
+<blockquote>
+<p>[!IMPORTANT]
+The <code>nvidia-cuda-validator</code> should be in the <code>Completed</code> state. If it is <code>CrashLoopBackOff</code>, it indicates a problem with the container toolkit configuration or driver mismatch.</p>
+</blockquote>
+<h3 id="verify-runtimeclass">Verify RuntimeClass<a class="headerlink" href="#verify-runtimeclass" title="Permanent link">&para;</a></h3>
+<p>The operator should create an <code>nvidia</code> RuntimeClass.</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a>kubectl<span class="w"> </span>get<span class="w"> </span>runtimeclass
+</span></code></pre></div>
+<p><strong>Expected Output:</strong>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-6-1"><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a>NAME     HANDLER   AGE
+</span><span id="__span-6-2"><a id="__codelineno-6-2" name="__codelineno-6-2" href="#__codelineno-6-2"></a>nvidia   nvidia    5m
+</span></code></pre></div></p>
+<h3 id="verify-node-gpu-capacity">Verify Node GPU Capacity<a class="headerlink" href="#verify-node-gpu-capacity" title="Permanent link">&para;</a></h3>
+<p>The device plugin advertises the GPU capacity to the k3s node.</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-7-1"><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a>kubectl<span class="w"> </span>describe<span class="w"> </span>node<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-A<span class="w"> </span><span class="m">5</span><span class="w"> </span><span class="s2">&quot;Capacity:&quot;</span>
+</span></code></pre></div>
+<p><strong>Expected Output:</strong>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-8-1"><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a>Capacity:
+</span><span id="__span-8-2"><a id="__codelineno-8-2" name="__codelineno-8-2" href="#__codelineno-8-2"></a>  cpu:                12
+</span><span id="__span-8-3"><a id="__codelineno-8-3" name="__codelineno-8-3" href="#__codelineno-8-3"></a>  ephemeral-storage:  239029984Ki
+</span><span id="__span-8-4"><a id="__codelineno-8-4" name="__codelineno-8-4" href="#__codelineno-8-4"></a>  hugepages-1Gi:      0
+</span><span id="__span-8-5"><a id="__codelineno-8-5" name="__codelineno-8-5" href="#__codelineno-8-5"></a>  hugepages-2Mi:      0
+</span><span id="__span-8-6"><a id="__codelineno-8-6" name="__codelineno-8-6" href="#__codelineno-8-6"></a>  memory:             32688056Ki
+</span><span id="__span-8-7"><a id="__codelineno-8-7" name="__codelineno-8-7" href="#__codelineno-8-7"></a>  nvidia.com/gpu:     1
+</span><span id="__span-8-8"><a id="__codelineno-8-8" name="__codelineno-8-8" href="#__codelineno-8-8"></a>  pods:               110
+</span></code></pre></div></p>
+<p>Notice the <code>nvidia.com/gpu: 1</code> entry.</p>
+<h2 id="5-troubleshooting-the-nvidia-layer">5. Troubleshooting the NVIDIA Layer<a class="headerlink" href="#5-troubleshooting-the-nvidia-layer" title="Permanent link">&para;</a></h2>
+<p>If you do not see the <code>nvidia.com/gpu</code> capacity:</p>
+<ol>
+<li><strong>Check NFD logs:</strong> <code>kubectl logs -n gpu-operator -l app=nfd-worker</code></li>
+<li><strong>Check Device Plugin logs:</strong> <code>kubectl logs -n gpu-operator -l app=nvidia-device-plugin-daemonset</code></li>
+<li><strong>Verify k3s config:</strong> Ensure k3s containerd config at <code>/var/lib/rancher/k3s/agent/etc/containerd/config.toml.tmpl</code> was updated if manual templating was required (the operator usually handles this via the toolkit daemonset).</li>
+</ol>
+<h2 id="6-architecture-flow">6. Architecture Flow<a class="headerlink" href="#6-architecture-flow" title="Permanent link">&para;</a></h2>
+<pre class="mermaid"><code>graph TD
+    A[k3s Node] --&gt; B(GPU Operator)
+    B --&gt; C(NFD)
+    C --&gt;|Detects GPU| B
+    B --&gt; D(Container Toolkit)
+    D --&gt;|Configures containerd| A
+    B --&gt; E(Device Plugin)
+    E --&gt;|Advertises nvidia.com/gpu| A
+    B --&gt; F(DCGM Exporter)
+    F --&gt;|Exposes GPU Metrics| G(Prometheus)</code></pre>
 
 
 

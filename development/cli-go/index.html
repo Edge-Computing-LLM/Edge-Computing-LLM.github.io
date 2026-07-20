@@ -29,7 +29,7 @@
     
     
       
-        <title>CLI and Go boundaries - Edge Computing LLM</title>
+        <title>CLI Architecture & Go Development - Edge Computing LLM</title>
       
     
     
@@ -87,7 +87,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#cli-and-go-boundaries" class="md-skip">
+        <a href="#cli-architecture-go-development" class="md-skip">
           Skip to content
         </a>
       
@@ -122,7 +122,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              CLI and Go boundaries
+              CLI Architecture &amp; Go Development
             
           </span>
         </div>
@@ -1641,10 +1641,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#edge-cli-command-families" class="md-nav__link">
+  <a href="#architecture-overview" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        edge-cli command families
+        Architecture Overview
       </span>
     </span>
   </a>
@@ -1652,10 +1652,60 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#reusable-package-boundary" class="md-nav__link">
+  <a href="#core-packages" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Reusable package boundary
+        Core Packages
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Core Packages">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-cmd" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        1. <code>cmd/</code>
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2-internal" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        2. <code>internal/</code>
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3-pkgedgebase" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        3. <code>pkg/edgebase</code>
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#command-design-principles" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Command Design Principles
       </span>
     </span>
   </a>
@@ -1663,10 +1713,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#language-policy" class="md-nav__link">
+  <a href="#tutorial-adding-a-new-command" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Language policy
+        Tutorial: Adding a New Command
       </span>
     </span>
   </a>
@@ -1674,10 +1724,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#safe-command-design" class="md-nav__link">
+  <a href="#logging-and-debugging" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Safe command design
+        Logging and Debugging
       </span>
     </span>
   </a>
@@ -2171,10 +2221,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#edge-cli-command-families" class="md-nav__link">
+  <a href="#architecture-overview" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        edge-cli command families
+        Architecture Overview
       </span>
     </span>
   </a>
@@ -2182,10 +2232,60 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#reusable-package-boundary" class="md-nav__link">
+  <a href="#core-packages" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Reusable package boundary
+        Core Packages
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Core Packages">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-cmd" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        1. <code>cmd/</code>
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2-internal" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        2. <code>internal/</code>
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3-pkgedgebase" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        3. <code>pkg/edgebase</code>
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#command-design-principles" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Command Design Principles
       </span>
     </span>
   </a>
@@ -2193,10 +2293,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#language-policy" class="md-nav__link">
+  <a href="#tutorial-adding-a-new-command" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Language policy
+        Tutorial: Adding a New Command
       </span>
     </span>
   </a>
@@ -2204,10 +2304,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#safe-command-design" class="md-nav__link">
+  <a href="#logging-and-debugging" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Safe command design
+        Logging and Debugging
       </span>
     </span>
   </a>
@@ -2308,38 +2408,114 @@
   
 
 
-<h1 id="cli-and-go-boundaries">CLI and Go boundaries<a class="headerlink" href="#cli-and-go-boundaries" title="Permanent link">&para;</a></h1>
-<p>Go is the primary automation language. The CLIs use explicit command execution,
-structured results, bounded output, and testable dependency gates.</p>
-<h2 id="edge-cli-command-families">edge-cli command families<a class="headerlink" href="#edge-cli-command-families" title="Permanent link">&para;</a></h2>
+<h1 id="cli-architecture-go-development">CLI Architecture &amp; Go Development<a class="headerlink" href="#cli-architecture-go-development" title="Permanent link">&para;</a></h1>
+<p>The <code>edge-cli</code> tool is the primary entry point for managing the Edge Computing LLM platform. It is built in Go using the Cobra framework for command routing and Viper for configuration management.</p>
+<h2 id="architecture-overview">Architecture Overview<a class="headerlink" href="#architecture-overview" title="Permanent link">&para;</a></h2>
+<pre class="mermaid"><code>graph TD
+    A[edge-cli Entrypoint] --&gt; B(Cobra Root Command)
+    B --&gt; C{Subcommands}
+    C --&gt;|apply| D[Applier Package]
+    C --&gt;|verify| E[Verifier Package]
+    C --&gt;|logs| F[Logger Package]
+    C --&gt;|doctor| G[Doctor Package]
+
+    D --&gt; H[pkg/kubernetes]
+    D --&gt; I[pkg/helm]
+
+    E --&gt; H
+    E --&gt; J[pkg/nvidia]
+
+    H --&gt; K[pkg/edgebase]
+    I --&gt; K
+    J --&gt; K</code></pre>
+<h2 id="core-packages">Core Packages<a class="headerlink" href="#core-packages" title="Permanent link">&para;</a></h2>
+<p>The CLI is modularized into several internal and reusable packages:</p>
+<h3 id="1-cmd">1. <code>cmd/</code><a class="headerlink" href="#1-cmd" title="Permanent link">&para;</a></h3>
+<p>Contains the Cobra command definitions. Each subcommand (e.g., <code>cmd/apply.go</code>, <code>cmd/verify.go</code>) registers itself with the root command and delegates actual logic to the internal packages.</p>
+<h3 id="2-internal">2. <code>internal/</code><a class="headerlink" href="#2-internal" title="Permanent link">&para;</a></h3>
+<p>Contains business logic specific to <code>edge-cli</code>.</p>
 <ul>
-<li><code>doctor</code>: host and cluster prerequisites;</li>
-<li><code>status</code>: current cross-layer state;</li>
-<li><code>install infra|observability|all</code>: ordered, confirmed mutations;</li>
-<li><code>uninstall</code>: explicit removal flow;</li>
-<li><code>validate</code>: post-install checks;</li>
-<li><code>logs</code>: bounded diagnostics;</li>
-<li><code>config</code>: user configuration;</li>
-<li><code>repo doctor</code>: repository discovery and compatibility.</li>
+<li><strong><code>internal/kubernetes</code></strong>: Wrappers for <code>kubectl</code> operations, client-go integration, and namespace management.</li>
+<li><strong><code>internal/helm</code></strong>: Helm chart installation, upgrade, and values overlay management.</li>
+<li><strong><code>internal/nvidia</code></strong>: Interaction with NVIDIA container toolkit, GPU operator checks, and DCGM metrics.</li>
+<li><strong><code>internal/config</code></strong>: Viper configuration loading, profile resolution (<code>lite</code>, <code>standard</code>, <code>heavy</code>).</li>
+<li><strong><code>internal/platform</code></strong>: High-level platform orchestration logic.</li>
+<li><strong><code>internal/doctor</code></strong>: System health checks, prerequisite validation.</li>
+<li><strong><code>internal/app</code></strong>: Application lifecycle management (Ollama, Open WebUI).</li>
+<li><strong><code>internal/logging</code></strong>: Structured logging using <code>slog</code> or <code>logrus</code>.</li>
+<li><strong><code>internal/execx</code></strong>: Robust command execution wrappers with timeout and context support.</li>
 </ul>
-<p>Use <code>edge --help</code> and <code>edge &lt;command&gt; --help</code> as the version-matched reference.
-Mutating commands require <code>--yes</code>; inspect <code>--dry-run</code> first.</p>
-<h2 id="reusable-package-boundary">Reusable package boundary<a class="headerlink" href="#reusable-package-boundary" title="Permanent link">&para;</a></h2>
-<p><code>k3s-nvidia-edge</code> exposes substrate functionality as a Go package for the
-control plane. Downstream code should call that boundary rather than shelling
-out to a legacy CLI or copying its templates.</p>
-<h2 id="language-policy">Language policy<a class="headerlink" href="#language-policy" title="Permanent link">&para;</a></h2>
-<ul>
-<li>Go owns control flow, validation, sanitization, and durable automation.</li>
-<li>Helm templates own Kubernetes application manifests and configuration.</li>
-<li>Shell commands in documentation are operator examples, not hidden lifecycle scripts.</li>
-<li>Python is not a runtime dependency of the platform CLIs.</li>
-<li>JavaScript/UI code belongs only in UI components that require it.</li>
-</ul>
-<h2 id="safe-command-design">Safe command design<a class="headerlink" href="#safe-command-design" title="Permanent link">&para;</a></h2>
-<p>New mutating commands need target discovery, dry-run output, explicit consent,
-timeouts, bounded logs, and idempotent behavior. New read-only commands must
-still redact environment values, addresses, credentials, and model content.</p>
+<h3 id="3-pkgedgebase">3. <code>pkg/edgebase</code><a class="headerlink" href="#3-pkgedgebase" title="Permanent link">&para;</a></h3>
+<p>This is a shared library, originally from <code>k3s-nvidia-edge</code>, that provides common utilities for Go CLIs in the ecosystem:
+- File system helpers
+- Common types and constants
+- Standardized error handling
+- Output formatters (table, JSON, YAML)</p>
+<h2 id="command-design-principles">Command Design Principles<a class="headerlink" href="#command-design-principles" title="Permanent link">&para;</a></h2>
+<ol>
+<li><strong>Idempotency</strong>: Commands like <code>edge-cli apply</code> should be safe to run multiple times. They should converge the cluster to the desired state.</li>
+<li><strong>Context-Awareness</strong>: All long-running operations must accept a <code>context.Context</code> to support cancellation and timeouts.</li>
+<li><strong>Structured Output</strong>: Support <code>--output json</code> or <code>--output yaml</code> for programmatic consumption, while defaulting to human-readable text.</li>
+<li><strong>Fail Fast</strong>: The <code>doctor</code> command or pre-flight checks should catch missing dependencies (e.g., missing Helm, disconnected GPU) before attempting complex operations.</li>
+</ol>
+<h2 id="tutorial-adding-a-new-command">Tutorial: Adding a New Command<a class="headerlink" href="#tutorial-adding-a-new-command" title="Permanent link">&para;</a></h2>
+<p>Let's add a theoretical <code>edge-cli models list</code> command.</p>
+<p><strong>Step 1: Create the Command File</strong>
+Create <code>cmd/models_list.go</code>:</p>
+<div class="language-go highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="kn">package</span><span class="w"> </span><span class="nx">cmd</span>
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="kn">import</span><span class="w"> </span><span class="p">(</span>
+</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="w">    </span><span class="s">&quot;fmt&quot;</span>
+</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a><span class="w">    </span><span class="s">&quot;github.com/spf13/cobra&quot;</span>
+</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a><span class="w">    </span><span class="s">&quot;github.com/your-org/edge-cli/internal/app&quot;</span>
+</span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a><span class="p">)</span>
+</span><span id="__span-0-8"><a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a>
+</span><span id="__span-0-9"><a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a><span class="kd">var</span><span class="w"> </span><span class="nx">modelsListCmd</span><span class="w"> </span><span class="p">=</span><span class="w"> </span><span class="o">&amp;</span><span class="nx">cobra</span><span class="p">.</span><span class="nx">Command</span><span class="p">{</span>
+</span><span id="__span-0-10"><a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a><span class="w">    </span><span class="nx">Use</span><span class="p">:</span><span class="w">   </span><span class="s">&quot;list&quot;</span><span class="p">,</span>
+</span><span id="__span-0-11"><a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a><span class="w">    </span><span class="nx">Short</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;List available LLM models&quot;</span><span class="p">,</span>
+</span><span id="__span-0-12"><a id="__codelineno-0-12" name="__codelineno-0-12" href="#__codelineno-0-12"></a><span class="w">    </span><span class="nx">RunE</span><span class="p">:</span><span class="w"> </span><span class="kd">func</span><span class="p">(</span><span class="nx">cmd</span><span class="w"> </span><span class="o">*</span><span class="nx">cobra</span><span class="p">.</span><span class="nx">Command</span><span class="p">,</span><span class="w"> </span><span class="nx">args</span><span class="w"> </span><span class="p">[]</span><span class="kt">string</span><span class="p">)</span><span class="w"> </span><span class="kt">error</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-0-13"><a id="__codelineno-0-13" name="__codelineno-0-13" href="#__codelineno-0-13"></a><span class="w">        </span><span class="nx">models</span><span class="p">,</span><span class="w"> </span><span class="nx">err</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="nx">app</span><span class="p">.</span><span class="nx">ListModels</span><span class="p">(</span><span class="nx">cmd</span><span class="p">.</span><span class="nx">Context</span><span class="p">())</span>
+</span><span id="__span-0-14"><a id="__codelineno-0-14" name="__codelineno-0-14" href="#__codelineno-0-14"></a><span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="nx">err</span><span class="w"> </span><span class="o">!=</span><span class="w"> </span><span class="kc">nil</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-0-15"><a id="__codelineno-0-15" name="__codelineno-0-15" href="#__codelineno-0-15"></a><span class="w">            </span><span class="k">return</span><span class="w"> </span><span class="nx">err</span>
+</span><span id="__span-0-16"><a id="__codelineno-0-16" name="__codelineno-0-16" href="#__codelineno-0-16"></a><span class="w">        </span><span class="p">}</span>
+</span><span id="__span-0-17"><a id="__codelineno-0-17" name="__codelineno-0-17" href="#__codelineno-0-17"></a>
+</span><span id="__span-0-18"><a id="__codelineno-0-18" name="__codelineno-0-18" href="#__codelineno-0-18"></a><span class="w">        </span><span class="k">for</span><span class="w"> </span><span class="nx">_</span><span class="p">,</span><span class="w"> </span><span class="nx">m</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="k">range</span><span class="w"> </span><span class="nx">models</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-0-19"><a id="__codelineno-0-19" name="__codelineno-0-19" href="#__codelineno-0-19"></a><span class="w">            </span><span class="nx">fmt</span><span class="p">.</span><span class="nx">Printf</span><span class="p">(</span><span class="s">&quot;- %s (Size: %s)\n&quot;</span><span class="p">,</span><span class="w"> </span><span class="nx">m</span><span class="p">.</span><span class="nx">Name</span><span class="p">,</span><span class="w"> </span><span class="nx">m</span><span class="p">.</span><span class="nx">Size</span><span class="p">)</span>
+</span><span id="__span-0-20"><a id="__codelineno-0-20" name="__codelineno-0-20" href="#__codelineno-0-20"></a><span class="w">        </span><span class="p">}</span>
+</span><span id="__span-0-21"><a id="__codelineno-0-21" name="__codelineno-0-21" href="#__codelineno-0-21"></a><span class="w">        </span><span class="k">return</span><span class="w"> </span><span class="kc">nil</span>
+</span><span id="__span-0-22"><a id="__codelineno-0-22" name="__codelineno-0-22" href="#__codelineno-0-22"></a><span class="w">    </span><span class="p">},</span>
+</span><span id="__span-0-23"><a id="__codelineno-0-23" name="__codelineno-0-23" href="#__codelineno-0-23"></a><span class="p">}</span>
+</span><span id="__span-0-24"><a id="__codelineno-0-24" name="__codelineno-0-24" href="#__codelineno-0-24"></a>
+</span><span id="__span-0-25"><a id="__codelineno-0-25" name="__codelineno-0-25" href="#__codelineno-0-25"></a><span class="kd">func</span><span class="w"> </span><span class="nx">init</span><span class="p">()</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-0-26"><a id="__codelineno-0-26" name="__codelineno-0-26" href="#__codelineno-0-26"></a><span class="w">    </span><span class="nx">modelsCmd</span><span class="p">.</span><span class="nx">AddCommand</span><span class="p">(</span><span class="nx">modelsListCmd</span><span class="p">)</span>
+</span><span id="__span-0-27"><a id="__codelineno-0-27" name="__codelineno-0-27" href="#__codelineno-0-27"></a><span class="p">}</span>
+</span></code></pre></div>
+<p><strong>Step 2: Implement the Logic</strong>
+In <code>internal/app/models.go</code>:</p>
+<div class="language-go highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="kn">package</span><span class="w"> </span><span class="nx">app</span>
+</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>
+</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a><span class="kn">import</span><span class="w"> </span><span class="p">(</span>
+</span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a><span class="w">    </span><span class="s">&quot;context&quot;</span>
+</span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a><span class="w">    </span><span class="c1">// ... imports</span>
+</span><span id="__span-1-6"><a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a><span class="p">)</span>
+</span><span id="__span-1-7"><a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a>
+</span><span id="__span-1-8"><a id="__codelineno-1-8" name="__codelineno-1-8" href="#__codelineno-1-8"></a><span class="kd">type</span><span class="w"> </span><span class="nx">Model</span><span class="w"> </span><span class="kd">struct</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-1-9"><a id="__codelineno-1-9" name="__codelineno-1-9" href="#__codelineno-1-9"></a><span class="w">    </span><span class="nx">Name</span><span class="w"> </span><span class="kt">string</span>
+</span><span id="__span-1-10"><a id="__codelineno-1-10" name="__codelineno-1-10" href="#__codelineno-1-10"></a><span class="w">    </span><span class="nx">Size</span><span class="w"> </span><span class="kt">string</span>
+</span><span id="__span-1-11"><a id="__codelineno-1-11" name="__codelineno-1-11" href="#__codelineno-1-11"></a><span class="p">}</span>
+</span><span id="__span-1-12"><a id="__codelineno-1-12" name="__codelineno-1-12" href="#__codelineno-1-12"></a>
+</span><span id="__span-1-13"><a id="__codelineno-1-13" name="__codelineno-1-13" href="#__codelineno-1-13"></a><span class="kd">func</span><span class="w"> </span><span class="nx">ListModels</span><span class="p">(</span><span class="nx">ctx</span><span class="w"> </span><span class="nx">context</span><span class="p">.</span><span class="nx">Context</span><span class="p">)</span><span class="w"> </span><span class="p">([]</span><span class="nx">Model</span><span class="p">,</span><span class="w"> </span><span class="kt">error</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-1-14"><a id="__codelineno-1-14" name="__codelineno-1-14" href="#__codelineno-1-14"></a><span class="w">    </span><span class="c1">// Logic to query Ollama API at http://ollama.llm-observability.svc.cluster.local:11434</span>
+</span><span id="__span-1-15"><a id="__codelineno-1-15" name="__codelineno-1-15" href="#__codelineno-1-15"></a><span class="w">    </span><span class="c1">// ...</span>
+</span><span id="__span-1-16"><a id="__codelineno-1-16" name="__codelineno-1-16" href="#__codelineno-1-16"></a><span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="p">[]</span><span class="nx">Model</span><span class="p">{{</span><span class="s">&quot;llama3&quot;</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;4.7GB&quot;</span><span class="p">}},</span><span class="w"> </span><span class="kc">nil</span>
+</span><span id="__span-1-17"><a id="__codelineno-1-17" name="__codelineno-1-17" href="#__codelineno-1-17"></a><span class="p">}</span>
+</span></code></pre></div>
+<p><strong>Step 3: Update Makefile &amp; Build</strong>
+Run <code>make build</code> and test your new command:
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>./bin/edge-cli<span class="w"> </span>models<span class="w"> </span>list
+</span></code></pre></div></p>
+<h2 id="logging-and-debugging">Logging and Debugging<a class="headerlink" href="#logging-and-debugging" title="Permanent link">&para;</a></h2>
+<p>Use the <code>--debug</code> flag to enable verbose logging. Ensure all internal packages use the provided logger instance rather than standard <code>log</code> or <code>fmt.Println</code> for debug information.</p>
 
 
 

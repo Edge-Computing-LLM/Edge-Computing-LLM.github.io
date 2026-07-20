@@ -27,7 +27,7 @@
     
     
       
-        <title>Frequently asked questions - Edge Computing LLM</title>
+        <title>Frequently Asked Questions (FAQ) - Edge Computing LLM</title>
       
     
     
@@ -85,7 +85,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#frequently-asked-questions" class="md-skip">
+        <a href="#frequently-asked-questions-faq" class="md-skip">
           Skip to content
         </a>
       
@@ -120,7 +120,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Frequently asked questions
+              Frequently Asked Questions (FAQ)
             
           </span>
         </div>
@@ -2072,112 +2072,324 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#is-900-mib-a-hard-gpu-memory-cap" class="md-nav__link">
+  <a href="#installation-and-setup" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Is 900 MiB a hard GPU memory cap?
+        Installation and Setup
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Installation and Setup">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-what-operating-systems-are-supported" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        1. What operating systems are supported?
       </span>
     </span>
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
-  <a href="#why-does-the-model-use-both-cpu-and-gpu" class="md-nav__link">
+        
+          <li class="md-nav__item">
+  <a href="#2-can-i-install-this-on-a-cluster-without-gpus" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Why does the model use both CPU and GPU?
+        2. Can I install this on a cluster without GPUs?
       </span>
     </span>
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
-  <a href="#why-are-grafana-or-exporters-missing-after-helm-reported-success" class="md-nav__link">
+        
+          <li class="md-nav__item">
+  <a href="#3-how-do-i-completely-remove-the-platform" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Why are Grafana or exporters missing after Helm reported success?
+        3. How do I completely remove the platform?
       </span>
     </span>
   </a>
   
 </li>
+        
+      </ul>
+    </nav>
+  
+</li>
       
         <li class="md-nav__item">
-  <a href="#can-i-expose-open-webui-with-nodeport" class="md-nav__link">
+  <a href="#gpu-and-hardware-issues" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Can I expose Open WebUI with NodePort?
+        GPU and Hardware Issues
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="GPU and Hardware Issues">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#4-edge-cli-doctor-reports-nvidia-drivers-not-found-what-do-i-do" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        4. <code>edge-cli doctor</code> reports "NVIDIA drivers not found". What do I do?
       </span>
     </span>
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
-  <a href="#does-edge-llm-tests-fix-failures" class="md-nav__link">
+        
+          <li class="md-nav__item">
+  <a href="#5-i-have-an-amd-gpu-or-intel-arc-gpu-will-this-work" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Does edge-llm-tests fix failures?
+        5. I have an AMD GPU or Intel ARC GPU. Will this work?
       </span>
     </span>
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
-  <a href="#are-model-weights-included" class="md-nav__link">
+        
+          <li class="md-nav__item">
+  <a href="#6-the-system-crashes-with-an-out-of-memory-oom-error-during-inference" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Are model weights included?
+        6. The system crashes with an Out Of Memory (OOM) error during inference.
       </span>
     </span>
   </a>
   
 </li>
+        
+      </ul>
+    </nav>
+  
+</li>
       
         <li class="md-nav__item">
-  <a href="#can-several-models-stay-loaded-on-a-small-gpu" class="md-nav__link">
+  <a href="#model-management" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Can several models stay loaded on a small GPU?
+        Model Management
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Model Management">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#7-where-are-the-downloaded-models-stored" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        7. Where are the downloaded models stored?
       </span>
     </span>
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
-  <a href="#why-pass-repository-paths-explicitly" class="md-nav__link">
+        
+          <li class="md-nav__item">
+  <a href="#8-how-do-i-add-a-custom-model" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Why pass repository paths explicitly?
+        8. How do I add a custom model?
       </span>
     </span>
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
-  <a href="#is-the-reference-deployment-production-ready" class="md-nav__link">
+        
+          <li class="md-nav__item">
+  <a href="#9-can-i-run-multiple-models-simultaneously" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Is the reference deployment production ready?
+        9. Can I run multiple models simultaneously?
       </span>
     </span>
   </a>
   
 </li>
+        
+      </ul>
+    </nav>
+  
+</li>
       
         <li class="md-nav__item">
-  <a href="#where-should-i-report-a-problem" class="md-nav__link">
+  <a href="#observability-and-troubleshooting" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Where should I report a problem?
+        Observability and Troubleshooting
       </span>
     </span>
   </a>
+  
+    <nav class="md-nav" aria-label="Observability and Troubleshooting">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#10-how-do-i-access-the-grafana-dashboards" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        10. How do I access the Grafana dashboards?
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#11-my-metrics-are-not-showing-up-in-grafana" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        11. My metrics are not showing up in Grafana.
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#12-how-can-i-view-the-raw-logs-for-the-llm-engine" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        12. How can I view the raw logs for the LLM engine?
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#security" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Security
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Security">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#13-is-the-open-webui-exposed-to-the-internet-by-default" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        13. Is the Open WebUI exposed to the internet by default?
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#14-are-my-chat-prompts-sent-to-openai-or-nvidia" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        14. Are my chat prompts sent to OpenAI or NVIDIA?
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#15-how-do-i-restrict-who-can-access-open-webui" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        15. How do I restrict who can access Open WebUI?
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#development" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Development
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Development">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#16-how-do-i-run-the-automated-tests-locally" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        16. How do I run the automated tests locally?
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#17-how-do-i-build-the-cli-from-source" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        17. How do I build the CLI from source?
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#18-why-does-the-project-use-k3s-instead-of-standard-kubernetes-k8s" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        18. Why does the project use K3s instead of standard Kubernetes (K8s)?
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#19-how-do-i-change-the-default-port-for-the-webui" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        19. How do I change the default port for the WebUI?
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#20-where-can-i-submit-a-bug-report" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        20. Where can I submit a bug report?
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
       
@@ -2230,112 +2442,324 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#is-900-mib-a-hard-gpu-memory-cap" class="md-nav__link">
+  <a href="#installation-and-setup" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Is 900 MiB a hard GPU memory cap?
+        Installation and Setup
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Installation and Setup">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-what-operating-systems-are-supported" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        1. What operating systems are supported?
       </span>
     </span>
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
-  <a href="#why-does-the-model-use-both-cpu-and-gpu" class="md-nav__link">
+        
+          <li class="md-nav__item">
+  <a href="#2-can-i-install-this-on-a-cluster-without-gpus" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Why does the model use both CPU and GPU?
+        2. Can I install this on a cluster without GPUs?
       </span>
     </span>
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
-  <a href="#why-are-grafana-or-exporters-missing-after-helm-reported-success" class="md-nav__link">
+        
+          <li class="md-nav__item">
+  <a href="#3-how-do-i-completely-remove-the-platform" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Why are Grafana or exporters missing after Helm reported success?
+        3. How do I completely remove the platform?
       </span>
     </span>
   </a>
   
 </li>
+        
+      </ul>
+    </nav>
+  
+</li>
       
         <li class="md-nav__item">
-  <a href="#can-i-expose-open-webui-with-nodeport" class="md-nav__link">
+  <a href="#gpu-and-hardware-issues" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Can I expose Open WebUI with NodePort?
+        GPU and Hardware Issues
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="GPU and Hardware Issues">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#4-edge-cli-doctor-reports-nvidia-drivers-not-found-what-do-i-do" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        4. <code>edge-cli doctor</code> reports "NVIDIA drivers not found". What do I do?
       </span>
     </span>
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
-  <a href="#does-edge-llm-tests-fix-failures" class="md-nav__link">
+        
+          <li class="md-nav__item">
+  <a href="#5-i-have-an-amd-gpu-or-intel-arc-gpu-will-this-work" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Does edge-llm-tests fix failures?
+        5. I have an AMD GPU or Intel ARC GPU. Will this work?
       </span>
     </span>
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
-  <a href="#are-model-weights-included" class="md-nav__link">
+        
+          <li class="md-nav__item">
+  <a href="#6-the-system-crashes-with-an-out-of-memory-oom-error-during-inference" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Are model weights included?
+        6. The system crashes with an Out Of Memory (OOM) error during inference.
       </span>
     </span>
   </a>
   
 </li>
+        
+      </ul>
+    </nav>
+  
+</li>
       
         <li class="md-nav__item">
-  <a href="#can-several-models-stay-loaded-on-a-small-gpu" class="md-nav__link">
+  <a href="#model-management" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Can several models stay loaded on a small GPU?
+        Model Management
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Model Management">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#7-where-are-the-downloaded-models-stored" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        7. Where are the downloaded models stored?
       </span>
     </span>
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
-  <a href="#why-pass-repository-paths-explicitly" class="md-nav__link">
+        
+          <li class="md-nav__item">
+  <a href="#8-how-do-i-add-a-custom-model" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Why pass repository paths explicitly?
+        8. How do I add a custom model?
       </span>
     </span>
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
-  <a href="#is-the-reference-deployment-production-ready" class="md-nav__link">
+        
+          <li class="md-nav__item">
+  <a href="#9-can-i-run-multiple-models-simultaneously" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Is the reference deployment production ready?
+        9. Can I run multiple models simultaneously?
       </span>
     </span>
   </a>
   
 </li>
+        
+      </ul>
+    </nav>
+  
+</li>
       
         <li class="md-nav__item">
-  <a href="#where-should-i-report-a-problem" class="md-nav__link">
+  <a href="#observability-and-troubleshooting" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Where should I report a problem?
+        Observability and Troubleshooting
       </span>
     </span>
   </a>
+  
+    <nav class="md-nav" aria-label="Observability and Troubleshooting">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#10-how-do-i-access-the-grafana-dashboards" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        10. How do I access the Grafana dashboards?
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#11-my-metrics-are-not-showing-up-in-grafana" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        11. My metrics are not showing up in Grafana.
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#12-how-can-i-view-the-raw-logs-for-the-llm-engine" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        12. How can I view the raw logs for the LLM engine?
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#security" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Security
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Security">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#13-is-the-open-webui-exposed-to-the-internet-by-default" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        13. Is the Open WebUI exposed to the internet by default?
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#14-are-my-chat-prompts-sent-to-openai-or-nvidia" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        14. Are my chat prompts sent to OpenAI or NVIDIA?
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#15-how-do-i-restrict-who-can-access-open-webui" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        15. How do I restrict who can access Open WebUI?
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#development" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Development
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Development">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#16-how-do-i-run-the-automated-tests-locally" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        16. How do I run the automated tests locally?
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#17-how-do-i-build-the-cli-from-source" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        17. How do I build the CLI from source?
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#18-why-does-the-project-use-k3s-instead-of-standard-kubernetes-k8s" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        18. Why does the project use K3s instead of standard Kubernetes (K8s)?
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#19-how-do-i-change-the-default-port-for-the-webui" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        19. How do I change the default port for the WebUI?
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#20-where-can-i-submit-a-bug-report" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        20. Where can I submit a bug report?
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
       
@@ -2378,41 +2802,72 @@
   
 
 
-<h1 id="frequently-asked-questions">Frequently asked questions<a class="headerlink" href="#frequently-asked-questions" title="Permanent link">&para;</a></h1>
-<h2 id="is-900-mib-a-hard-gpu-memory-cap">Is 900 MiB a hard GPU memory cap?<a class="headerlink" href="#is-900-mib-a-hard-gpu-memory-cap" title="Permanent link">&para;</a></h2>
-<p>No. The project treats it as an observed total-device ceiling. Ollama's
-<code>num_gpu</code> controls offloaded layers. A non-MIG GPU still exposes the entire
-device, and display/driver allocations count toward observed usage.</p>
-<h2 id="why-does-the-model-use-both-cpu-and-gpu">Why does the model use both CPU and GPU?<a class="headerlink" href="#why-does-the-model-use-both-cpu-and-gpu" title="Permanent link">&para;</a></h2>
-<p>The low-VRAM profile deliberately offloads only some layers. Remaining layers
-run using system RAM/CPU so a compact model can operate on a 1 GiB-class GPU.</p>
-<h2 id="why-are-grafana-or-exporters-missing-after-helm-reported-success">Why are Grafana or exporters missing after Helm reported success?<a class="headerlink" href="#why-are-grafana-or-exporters-missing-after-helm-reported-success" title="Permanent link">&para;</a></h2>
-<p>On a fresh clone, build the nested <code>charts/kube-prometheus-stack</code> dependencies
-before the root chart dependencies. Then render and inspect the effective values.</p>
-<h2 id="can-i-expose-open-webui-with-nodeport">Can I expose Open WebUI with NodePort?<a class="headerlink" href="#can-i-expose-open-webui-with-nodeport" title="Permanent link">&para;</a></h2>
-<p>Technically yes, but the local profile is not hardened for untrusted networks.
-Use authenticated TLS ingress, NetworkPolicies, Secrets, RBAC, and an explicit
-security review rather than an unauthenticated NodePort.</p>
-<h2 id="does-edge-llm-tests-fix-failures">Does edge-llm-tests fix failures?<a class="headerlink" href="#does-edge-llm-tests-fix-failures" title="Permanent link">&para;</a></h2>
-<p>No. Its cluster probes are read-only. A finding identifies an ownership layer;
-the operator decides and authorizes remediation.</p>
-<h2 id="are-model-weights-included">Are model weights included?<a class="headerlink" href="#are-model-weights-included" title="Permanent link">&para;</a></h2>
-<p>No. Operators supply or pull models subject to their licenses. Repositories
-contain profiles and Modelfiles, not weights.</p>
-<h2 id="can-several-models-stay-loaded-on-a-small-gpu">Can several models stay loaded on a small GPU?<a class="headerlink" href="#can-several-models-stay-loaded-on-a-small-gpu" title="Permanent link">&para;</a></h2>
-<p>Not under the low-VRAM reference workflow. Validate sequentially and verify
-each model unloads before loading the next.</p>
-<h2 id="why-pass-repository-paths-explicitly">Why pass repository paths explicitly?<a class="headerlink" href="#why-pass-repository-paths-explicitly" title="Permanent link">&para;</a></h2>
-<p>A user configuration can remember an older checkout. Explicit <code>--repo-path</code> or
-repository flags make fresh-clone validation reproducible.</p>
-<h2 id="is-the-reference-deployment-production-ready">Is the reference deployment production ready?<a class="headerlink" href="#is-the-reference-deployment-production-ready" title="Permanent link">&para;</a></h2>
-<p>It is a validated local development/pilot architecture. Production requires
-authentication, TLS, network policy, hardened workload security, secret
-management, backups, supply-chain controls, HA/capacity decisions, and review.</p>
-<h2 id="where-should-i-report-a-problem">Where should I report a problem?<a class="headerlink" href="#where-should-i-report-a-problem" title="Permanent link">&para;</a></h2>
-<p>Use the repository that owns the failed contract. For cross-repository questions,
-start with <a href="https://github.com/Edge-Computing-LLM/.github/blob/main/SUPPORT.md">the organization support policy</a>
-and include sanitized versions, commands, and pass/fail facts.</p>
+<h1 id="frequently-asked-questions-faq">Frequently Asked Questions (FAQ)<a class="headerlink" href="#frequently-asked-questions-faq" title="Permanent link">&para;</a></h1>
+<h2 id="installation-and-setup">Installation and Setup<a class="headerlink" href="#installation-and-setup" title="Permanent link">&para;</a></h2>
+<h3 id="1-what-operating-systems-are-supported">1. What operating systems are supported?<a class="headerlink" href="#1-what-operating-systems-are-supported" title="Permanent link">&para;</a></h3>
+<p>Currently, the platform strictly targets Ubuntu 22.04 LTS and Ubuntu 24.04 LTS. Other Linux distributions might work but are not officially supported or tested in our CI pipeline.</p>
+<h3 id="2-can-i-install-this-on-a-cluster-without-gpus">2. Can I install this on a cluster without GPUs?<a class="headerlink" href="#2-can-i-install-this-on-a-cluster-without-gpus" title="Permanent link">&para;</a></h3>
+<p>The platform is specifically designed for NVIDIA GPU acceleration. While K3s can run CPU-only, the core LLM inference engine (Ollama) and the GPU operator require an NVIDIA GPU. For testing purposes, you can run in a degraded CPU-only mode, but inference will be extremely slow.</p>
+<h3 id="3-how-do-i-completely-remove-the-platform">3. How do I completely remove the platform?<a class="headerlink" href="#3-how-do-i-completely-remove-the-platform" title="Permanent link">&para;</a></h3>
+<p>Run the following command to remove all components, including downloaded models and persistent data:
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>edge-cli<span class="w"> </span>uninstall<span class="w"> </span>--purge
+</span></code></pre></div></p>
+<h2 id="gpu-and-hardware-issues">GPU and Hardware Issues<a class="headerlink" href="#gpu-and-hardware-issues" title="Permanent link">&para;</a></h2>
+<h3 id="4-edge-cli-doctor-reports-nvidia-drivers-not-found-what-do-i-do">4. <code>edge-cli doctor</code> reports "NVIDIA drivers not found". What do I do?<a class="headerlink" href="#4-edge-cli-doctor-reports-nvidia-drivers-not-found-what-do-i-do" title="Permanent link">&para;</a></h3>
+<p>Ensure you have installed the proprietary NVIDIA drivers on the host Ubuntu system. You can install them using:
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>sudo<span class="w"> </span>ubuntu-drivers<span class="w"> </span>autoinstall
+</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>sudo<span class="w"> </span>reboot
+</span></code></pre></div></p>
+<h3 id="5-i-have-an-amd-gpu-or-intel-arc-gpu-will-this-work">5. I have an AMD GPU or Intel ARC GPU. Will this work?<a class="headerlink" href="#5-i-have-an-amd-gpu-or-intel-arc-gpu-will-this-work" title="Permanent link">&para;</a></h3>
+<p>No. This project explicitly relies on CUDA and the NVIDIA GPU Operator. AMD (ROCm) and Intel (OpenVINO) are not supported in this architectural design.</p>
+<h3 id="6-the-system-crashes-with-an-out-of-memory-oom-error-during-inference">6. The system crashes with an Out Of Memory (OOM) error during inference.<a class="headerlink" href="#6-the-system-crashes-with-an-out-of-memory-oom-error-during-inference" title="Permanent link">&para;</a></h3>
+<p>This indicates the model you are trying to load exceeds your physical VRAM. 
+- Try switching to a smaller quantization (e.g., <code>q4_K_M</code> instead of <code>q8_0</code>).
+- Use the <code>lite</code> profile via <code>edge-cli apply --profile lite</code>.
+- Reduce the context window (<code>num_ctx</code>) in the Modelfile.</p>
+<h2 id="model-management">Model Management<a class="headerlink" href="#model-management" title="Permanent link">&para;</a></h2>
+<h3 id="7-where-are-the-downloaded-models-stored">7. Where are the downloaded models stored?<a class="headerlink" href="#7-where-are-the-downloaded-models-stored" title="Permanent link">&para;</a></h3>
+<p>Models are stored in a PersistentVolumeClaim (PVC) bound to the <code>ollama</code> pod. On the host, this typically maps to a directory managed by the K3s local-path provisioner (usually under <code>/var/lib/rancher/k3s/storage</code>).</p>
+<h3 id="8-how-do-i-add-a-custom-model">8. How do I add a custom model?<a class="headerlink" href="#8-how-do-i-add-a-custom-model" title="Permanent link">&para;</a></h3>
+<p>Please refer to the <a href="../development/add-model/">Add Model Guide</a> for detailed step-by-step instructions.</p>
+<h3 id="9-can-i-run-multiple-models-simultaneously">9. Can I run multiple models simultaneously?<a class="headerlink" href="#9-can-i-run-multiple-models-simultaneously" title="Permanent link">&para;</a></h3>
+<p>Yes, provided you have sufficient VRAM. Ollama will load models into memory until VRAM is full, and will evict older models if necessary. The <code>heavy</code> profile is best suited for multi-model concurrency.</p>
+<h2 id="observability-and-troubleshooting">Observability and Troubleshooting<a class="headerlink" href="#observability-and-troubleshooting" title="Permanent link">&para;</a></h2>
+<h3 id="10-how-do-i-access-the-grafana-dashboards">10. How do I access the Grafana dashboards?<a class="headerlink" href="#10-how-do-i-access-the-grafana-dashboards" title="Permanent link">&para;</a></h3>
+<p>By default, the <code>standard</code> and <code>heavy</code> profiles deploy Grafana. You can access it by port-forwarding:
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>kubectl<span class="w"> </span>port-forward<span class="w"> </span>-n<span class="w"> </span>llm-observability<span class="w"> </span>svc/grafana<span class="w"> </span><span class="m">8080</span>:80
+</span></code></pre></div>
+Then navigate to <code>http://localhost:8080</code> in your browser.</p>
+<h3 id="11-my-metrics-are-not-showing-up-in-grafana">11. My metrics are not showing up in Grafana.<a class="headerlink" href="#11-my-metrics-are-not-showing-up-in-grafana" title="Permanent link">&para;</a></h3>
+<p>Check if the DCGM exporter is running and Prometheus is scraping it. Run:
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>edge-cli<span class="w"> </span>verify
+</span></code></pre></div>
+Also, ensure your GPU is actively processing requests, as idle states might show zero usage.</p>
+<h3 id="12-how-can-i-view-the-raw-logs-for-the-llm-engine">12. How can I view the raw logs for the LLM engine?<a class="headerlink" href="#12-how-can-i-view-the-raw-logs-for-the-llm-engine" title="Permanent link">&para;</a></h3>
+<p>Use the CLI to pull logs specifically from the Ollama pod:
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a>edge-cli<span class="w"> </span>logs<span class="w"> </span>-n<span class="w"> </span>llm-observability<span class="w"> </span>--tail<span class="w"> </span><span class="m">200</span>
+</span></code></pre></div></p>
+<h2 id="security">Security<a class="headerlink" href="#security" title="Permanent link">&para;</a></h2>
+<h3 id="13-is-the-open-webui-exposed-to-the-internet-by-default">13. Is the Open WebUI exposed to the internet by default?<a class="headerlink" href="#13-is-the-open-webui-exposed-to-the-internet-by-default" title="Permanent link">&para;</a></h3>
+<p>No. By default, Open WebUI is exposed as a NodePort on the local network only. To expose it to the internet, you must configure an Ingress controller with TLS, as described in the <a href="../security/hardening/">Hardening Guide</a>.</p>
+<h3 id="14-are-my-chat-prompts-sent-to-openai-or-nvidia">14. Are my chat prompts sent to OpenAI or NVIDIA?<a class="headerlink" href="#14-are-my-chat-prompts-sent-to-openai-or-nvidia" title="Permanent link">&para;</a></h3>
+<p>No. All inference happens completely locally on your edge node. No data is transmitted to third-party cloud services.</p>
+<h3 id="15-how-do-i-restrict-who-can-access-open-webui">15. How do I restrict who can access Open WebUI?<a class="headerlink" href="#15-how-do-i-restrict-who-can-access-open-webui" title="Permanent link">&para;</a></h3>
+<p>Open WebUI has built-in authentication. Upon first launch, the first user to register becomes the administrator and can manage subsequent user access.</p>
+<h2 id="development">Development<a class="headerlink" href="#development" title="Permanent link">&para;</a></h2>
+<h3 id="16-how-do-i-run-the-automated-tests-locally">16. How do I run the automated tests locally?<a class="headerlink" href="#16-how-do-i-run-the-automated-tests-locally" title="Permanent link">&para;</a></h3>
+<p>Ensure you have a cluster running, then execute:
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="nb">cd</span><span class="w"> </span>edge-llm-tests
+</span><span id="__span-5-2"><a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a>./run-tests.sh<span class="w"> </span>--mode<span class="w"> </span>cluster
+</span></code></pre></div></p>
+<h3 id="17-how-do-i-build-the-cli-from-source">17. How do I build the CLI from source?<a class="headerlink" href="#17-how-do-i-build-the-cli-from-source" title="Permanent link">&para;</a></h3>
+<p>Refer to the <a href="../development/setup/">Developer Setup Guide</a>. In short, clone the repository and run <code>make build</code>.</p>
+<h3 id="18-why-does-the-project-use-k3s-instead-of-standard-kubernetes-k8s">18. Why does the project use K3s instead of standard Kubernetes (K8s)?<a class="headerlink" href="#18-why-does-the-project-use-k3s-instead-of-standard-kubernetes-k8s" title="Permanent link">&para;</a></h3>
+<p>K3s is optimized for edge environments with a smaller memory footprint and simplified single-binary installation, making it ideal for resource-constrained nodes.</p>
+<h3 id="19-how-do-i-change-the-default-port-for-the-webui">19. How do I change the default port for the WebUI?<a class="headerlink" href="#19-how-do-i-change-the-default-port-for-the-webui" title="Permanent link">&para;</a></h3>
+<p>You can override the port by creating a custom values file and passing it to <code>edge-cli apply</code>.</p>
+<h3 id="20-where-can-i-submit-a-bug-report">20. Where can I submit a bug report?<a class="headerlink" href="#20-where-can-i-submit-a-bug-report" title="Permanent link">&para;</a></h3>
+<p>Please submit all issues with sanitized evidence logs to the <code>edge-cli</code> GitHub repository issue tracker.</p>
 
 
 

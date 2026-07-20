@@ -29,7 +29,7 @@
     
     
       
-        <title>Troubleshooting - Edge Computing LLM</title>
+        <title>Troubleshooting Guide - Edge Computing LLM</title>
       
     
     
@@ -87,7 +87,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#troubleshooting" class="md-skip">
+        <a href="#troubleshooting-guide" class="md-skip">
           Skip to content
         </a>
       
@@ -122,7 +122,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Troubleshooting
+              Troubleshooting Guide
             
           </span>
         </div>
@@ -1374,10 +1374,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#decision-tree" class="md-nav__link">
+  <a href="#1-high-level-decision-tree" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Decision tree
+        1. High-Level Decision Tree
       </span>
     </span>
   </a>
@@ -1385,10 +1385,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#stale-node-address" class="md-nav__link">
+  <a href="#2-gpu-detection-issues" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Stale node address
+        2. GPU Detection Issues
       </span>
     </span>
   </a>
@@ -1396,10 +1396,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#gpu-not-allocatable" class="md-nav__link">
+  <a href="#3-pods-pending-or-evicted" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        GPU not allocatable
+        3. Pods Pending or Evicted
       </span>
     </span>
   </a>
@@ -1407,10 +1407,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#monitoring-components-missing-after-a-successful-helm-install" class="md-nav__link">
+  <a href="#4-application-crashes" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Monitoring components missing after a successful Helm install
+        4. Application Crashes
       </span>
     </span>
   </a>
@@ -1418,10 +1418,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#ollama-has-no-model" class="md-nav__link">
+  <a href="#5-inference-and-vram-issues" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Ollama has no model
+        5. Inference and VRAM Issues
       </span>
     </span>
   </a>
@@ -1429,21 +1429,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#vram-exceeds-the-target" class="md-nav__link">
+  <a href="#6-observability-stack-issues" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        VRAM exceeds the target
-      </span>
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#collect-safe-diagnostics" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        Collect safe diagnostics
+        6. Observability Stack Issues
       </span>
     </span>
   </a>
@@ -2204,10 +2193,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#decision-tree" class="md-nav__link">
+  <a href="#1-high-level-decision-tree" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Decision tree
+        1. High-Level Decision Tree
       </span>
     </span>
   </a>
@@ -2215,10 +2204,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#stale-node-address" class="md-nav__link">
+  <a href="#2-gpu-detection-issues" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Stale node address
+        2. GPU Detection Issues
       </span>
     </span>
   </a>
@@ -2226,10 +2215,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#gpu-not-allocatable" class="md-nav__link">
+  <a href="#3-pods-pending-or-evicted" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        GPU not allocatable
+        3. Pods Pending or Evicted
       </span>
     </span>
   </a>
@@ -2237,10 +2226,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#monitoring-components-missing-after-a-successful-helm-install" class="md-nav__link">
+  <a href="#4-application-crashes" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Monitoring components missing after a successful Helm install
+        4. Application Crashes
       </span>
     </span>
   </a>
@@ -2248,10 +2237,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#ollama-has-no-model" class="md-nav__link">
+  <a href="#5-inference-and-vram-issues" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Ollama has no model
+        5. Inference and VRAM Issues
       </span>
     </span>
   </a>
@@ -2259,21 +2248,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#vram-exceeds-the-target" class="md-nav__link">
+  <a href="#6-observability-stack-issues" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        VRAM exceeds the target
-      </span>
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#collect-safe-diagnostics" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        Collect safe diagnostics
+        6. Observability Stack Issues
       </span>
     </span>
   </a>
@@ -2378,55 +2356,92 @@
   
 
 
-<h1 id="troubleshooting">Troubleshooting<a class="headerlink" href="#troubleshooting" title="Permanent link">&para;</a></h1>
-<p>Start at the bottom of the stack and stop at the first failed contract.</p>
-<h2 id="decision-tree">Decision tree<a class="headerlink" href="#decision-tree" title="Permanent link">&para;</a></h2>
-<pre class="mermaid"><code>flowchart TD
-  A[Host nvidia-smi works?] --&gt;|No| H[Repair host driver]
-  A --&gt;|Yes| B[k3s node Ready and network current?]
-  B --&gt;|No| K[Repair k3s/node address]
-  B --&gt;|Yes| C[NVIDIA RuntimeClass and allocatable GPU?]
-  C --&gt;|No| G[Diagnose Layer 1]
-  C --&gt;|Yes| D[Ollama pod Ready and PVC Bound?]
-  D --&gt;|No| L[Diagnose Layer 2 scheduling/storage]
-  D --&gt;|Yes| E[Model listed and loaded?]
-  E --&gt;|No| M[Diagnose model registration/path]
-  E --&gt;|Yes| F[Telemetry healthy?]
-  F --&gt;|No| T[Inspect targets/exporters]
-  F --&gt;|Yes| V[Run validation]</code></pre>
-<h2 id="stale-node-address">Stale node address<a class="headerlink" href="#stale-node-address" title="Permanent link">&para;</a></h2>
-<p>Symptoms include a Ready-looking node with broken pod networking, metrics-server
-failures, or kubelet scrape errors after an address change. Compare the intended
-host address, k3s service arguments, and node object privately. Update k3s
-configuration during a maintenance window, restart k3s, and verify CoreDNS,
-metrics-server, pod networking, and node metrics.</p>
-<h2 id="gpu-not-allocatable">GPU not allocatable<a class="headerlink" href="#gpu-not-allocatable" title="Permanent link">&para;</a></h2>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>nvidia-smi
-</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>kubectl<span class="w"> </span>get<span class="w"> </span>runtimeclass
-</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>kubectl<span class="w"> </span>get<span class="w"> </span>clusterpolicy
-</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>kubectl<span class="w"> </span>get<span class="w"> </span>pods<span class="w"> </span>-n<span class="w"> </span>gpu-operator
-</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>kubectl<span class="w"> </span>describe<span class="w"> </span>node
-</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>kubectl<span class="w"> </span>get<span class="w"> </span>events<span class="w"> </span>-n<span class="w"> </span>gpu-operator<span class="w"> </span>--sort-by<span class="o">=</span><span class="s1">&#39;.lastTimestamp&#39;</span>
+<h1 id="troubleshooting-guide">Troubleshooting Guide<a class="headerlink" href="#troubleshooting-guide" title="Permanent link">&para;</a></h1>
+<p>This document provides a decision tree and specific commands to diagnose and fix common issues in the Edge LLM platform.</p>
+<h2 id="1-high-level-decision-tree">1. High-Level Decision Tree<a class="headerlink" href="#1-high-level-decision-tree" title="Permanent link">&para;</a></h2>
+<p>Start here when diagnosing an issue:</p>
+<ul>
+<li><strong>Is Kubernetes reachable?</strong> <code>kubectl get nodes</code></li>
+<li><em>No:</em> Check k3s service (<code>systemctl status k3s</code>).</li>
+<li><strong>Are GPUs detected by k3s?</strong> <code>kubectl get nodes -o jsonpath='{.items[*].status.allocatable.nvidia\.com/gpu}'</code></li>
+<li><em>No:</em> See <a href="#2-gpu-detection-issues">Section 2: GPU Detection Issues</a>.</li>
+<li><strong>Are LLM Pods Running?</strong> <code>kubectl get pods -n llm-observability</code></li>
+<li><em>Pending:</em> See <a href="#3-pods-pending-or-evicted">Section 3: Pods Pending or Evicted</a>.</li>
+<li><em>CrashLoopBackOff:</em> See <a href="#4-application-crashes">Section 4: Application Crashes</a>.</li>
+<li><strong>Is the UI working but models failing?</strong></li>
+<li>See <a href="#5-inference-and-vram-issues">Section 5: Inference and VRAM Issues</a>.</li>
+</ul>
+<hr />
+<h2 id="2-gpu-detection-issues">2. GPU Detection Issues<a class="headerlink" href="#2-gpu-detection-issues" title="Permanent link">&para;</a></h2>
+<p><strong>Symptom:</strong> <code>nvidia.com/gpu</code> is missing from node allocatable resources.</p>
+<p><strong>Diagnostic Steps:</strong>
+1. <strong>Check host drivers:</strong>
+   <div class="language-bash highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>nvidia-smi
 </span></code></pre></div>
-<p>Do not debug Ollama until this layer passes.</p>
-<h2 id="monitoring-components-missing-after-a-successful-helm-install">Monitoring components missing after a successful Helm install<a class="headerlink" href="#monitoring-components-missing-after-a-successful-helm-install" title="Permanent link">&para;</a></h2>
-<p>On a fresh clone, build nested dependencies in order:</p>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>helm<span class="w"> </span>dependency<span class="w"> </span>build<span class="w"> </span>charts/kube-prometheus-stack
-</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>helm<span class="w"> </span>dependency<span class="w"> </span>build<span class="w"> </span>.
-</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a>helm<span class="w"> </span>upgrade<span class="w"> </span>--install<span class="w"> </span>&lt;release&gt;<span class="w"> </span>.<span class="w"> </span>-n<span class="w"> </span>&lt;namespace&gt;<span class="w"> </span>&lt;values-arguments&gt;
+   If this fails, the host driver is missing or broken. Reinstall via <code>ubuntu-drivers autoinstall</code>.</p>
+<ol>
+<li><strong>Check GPU Operator Pods:</strong>
+   <div class="language-bash highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>kubectl<span class="w"> </span>get<span class="w"> </span>pods<span class="w"> </span>-n<span class="w"> </span>gpu-operator
+</span></code></pre></div></li>
+<li>If <code>nvidia-cuda-validator</code> is crashing, check logs: <code>kubectl logs -n gpu-operator -l app=nvidia-cuda-validator</code>. Usually indicates a mismatch between container toolkit and host driver.</li>
+<li>
+<p>If <code>nvidia-device-plugin</code> is crashing, it cannot communicate with the container runtime. Verify the containerd config steps in <code>nvidia-layer.md</code>.</p>
+</li>
+<li>
+<p><strong>Check NFD:</strong>
+   <div class="language-bash highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>kubectl<span class="w"> </span>logs<span class="w"> </span>-n<span class="w"> </span>gpu-operator<span class="w"> </span>-l<span class="w"> </span><span class="nv">app</span><span class="o">=</span>nfd-worker<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>pci
 </span></code></pre></div>
-<p>Then check that the effective values enable the expected subcomponents.</p>
-<h2 id="ollama-has-no-model">Ollama has no model<a class="headerlink" href="#ollama-has-no-model" title="Permanent link">&para;</a></h2>
-<p>Check the PVC, mounted model path, init/registration job, Modelfile <code>FROM</code> line,
-and <code>ollama list</code>. A host path that exists outside the container is not enough.</p>
-<h2 id="vram-exceeds-the-target">VRAM exceeds the target<a class="headerlink" href="#vram-exceeds-the-target" title="Permanent link">&para;</a></h2>
-<p>Unload every model, establish idle baseline, reduce <code>num_gpu</code>, <code>num_ctx</code>, and
-<code>num_batch</code>, then load exactly one model and measure again. Remember that
-<code>num_gpu</code> is a layer count and display/driver use contributes to total VRAM.</p>
-<h2 id="collect-safe-diagnostics">Collect safe diagnostics<a class="headerlink" href="#collect-safe-diagnostics" title="Permanent link">&para;</a></h2>
-<p>Prefer status, readiness, counts, and filtered events. Review output locally
-before sharing. Do not attach Secret YAML, kubeconfig, raw logs, private
-addresses, API payloads, prompts, or responses.</p>
+   Ensure NFD sees the PCI device for the NVIDIA GPU.</p>
+</li>
+</ol>
+<h2 id="3-pods-pending-or-evicted">3. Pods Pending or Evicted<a class="headerlink" href="#3-pods-pending-or-evicted" title="Permanent link">&para;</a></h2>
+<p><strong>Symptom:</strong> Ollama or WebUI pods are stuck in <code>Pending</code> or <code>Evicted</code> state.</p>
+<p><strong>Diagnostic Steps:</strong>
+1. <strong>Describe the pod:</strong>
+   <div class="language-bash highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>kubectl<span class="w"> </span>describe<span class="w"> </span>pod<span class="w"> </span>-l<span class="w"> </span>app.kubernetes.io/name<span class="o">=</span>ollama<span class="w"> </span>-n<span class="w"> </span>llm-observability
+</span></code></pre></div>
+2. <strong>Common Causes:</strong>
+   - <strong>Insufficient GPU:</strong> <code>0/1 nodes are available: 1 Insufficient nvidia.com/gpu.</code> This means either the GPU isn't detected (see Section 2), or another pod is monopolizing it.
+   - <strong>Disk Pressure / Evicted:</strong> The host node has less than ~10-15% free disk space. Kubelet evicts pods to save itself. Clear space and delete the Evicted pods.
+   - <strong>RuntimeClass Missing:</strong> If using GPU profile, <code>nvidia</code> RuntimeClass must exist. <code>kubectl get runtimeclass</code>.</p>
+<h2 id="4-application-crashes">4. Application Crashes<a class="headerlink" href="#4-application-crashes" title="Permanent link">&para;</a></h2>
+<p><strong>Symptom:</strong> Pods are in <code>CrashLoopBackOff</code>.</p>
+<p><strong>Diagnostic Steps:</strong>
+1. <strong>Check Application Logs:</strong>
+   <div class="language-bash highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a>kubectl<span class="w"> </span>logs<span class="w"> </span>-n<span class="w"> </span>llm-observability<span class="w"> </span>&lt;POD_NAME&gt;<span class="w"> </span>--previous
+</span></code></pre></div>
+2. <strong>Ollama Specifics:</strong>
+   If Ollama crashes immediately, it might be trying to load a corrupt model file from the PVC or failing to bind to the NVIDIA runtime.
+3. <strong>Open WebUI Specifics:</strong>
+   If WebUI crashes, it is usually a database migration issue or a problem connecting to the Ollama service. Check if the <code>ollama</code> service is resolving:
+   <div class="language-bash highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a>kubectl<span class="w"> </span><span class="nb">exec</span><span class="w"> </span>-it<span class="w"> </span>&lt;WEBUI_POD&gt;<span class="w"> </span>-n<span class="w"> </span>llm-observability<span class="w"> </span>--<span class="w"> </span>ping<span class="w"> </span>ollama
+</span></code></pre></div></p>
+<h2 id="5-inference-and-vram-issues">5. Inference and VRAM Issues<a class="headerlink" href="#5-inference-and-vram-issues" title="Permanent link">&para;</a></h2>
+<p><strong>Symptom:</strong> "Out of memory", slow generation, or empty responses.</p>
+<p><strong>Diagnostic Steps:</strong>
+1. <strong>Check VRAM Usage:</strong>
+   <div class="language-bash highlight"><pre><span></span><code><span id="__span-6-1"><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a>watch<span class="w"> </span>-n<span class="w"> </span><span class="m">1</span><span class="w"> </span>nvidia-smi
+</span></code></pre></div>
+2. <strong>Check Ollama Server Logs:</strong>
+   <div class="language-bash highlight"><pre><span></span><code><span id="__span-7-1"><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a>kubectl<span class="w"> </span>logs<span class="w"> </span>-n<span class="w"> </span>llm-observability<span class="w"> </span>-l<span class="w"> </span>app.kubernetes.io/name<span class="o">=</span>ollama<span class="w"> </span>-f
+</span></code></pre></div>
+   Look for <code>CUDA error: out of memory</code>.
+3. <strong>Resolution:</strong>
+   - Unload models: <code>curl -X POST http://localhost:11434/api/generate -d '{"model": "&lt;MODEL&gt;", "keep_alive": 0}'</code>
+   - Use a smaller quantized model.
+   - Reduce <code>num_ctx</code> in the Modelfile.</p>
+<h2 id="6-observability-stack-issues">6. Observability Stack Issues<a class="headerlink" href="#6-observability-stack-issues" title="Permanent link">&para;</a></h2>
+<p><strong>Symptom:</strong> Grafana shows no data, or OTel collector has errors.</p>
+<p><strong>Diagnostic Steps:</strong>
+1. <strong>Check DCGM Exporter:</strong>
+   <div class="language-bash highlight"><pre><span></span><code><span id="__span-8-1"><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a>kubectl<span class="w"> </span>logs<span class="w"> </span>-n<span class="w"> </span>gpu-operator<span class="w"> </span>-l<span class="w"> </span><span class="nv">app</span><span class="o">=</span>nvidia-dcgm-exporter
+</span></code></pre></div>
+2. <strong>Check Prometheus Targets:</strong>
+   Port-forward Prometheus (<code>9090</code>) and check <code>/targets</code>. If they are down, check the ServiceMonitors.
+3. <strong>OTel Collector Logs:</strong>
+   <div class="language-bash highlight"><pre><span></span><code><span id="__span-9-1"><a id="__codelineno-9-1" name="__codelineno-9-1" href="#__codelineno-9-1"></a>kubectl<span class="w"> </span>logs<span class="w"> </span>-n<span class="w"> </span>llm-observability<span class="w"> </span>llm-stack-opentelemetry-collector-0
+</span></code></pre></div>
+   Look for connectivity issues to Prometheus/Grafana.</p>
 
 
 

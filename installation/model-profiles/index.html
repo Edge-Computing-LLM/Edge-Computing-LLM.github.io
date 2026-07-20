@@ -29,7 +29,7 @@
     
     
       
-        <title>Model profiles - Edge Computing LLM</title>
+        <title>GGUF Model Profiles and Management - Edge Computing LLM</title>
       
     
     
@@ -87,7 +87,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#model-profiles" class="md-skip">
+        <a href="#gguf-model-profiles-and-management" class="md-skip">
           Skip to content
         </a>
       
@@ -122,7 +122,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Model profiles
+              GGUF Model Profiles and Management
             
           </span>
         </div>
@@ -1114,10 +1114,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#local-gguf-modelfile" class="md-nav__link">
+  <a href="#1-modelfile-syntax" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Local GGUF Modelfile
+        1. Modelfile Syntax
       </span>
     </span>
   </a>
@@ -1125,10 +1125,38 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#library-model-modelfile" class="md-nav__link">
+  <a href="#2-parameter-tuning-for-edge-hardware" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Library model Modelfile
+        2. Parameter Tuning for Edge Hardware
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2. Parameter Tuning for Edge Hardware">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#key-parameters" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Key Parameters:
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-vram-ceiling-enforcement" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        3. VRAM Ceiling Enforcement
       </span>
     </span>
   </a>
@@ -1136,13 +1164,41 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#sequential-validation-on-small-gpus" class="md-nav__link">
+  <a href="#4-model-catalog-for-edge-deployment" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Sequential validation on small GPUs
+        4. Model Catalog for Edge Deployment
       </span>
     </span>
   </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-sequential-validation-procedure-on-small-gpus" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        5. Sequential Validation Procedure on Small GPUs
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="5. Sequential Validation Procedure on Small GPUs">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#shell-script-for-sequential-testing" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Shell Script for Sequential Testing
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
       
@@ -2160,10 +2216,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#local-gguf-modelfile" class="md-nav__link">
+  <a href="#1-modelfile-syntax" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Local GGUF Modelfile
+        1. Modelfile Syntax
       </span>
     </span>
   </a>
@@ -2171,10 +2227,38 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#library-model-modelfile" class="md-nav__link">
+  <a href="#2-parameter-tuning-for-edge-hardware" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Library model Modelfile
+        2. Parameter Tuning for Edge Hardware
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2. Parameter Tuning for Edge Hardware">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#key-parameters" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Key Parameters:
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-vram-ceiling-enforcement" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        3. VRAM Ceiling Enforcement
       </span>
     </span>
   </a>
@@ -2182,13 +2266,41 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#sequential-validation-on-small-gpus" class="md-nav__link">
+  <a href="#4-model-catalog-for-edge-deployment" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Sequential validation on small GPUs
+        4. Model Catalog for Edge Deployment
       </span>
     </span>
   </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-sequential-validation-procedure-on-small-gpus" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        5. Sequential Validation Procedure on Small GPUs
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="5. Sequential Validation Procedure on Small GPUs">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#shell-script-for-sequential-testing" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Shell Script for Sequential Testing
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
       
@@ -2288,76 +2400,116 @@
   
 
 
-<h1 id="model-profiles">Model profiles<a class="headerlink" href="#model-profiles" title="Permanent link">&para;</a></h1>
-<p>The stack contains model overlays and Modelfiles for compact Gemma, Qwen, and
-Llama 3.2 scenarios. Availability still depends on the operator supplying or
-pulling the corresponding model.</p>
+<h1 id="gguf-model-profiles-and-management">GGUF Model Profiles and Management<a class="headerlink" href="#gguf-model-profiles-and-management" title="Permanent link">&para;</a></h1>
+<p>The Edge LLM platform leverages the GGUF (GPT-Generated Unified Format) for efficient inference. This document details how to configure models, tune parameters for edge hardware, and manage VRAM constraints.</p>
+<h2 id="1-modelfile-syntax">1. Modelfile Syntax<a class="headerlink" href="#1-modelfile-syntax" title="Permanent link">&para;</a></h2>
+<p>Ollama uses a <code>Modelfile</code> to define model configurations, similar to a Dockerfile.</p>
+<p>Example Modelfile for a custom system prompt:
+<div class="language-text highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>FROM gemma2:2b
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a># Set temperature
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>PARAMETER temperature 0.3
+</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a># Set system message
+</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>SYSTEM &quot;&quot;&quot;
+</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>You are a concise, highly technical kubernetes assistant.
+</span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a>Always format code in markdown blocks.
+</span><span id="__span-0-8"><a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a>&quot;&quot;&quot;
+</span></code></pre></div></p>
+<p>To build a model from a Modelfile:
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>ollama<span class="w"> </span>create<span class="w"> </span>k8s-assistant<span class="w"> </span>-f<span class="w"> </span>./Modelfile
+</span></code></pre></div></p>
+<h2 id="2-parameter-tuning-for-edge-hardware">2. Parameter Tuning for Edge Hardware<a class="headerlink" href="#2-parameter-tuning-for-edge-hardware" title="Permanent link">&para;</a></h2>
+<p>When deploying on resource-constrained hardware (e.g., RTX 3060 with 12GB VRAM), tuning is essential.</p>
+<h3 id="key-parameters">Key Parameters:<a class="headerlink" href="#key-parameters" title="Permanent link">&para;</a></h3>
+<ul>
+<li><code>num_ctx</code>: Context window size. Larger contexts use exponentially more VRAM. For 8B models on 12GB GPUs, limit to <code>4096</code> or <code>8192</code>.</li>
+<li><code>num_batch</code>: Number of tokens to process in parallel. Lower this (e.g., <code>256</code>) if you encounter Out-Of-Memory (OOM) errors during generation.</li>
+<li><code>num_gpu</code>: Number of layers to offload to GPU. Ollama usually auto-detects this, but you can force it (e.g., <code>999</code> for all layers, <code>0</code> for CPU only).</li>
+</ul>
+<p>Example tuning in Modelfile:
+<div class="language-text highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>FROM llama3.2:1b
+</span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>PARAMETER num_ctx 4096
+</span><span id="__span-2-3"><a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a>PARAMETER num_batch 256
+</span></code></pre></div></p>
+<h2 id="3-vram-ceiling-enforcement">3. VRAM Ceiling Enforcement<a class="headerlink" href="#3-vram-ceiling-enforcement" title="Permanent link">&para;</a></h2>
+<p>If you load a model that exceeds available VRAM, Ollama will partially offload to CPU/RAM, drastically reducing performance.</p>
+<p>To prevent OOM crashes and ensure performance:
+1. <strong>Monitor VRAM</strong>: Keep Grafana open.
+2. <strong>Calculate Requirements</strong>: A Q4_K_M quantized 8B model uses ~5GB for weights + ~2GB for a 4k context window.
+3. <strong>Keep Alive Settings</strong>: By default, Ollama keeps models in memory for 5 minutes. If switching between models frequently, set a shorter keep_alive to free VRAM quickly.</p>
+<p>Via API:
+<div class="language-json highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="p">{</span>
+</span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a><span class="w">  </span><span class="nt">&quot;model&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;gemma2:2b&quot;</span><span class="p">,</span>
+</span><span id="__span-3-3"><a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a><span class="w">  </span><span class="nt">&quot;keep_alive&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;1m&quot;</span>
+</span><span id="__span-3-4"><a id="__codelineno-3-4" name="__codelineno-3-4" href="#__codelineno-3-4"></a><span class="p">}</span>
+</span></code></pre></div></p>
+<h2 id="4-model-catalog-for-edge-deployment">4. Model Catalog for Edge Deployment<a class="headerlink" href="#4-model-catalog-for-edge-deployment" title="Permanent link">&para;</a></h2>
+<p>We recommend the following models for edge GPUs (8GB - 12GB VRAM):</p>
 <table>
 <thead>
 <tr>
-<th>Profile family</th>
-<th>Typical source</th>
-<th>Purpose</th>
-<th>Low-VRAM approach</th>
+<th>Model Family</th>
+<th>Size</th>
+<th>Recommended Quantization</th>
+<th>VRAM Required</th>
+<th>Best Use Case</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Gemma 3 1B IT GGUF</td>
-<td>local GGUF</td>
-<td>Verified small-model edge path</td>
-<td>conservative <code>num_gpu</code>, context 256, batch 1</td>
+<td><strong>Llama 3.2</strong></td>
+<td>1B</td>
+<td>Q8_0 or fp16</td>
+<td>~2-3 GB</td>
+<td>Fast local tasks, JSON formatting</td>
 </tr>
 <tr>
-<td>Qwen 1.8B chat GGUF</td>
-<td>local GGUF</td>
-<td>Legacy compact chat validation</td>
-<td>sequential loading and measured layer offload</td>
+<td><strong>Llama 3.1</strong></td>
+<td>8B</td>
+<td>Q4_K_M</td>
+<td>~6-7 GB</td>
+<td>General purpose chat, coding</td>
 </tr>
 <tr>
-<td>Llama 3.2 1B</td>
-<td>Ollama library or local cache</td>
-<td>Small general model path</td>
-<td>low context, conservative offload</td>
+<td><strong>Qwen 2.5</strong></td>
+<td>1.5B</td>
+<td>Q8_0</td>
+<td>~3 GB</td>
+<td>Multilingual, code generation</td>
+</tr>
+<tr>
+<td><strong>Gemma 2</strong></td>
+<td>2B</td>
+<td>Q6_K</td>
+<td>~3-4 GB</td>
+<td>Logic, reasoning tasks</td>
 </tr>
 </tbody>
 </table>
-<h2 id="local-gguf-modelfile">Local GGUF Modelfile<a class="headerlink" href="#local-gguf-modelfile" title="Permanent link">&para;</a></h2>
-<div class="language-dockerfile highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="k">FROM</span><span class="w"> </span><span class="s">/models/&lt;model-file.gguf&gt;</span>
-</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>
-</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>PARAMETER<span class="w"> </span>num_ctx<span class="w"> </span><span class="m">256</span>
-</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>PARAMETER<span class="w"> </span>num_batch<span class="w"> </span><span class="m">1</span>
-</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>PARAMETER<span class="w"> </span>num_gpu<span class="w"> </span>&lt;measured-layer-count&gt;
-</span></code></pre></div>
-<p>The path is resolved inside the Ollama container. Mount the directory read-only
-where practical and keep the weight outside the repository.</p>
-<h2 id="library-model-modelfile">Library model Modelfile<a class="headerlink" href="#library-model-modelfile" title="Permanent link">&para;</a></h2>
-<div class="language-dockerfile highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="k">FROM</span><span class="w"> </span><span class="s">llama3.2:1b</span>
-</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>
-</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a>PARAMETER<span class="w"> </span>num_ctx<span class="w"> </span><span class="m">256</span>
-</span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a>PARAMETER<span class="w"> </span>num_batch<span class="w"> </span><span class="m">1</span>
-</span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a>PARAMETER<span class="w"> </span>num_gpu<span class="w"> </span>&lt;measured-layer-count&gt;
-</span></code></pre></div>
-<p>Pin the exact base tag expected by the deployment. A mutable model name weakens
-reproducibility.</p>
-<h2 id="sequential-validation-on-small-gpus">Sequential validation on small GPUs<a class="headerlink" href="#sequential-validation-on-small-gpus" title="Permanent link">&para;</a></h2>
-<p>Load one model at a time:</p>
+<h2 id="5-sequential-validation-procedure-on-small-gpus">5. Sequential Validation Procedure on Small GPUs<a class="headerlink" href="#5-sequential-validation-procedure-on-small-gpus" title="Permanent link">&para;</a></h2>
+<p>If you have a single GPU and want to test multiple models, use this procedure to avoid VRAM exhaustion:</p>
 <ol>
-<li>unload the current model and confirm GPU memory returns near baseline;</li>
-<li>apply one model overlay;</li>
-<li>wait for Ollama and registration readiness;</li>
-<li>run runtime validation and one smoke inference;</li>
-<li>capture only sanitized evidence;</li>
-<li>unload before the next model.</li>
+<li><strong>Unload all models</strong>:
+   <div class="language-bash highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a>curl<span class="w"> </span>-X<span class="w"> </span>POST<span class="w"> </span>http://localhost:11434/api/generate<span class="w"> </span>-d<span class="w"> </span><span class="s1">&#39;{&quot;model&quot;: &quot;llama3.2:1b&quot;, &quot;keep_alive&quot;: 0}&#39;</span>
+</span></code></pre></div></li>
+<li><strong>Load Model A</strong>: Run a test prompt.</li>
+<li><strong>Verify VRAM</strong>: Check <code>nvidia-smi</code> or Grafana.</li>
+<li><strong>Unload Model A</strong>: Send <code>keep_alive: 0</code> request.</li>
+<li><strong>Load Model B</strong>: Run next test.</li>
 </ol>
-<p>Concurrent residency invalidates a 900 MiB-style operational guardrail and may
-trigger host-level memory pressure.</p>
-<div class="admonition important">
-<p class="admonition-title">Important</p>
-<p>The checked-in <code>num_gpu</code> is a validated starting point for one reference
-machine, not a portable VRAM guarantee. Re-measure on every GPU/driver/model
-combination.</p>
-</div>
+<h3 id="shell-script-for-sequential-testing">Shell Script for Sequential Testing<a class="headerlink" href="#shell-script-for-sequential-testing" title="Permanent link">&para;</a></h3>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="ch">#!/bin/bash</span>
+</span><span id="__span-5-2"><a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a><span class="nv">MODELS</span><span class="o">=(</span><span class="s2">&quot;llama3.2:1b&quot;</span><span class="w"> </span><span class="s2">&quot;qwen2.5:1.5b&quot;</span><span class="o">)</span>
+</span><span id="__span-5-3"><a id="__codelineno-5-3" name="__codelineno-5-3" href="#__codelineno-5-3"></a><span class="k">for</span><span class="w"> </span>model<span class="w"> </span><span class="k">in</span><span class="w"> </span><span class="s2">&quot;</span><span class="si">${</span><span class="nv">MODELS</span><span class="p">[@]</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">;</span><span class="w"> </span><span class="k">do</span>
+</span><span id="__span-5-4"><a id="__codelineno-5-4" name="__codelineno-5-4" href="#__codelineno-5-4"></a><span class="w">  </span><span class="nb">echo</span><span class="w"> </span><span class="s2">&quot;Testing </span><span class="nv">$model</span><span class="s2">...&quot;</span>
+</span><span id="__span-5-5"><a id="__codelineno-5-5" name="__codelineno-5-5" href="#__codelineno-5-5"></a><span class="w">  </span>curl<span class="w"> </span>http://localhost:11434/api/generate<span class="w"> </span>-d<span class="w"> </span><span class="s2">&quot;{</span>
+</span><span id="__span-5-6"><a id="__codelineno-5-6" name="__codelineno-5-6" href="#__codelineno-5-6"></a><span class="s2">    \&quot;model\&quot;: \&quot;</span><span class="nv">$model</span><span class="s2">\&quot;,</span>
+</span><span id="__span-5-7"><a id="__codelineno-5-7" name="__codelineno-5-7" href="#__codelineno-5-7"></a><span class="s2">    \&quot;prompt\&quot;: \&quot;Write a bash script to ping google.\&quot;,</span>
+</span><span id="__span-5-8"><a id="__codelineno-5-8" name="__codelineno-5-8" href="#__codelineno-5-8"></a><span class="s2">    \&quot;stream\&quot;: false</span>
+</span><span id="__span-5-9"><a id="__codelineno-5-9" name="__codelineno-5-9" href="#__codelineno-5-9"></a><span class="s2">  }&quot;</span>
+</span><span id="__span-5-10"><a id="__codelineno-5-10" name="__codelineno-5-10" href="#__codelineno-5-10"></a><span class="w">  </span><span class="nb">echo</span><span class="w"> </span>-e<span class="w"> </span><span class="s2">&quot;\nUnloading </span><span class="nv">$model</span><span class="s2">...&quot;</span>
+</span><span id="__span-5-11"><a id="__codelineno-5-11" name="__codelineno-5-11" href="#__codelineno-5-11"></a><span class="w">  </span>curl<span class="w"> </span>http://localhost:11434/api/generate<span class="w"> </span>-d<span class="w"> </span><span class="s2">&quot;{\&quot;model\&quot;: \&quot;</span><span class="nv">$model</span><span class="s2">\&quot;, \&quot;keep_alive\&quot;: 0}&quot;</span>
+</span><span id="__span-5-12"><a id="__codelineno-5-12" name="__codelineno-5-12" href="#__codelineno-5-12"></a><span class="k">done</span>
+</span></code></pre></div>
 
 
 

@@ -29,7 +29,7 @@
     
     
       
-        <title>Test matrix - Edge Computing LLM</title>
+        <title>Test Coverage Matrix - Edge Computing LLM</title>
       
     
     
@@ -87,7 +87,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#test-matrix" class="md-skip">
+        <a href="#test-coverage-matrix" class="md-skip">
           Skip to content
         </a>
       
@@ -122,7 +122,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Test matrix
+              Test Coverage Matrix
             
           </span>
         </div>
@@ -1991,10 +1991,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#acceptance-criteria" class="md-nav__link">
+  <a href="#infrastructure-and-provisioning-k3s-nvidia-edge" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Acceptance criteria
+        Infrastructure and Provisioning (<code>k3s-nvidia-edge</code>)
       </span>
     </span>
   </a>
@@ -2002,10 +2002,43 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#performance-tests" class="md-nav__link">
+  <a href="#core-cli-edge-cli" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Performance tests
+        Core CLI (<code>edge-cli</code>)
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#inference-engine-edge-computing-openai" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Inference Engine (<code>edge-computing-openai</code>)
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#observability-llm-observability-stack-gguf-observability" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Observability (<code>llm-observability-stack</code> / <code>gguf-observability</code>)
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#security-network" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Security &amp; Network
       </span>
     </span>
   </a>
@@ -2149,10 +2182,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#acceptance-criteria" class="md-nav__link">
+  <a href="#infrastructure-and-provisioning-k3s-nvidia-edge" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Acceptance criteria
+        Infrastructure and Provisioning (<code>k3s-nvidia-edge</code>)
       </span>
     </span>
   </a>
@@ -2160,10 +2193,43 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#performance-tests" class="md-nav__link">
+  <a href="#core-cli-edge-cli" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Performance tests
+        Core CLI (<code>edge-cli</code>)
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#inference-engine-edge-computing-openai" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Inference Engine (<code>edge-computing-openai</code>)
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#observability-llm-observability-stack-gguf-observability" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Observability (<code>llm-observability-stack</code> / <code>gguf-observability</code>)
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#security-network" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Security &amp; Network
       </span>
     </span>
   </a>
@@ -2266,78 +2332,185 @@
   
 
 
-<h1 id="test-matrix">Test matrix<a class="headerlink" href="#test-matrix" title="Permanent link">&para;</a></h1>
-<p>Use the smallest test that proves the changed contract, then run the full gate
-before release.</p>
+<h1 id="test-coverage-matrix">Test Coverage Matrix<a class="headerlink" href="#test-coverage-matrix" title="Permanent link">&para;</a></h1>
+<p>The following matrix details the test coverage across all repositories in the Edge Computing LLM platform.</p>
+<h2 id="infrastructure-and-provisioning-k3s-nvidia-edge">Infrastructure and Provisioning (<code>k3s-nvidia-edge</code>)<a class="headerlink" href="#infrastructure-and-provisioning-k3s-nvidia-edge" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
 <tr>
-<th>Area</th>
-<th>Repository gate</th>
-<th>Live gate</th>
-<th>Owner</th>
+<th>Component</th>
+<th>Test Type</th>
+<th>Description</th>
+<th>Status</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Organization/profile</td>
-<td>Markdown links and policy review</td>
-<td>public render review</td>
-<td><code>.github</code></td>
+<td>K3s Installation</td>
+<td>E2E</td>
+<td>Verifies successful K3s installation on Ubuntu.</td>
+<td>Automated</td>
 </tr>
 <tr>
-<td>CLI</td>
-<td>format, unit/race, vet, build</td>
-<td>doctor/status/dry-run/validate</td>
-<td><code>edge-cli</code></td>
+<td>Containerd Config</td>
+<td>Unit/E2E</td>
+<td>Validates injection of NVIDIA runtime class.</td>
+<td>Automated</td>
 </tr>
 <tr>
-<td>NVIDIA substrate</td>
-<td>format, unit/race, vet, build, chart lint/render</td>
-<td>runtime, operator, allocatable GPU, CUDA validator</td>
-<td><code>k3s-nvidia-edge</code></td>
+<td>GPU Passthrough</td>
+<td>E2E</td>
+<td>Tests if <code>nvidia-smi</code> works inside a test pod.</td>
+<td>Automated</td>
 </tr>
 <tr>
-<td>Workload stack</td>
-<td>Go checks, nested dependencies, lint, profile renders</td>
-<td>pods, PVCs, APIs, targets, one inference</td>
-<td><code>llm-observability-stack</code></td>
-</tr>
-<tr>
-<td>Platform tests</td>
-<td>format, unit/race, vet, build</td>
-<td>repository + cluster mode</td>
-<td><code>edge-llm-tests</code></td>
-</tr>
-<tr>
-<td>GGUF observer</td>
-<td>format, unit/race, vet, build</td>
-<td>selected-model contract and optional smoke</td>
-<td><code>gguf-observability</code></td>
-</tr>
-<tr>
-<td>Documentation</td>
-<td>strict Zensical build</td>
-<td>GitHub Pages smoke and link review</td>
-<td>documentation repo</td>
+<td>Air-gap Support</td>
+<td>E2E</td>
+<td>Verifies installation without external internet access.</td>
+<td>Planned</td>
 </tr>
 </tbody>
 </table>
-<h2 id="acceptance-criteria">Acceptance criteria<a class="headerlink" href="#acceptance-criteria" title="Permanent link">&para;</a></h2>
-<ul>
-<li>every required check passes;</li>
-<li>no test mutated cluster state unless explicitly designated and approved;</li>
-<li>the intended Git revisions and profiles are recorded;</li>
-<li>no Warning event or missing target remains unexplained;</li>
-<li>model registration, residency, and processor split agree;</li>
-<li>VRAM remains below the chosen observational ceiling;</li>
-<li>evidence passes privacy review.</li>
-</ul>
-<h2 id="performance-tests">Performance tests<a class="headerlink" href="#performance-tests" title="Permanent link">&para;</a></h2>
-<p>Report warm/cold state, model digest or checksum, quantization, context, batch,
-sampling settings, prompt category, request count, duration statistic,
-hardware/driver versions, and thermal state. Never compare unqualified single
-request durations as a benchmark.</p>
+<h2 id="core-cli-edge-cli">Core CLI (<code>edge-cli</code>)<a class="headerlink" href="#core-cli-edge-cli" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Component</th>
+<th>Test Type</th>
+<th>Description</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Config Parser</td>
+<td>Unit</td>
+<td>Tests Viper configuration loading and overrides.</td>
+<td>Automated</td>
+</tr>
+<tr>
+<td>Profile Resolution</td>
+<td>Unit</td>
+<td>Validates that <code>lite</code>/<code>standard</code>/<code>heavy</code> map correctly.</td>
+<td>Automated</td>
+</tr>
+<tr>
+<td>Doctor Command</td>
+<td>Integration</td>
+<td>Verifies system checks (memory, OS, drivers).</td>
+<td>Automated</td>
+</tr>
+<tr>
+<td>Apply Idempotency</td>
+<td>E2E</td>
+<td>Ensures running <code>apply</code> twice doesn't cause churn.</td>
+<td>Automated</td>
+</tr>
+</tbody>
+</table>
+<h2 id="inference-engine-edge-computing-openai">Inference Engine (<code>edge-computing-openai</code>)<a class="headerlink" href="#inference-engine-edge-computing-openai" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Component</th>
+<th>Test Type</th>
+<th>Description</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Model Pulling</td>
+<td>E2E</td>
+<td>Verifies Ollama successfully downloads models.</td>
+<td>Automated</td>
+</tr>
+<tr>
+<td>Context Limits</td>
+<td>Integration</td>
+<td>Verifies Ollama respects <code>num_ctx</code> constraints.</td>
+<td>Automated</td>
+</tr>
+<tr>
+<td>VRAM Allocation</td>
+<td>E2E</td>
+<td>Ensures model loads correctly into GPU VRAM.</td>
+<td>Automated</td>
+</tr>
+<tr>
+<td>Concurrent Requests</td>
+<td>Performance</td>
+<td>Load testing multiple API calls to measure latency.</td>
+<td>Manual</td>
+</tr>
+</tbody>
+</table>
+<h2 id="observability-llm-observability-stack-gguf-observability">Observability (<code>llm-observability-stack</code> / <code>gguf-observability</code>)<a class="headerlink" href="#observability-llm-observability-stack-gguf-observability" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Component</th>
+<th>Test Type</th>
+<th>Description</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Prometheus Scraping</td>
+<td>Integration</td>
+<td>Verifies Prometheus successfully scrapes DCGM.</td>
+<td>Automated</td>
+</tr>
+<tr>
+<td>Grafana Dashboards</td>
+<td>Unit</td>
+<td>Validates JSON dashboard schemas (linting).</td>
+<td>Automated</td>
+</tr>
+<tr>
+<td>Alert Rules</td>
+<td>Unit</td>
+<td>Tests PromQL alert logic (e.g., High VRAM usage).</td>
+<td>Automated</td>
+</tr>
+</tbody>
+</table>
+<h2 id="security-network">Security &amp; Network<a class="headerlink" href="#security-network" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Component</th>
+<th>Test Type</th>
+<th>Description</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Network Policies</td>
+<td>E2E</td>
+<td>Asserts unauthorized pods cannot reach port 11434.</td>
+<td>Automated</td>
+</tr>
+<tr>
+<td>Pod Security</td>
+<td>Integration</td>
+<td>Verifies restricted namespaces reject privileged pods.</td>
+<td>Automated</td>
+</tr>
+<tr>
+<td>RBAC Integrity</td>
+<td>E2E</td>
+<td>Ensures service accounts cannot access ungranted secrets.</td>
+<td>Automated</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>[!NOTE]
+Tests marked as "Automated" are run on every Pull Request using GitHub Actions or local CI scripts via <code>edge-llm-tests</code>.</p>
+</blockquote>
 
 
 

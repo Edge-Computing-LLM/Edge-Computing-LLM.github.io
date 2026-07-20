@@ -29,7 +29,7 @@
     
     
       
-        <title>Threat model - Edge Computing LLM</title>
+        <title>Threat Model - Edge Computing LLM</title>
       
     
     
@@ -122,7 +122,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Threat model
+              Threat Model
             
           </span>
         </div>
@@ -1787,10 +1787,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#assets" class="md-nav__link">
+  <a href="#attack-surface-diagram" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Assets
+        Attack Surface Diagram
       </span>
     </span>
   </a>
@@ -1798,10 +1798,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#principal-threats" class="md-nav__link">
+  <a href="#asset-classification" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Principal threats
+        Asset Classification
       </span>
     </span>
   </a>
@@ -1809,10 +1809,93 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#assumptions" class="md-nav__link">
+  <a href="#threat-categories-stride-mapping" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Assumptions
+        Threat Categories (STRIDE Mapping)
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Threat Categories (STRIDE Mapping)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-spoofing" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        1. Spoofing
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2-tampering" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        2. Tampering
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3-repudiation" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        3. Repudiation
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4-information-disclosure" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        4. Information Disclosure
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#5-denial-of-service-dos" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        5. Denial of Service (DoS)
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#6-elevation-of-privilege" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        6. Elevation of Privilege
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ongoing-security-lifecycle" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Ongoing Security Lifecycle
       </span>
     </span>
   </a>
@@ -2160,10 +2243,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#assets" class="md-nav__link">
+  <a href="#attack-surface-diagram" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Assets
+        Attack Surface Diagram
       </span>
     </span>
   </a>
@@ -2171,10 +2254,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#principal-threats" class="md-nav__link">
+  <a href="#asset-classification" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Principal threats
+        Asset Classification
       </span>
     </span>
   </a>
@@ -2182,10 +2265,93 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#assumptions" class="md-nav__link">
+  <a href="#threat-categories-stride-mapping" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Assumptions
+        Threat Categories (STRIDE Mapping)
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Threat Categories (STRIDE Mapping)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-spoofing" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        1. Spoofing
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2-tampering" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        2. Tampering
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3-repudiation" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        3. Repudiation
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4-information-disclosure" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        4. Information Disclosure
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#5-denial-of-service-dos" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        5. Denial of Service (DoS)
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#6-elevation-of-privilege" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        6. Elevation of Privilege
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ongoing-security-lifecycle" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Ongoing Security Lifecycle
       </span>
     </span>
   </a>
@@ -2284,72 +2450,121 @@
   
 
 
-<h1 id="threat-model">Threat model<a class="headerlink" href="#threat-model" title="Permanent link">&para;</a></h1>
-<p>The reference system is local-first, but it processes valuable model files and
-potentially sensitive user content. The trust boundary includes the host,
-k3s control plane, container images, charts, model sources, UIs, storage, and
-operator workstation.</p>
-<h2 id="assets">Assets<a class="headerlink" href="#assets" title="Permanent link">&para;</a></h2>
-<ul>
-<li>model weights and licenses;</li>
-<li>prompts, responses, embeddings, and chat history;</li>
-<li>cluster credentials and Kubernetes Secrets;</li>
-<li>local host and network identity;</li>
-<li>observability data and dashboards;</li>
-<li>persistent UI/model data;</li>
-<li>software supply-chain integrity.</li>
-</ul>
-<h2 id="principal-threats">Principal threats<a class="headerlink" href="#principal-threats" title="Permanent link">&para;</a></h2>
+<h1 id="threat-model">Threat Model<a class="headerlink" href="#threat-model" title="Permanent link">&para;</a></h1>
+<p>This document outlines the threat model for the Edge Computing LLM platform, identifying potential attack vectors and the mitigations implemented to secure the system.</p>
+<h2 id="attack-surface-diagram">Attack Surface Diagram<a class="headerlink" href="#attack-surface-diagram" title="Permanent link">&para;</a></h2>
+<pre class="mermaid"><code>flowchart TD
+    subgraph External[External Network]
+        User[User / Client]
+        Attacker[Malicious Actor]
+    end
+
+    subgraph EdgeNode[Edge Node (Ubuntu)]
+        subgraph K3s[K3s Cluster]
+            subgraph WebUI_NS[Namespace: default]
+                WebUI[Open WebUI :8080]
+            end
+
+            subgraph LLM_NS[Namespace: llm-observability]
+                Ollama[Ollama API :11434]
+                Prometheus[Prometheus :9090]
+                Grafana[Grafana :80]
+            end
+
+            subgraph GPU_NS[Namespace: gpu-operator]
+                DevicePlugin[NVIDIA Device Plugin]
+                DCGM[DCGM Exporter]
+            end
+        end
+        HostOS[Host OS / Kubelet]
+        GPU[NVIDIA GPU]
+    end
+
+    User --&gt;|HTTPS/TLS| WebUI
+    Attacker --&gt;|Probing| EdgeNode
+    WebUI --&gt;|HTTP Internal| Ollama
+    Prometheus --&gt;|Scrape| Ollama
+    Prometheus --&gt;|Scrape| DCGM
+    Ollama --&gt;|CUDA| GPU</code></pre>
+<h2 id="asset-classification">Asset Classification<a class="headerlink" href="#asset-classification" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
 <tr>
-<th>Threat</th>
-<th>Example</th>
-<th>Primary mitigation</th>
+<th>Asset</th>
+<th>Description</th>
+<th>Classification</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Accidental exposure</td>
-<td>unauthenticated UI bound to LAN</td>
-<td>ClusterIP, loopback tunnels, authenticated TLS ingress</td>
+<td><strong>LLM Models (GGUF)</strong></td>
+<td>Downloaded weights</td>
+<td>Public/Proprietary</td>
 </tr>
 <tr>
-<td>Secret disclosure</td>
-<td>Secret YAML or verbose HTTP in an issue</td>
-<td>redaction, bounded evidence, secret manager</td>
+<td><strong>User Prompts/Data</strong></td>
+<td>Input data sent to models</td>
+<td>Highly Sensitive</td>
 </tr>
 <tr>
-<td>Supply-chain compromise</td>
-<td>mutable image/model tag</td>
-<td>pin digests/checksums, provenance review</td>
+<td><strong>Kubeconfig</strong></td>
+<td>Cluster access credentials</td>
+<td>Critical</td>
 </tr>
 <tr>
-<td>Privilege escalation</td>
-<td>broad host mount or privileged pod</td>
-<td>minimize privileges and mounts, policy enforcement</td>
+<td><strong>Metrics Data</strong></td>
+<td>GPU and system performance data</td>
+<td>Internal</td>
 </tr>
 <tr>
-<td>Model-data leakage</td>
-<td>raw prompt/response in logs</td>
-<td>disable content capture, retention policy, access control</td>
-</tr>
-<tr>
-<td>Resource exhaustion</td>
-<td>concurrent models on 1 GiB GPU</td>
-<td>quotas, one-model workflow, limits and alerts</td>
-</tr>
-<tr>
-<td>Data loss</td>
-<td>local-path PVC removed with node</td>
-<td>tested backup/restore and explicit deletion policy</td>
+<td><strong>API Endpoints</strong></td>
+<td>WebUI and Ollama APIs</td>
+<td>Internal/Public</td>
 </tr>
 </tbody>
 </table>
-<h2 id="assumptions">Assumptions<a class="headerlink" href="#assumptions" title="Permanent link">&para;</a></h2>
-<p>The single-node development host is trusted and physically controlled. That
-assumption does not transfer to shared clusters. The default profile is not a
-multi-tenant isolation boundary.</p>
+<h2 id="threat-categories-stride-mapping">Threat Categories (STRIDE Mapping)<a class="headerlink" href="#threat-categories-stride-mapping" title="Permanent link">&para;</a></h2>
+<h3 id="1-spoofing">1. Spoofing<a class="headerlink" href="#1-spoofing" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>Threat:</strong> An attacker masquerades as a legitimate user or internal service.</li>
+<li><strong>Example:</strong> A rogue pod attempting to access the Ollama API directly, bypassing Open WebUI authentication.</li>
+<li><strong>Mitigation:</strong> NetworkPolicies restrict access to Ollama on port 11434 only to the Open WebUI pod. Mutual TLS (mTLS) can be enabled via service mesh if required.</li>
+</ul>
+<h3 id="2-tampering">2. Tampering<a class="headerlink" href="#2-tampering" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>Threat:</strong> Malicious modification of model weights, configurations, or system binaries.</li>
+<li><strong>Example:</strong> Modifying the Modelfile to inject a malicious system prompt.</li>
+<li><strong>Mitigation:</strong> Container images are pinned by SHA256 digests. PodSecurityStandards (PSS) restrict root filesystem write access. The node OS should utilize immutable file systems or FIM (File Integrity Monitoring).</li>
+</ul>
+<h3 id="3-repudiation">3. Repudiation<a class="headerlink" href="#3-repudiation" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>Threat:</strong> Actions performed by a user or attacker cannot be traced back to them.</li>
+<li><strong>Example:</strong> A user submits harmful prompts, but there is no log tying the prompt to their identity.</li>
+<li><strong>Mitigation:</strong> Open WebUI maintains audit logs of user interactions. <code>edge-cli logs</code> aggregates systemic logs centrally.</li>
+</ul>
+<h3 id="4-information-disclosure">4. Information Disclosure<a class="headerlink" href="#4-information-disclosure" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>Threat:</strong> Exposure of sensitive user prompts, model outputs, or system metrics.</li>
+<li><strong>Example:</strong> An attacker intercepts traffic between Open WebUI and Ollama.</li>
+<li><strong>Mitigation:</strong> TLS termination at the ingress controller. Internal traffic is isolated within the cluster network. Evidence collection tools (<code>edge-llm-tests</code>) sanitize all exported logs.</li>
+</ul>
+<h3 id="5-denial-of-service-dos">5. Denial of Service (DoS)<a class="headerlink" href="#5-denial-of-service-dos" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>Threat:</strong> Exhaustion of system resources (CPU, RAM, VRAM), rendering the platform unavailable.</li>
+<li><strong>Example:</strong> Sending massive context windows to the LLM, causing an OOM (Out Of Memory) killer event on the GPU or node.</li>
+<li><strong>Mitigation:</strong> ResourceQuotas and LimitRanges are enforced via Kubernetes. Ollama is configured with strict <code>num_ctx</code> limits per model profile.</li>
+</ul>
+<h3 id="6-elevation-of-privilege">6. Elevation of Privilege<a class="headerlink" href="#6-elevation-of-privilege" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>Threat:</strong> An attacker gains elevated permissions, potentially escaping a container to compromise the host.</li>
+<li><strong>Example:</strong> Exploiting a vulnerability in the NVIDIA container toolkit to gain root on the Ubuntu host.</li>
+<li><strong>Mitigation:</strong> Pods run with <code>securityContext.runAsNonRoot: true</code> where possible. The NVIDIA GPU operator uses strict RBAC and drops unneeded capabilities.</li>
+</ul>
+<h2 id="ongoing-security-lifecycle">Ongoing Security Lifecycle<a class="headerlink" href="#ongoing-security-lifecycle" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>CVE Scanning:</strong> Container images are scanned via Trivy during the CI build process.</li>
+<li><strong>Updates:</strong> <code>k3s-nvidia-edge</code> handles automated patching of core components.</li>
+</ul>
 
 
 

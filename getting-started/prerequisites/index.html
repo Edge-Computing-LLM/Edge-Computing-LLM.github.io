@@ -711,7 +711,7 @@
   <a href="#host-checklist" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Host checklist
+        Host Checklist
       </span>
     </span>
   </a>
@@ -719,21 +719,60 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#verify-without-changing-the-host" class="md-nav__link">
+  <a href="#verification-commands" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Verify without changing the host
+        Verification Commands
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Verification Commands">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-verify-nvidia-driver" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        1. Verify NVIDIA Driver
       </span>
     </span>
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
-  <a href="#capacity-planning" class="md-nav__link">
+        
+          <li class="md-nav__item">
+  <a href="#2-verify-k3s-and-kubectl" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Capacity planning
+        2. Verify k3s and kubectl
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3-verify-helm-go-and-git" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        3. Verify Helm, Go, and Git
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#capacity-planning-table" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Capacity Planning Table
       </span>
     </span>
   </a>
@@ -744,7 +783,7 @@
   <a href="#inputs-you-must-supply" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Inputs you must supply
+        Inputs You Must Supply
       </span>
     </span>
   </a>
@@ -2174,7 +2213,7 @@
   <a href="#host-checklist" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Host checklist
+        Host Checklist
       </span>
     </span>
   </a>
@@ -2182,21 +2221,60 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#verify-without-changing-the-host" class="md-nav__link">
+  <a href="#verification-commands" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Verify without changing the host
+        Verification Commands
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Verification Commands">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-verify-nvidia-driver" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        1. Verify NVIDIA Driver
       </span>
     </span>
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
-  <a href="#capacity-planning" class="md-nav__link">
+        
+          <li class="md-nav__item">
+  <a href="#2-verify-k3s-and-kubectl" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Capacity planning
+        2. Verify k3s and kubectl
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3-verify-helm-go-and-git" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        3. Verify Helm, Go, and Git
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#capacity-planning-table" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Capacity Planning Table
       </span>
     </span>
   </a>
@@ -2207,7 +2285,7 @@
   <a href="#inputs-you-must-supply" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Inputs you must supply
+        Inputs You Must Supply
       </span>
     </span>
   </a>
@@ -2311,50 +2389,97 @@
 
 
 <h1 id="prerequisites">Prerequisites<a class="headerlink" href="#prerequisites" title="Permanent link">&para;</a></h1>
-<p>The supported reference path is a local Ubuntu-family host with systemd, k3s,
-Helm, a working NVIDIA driver, and enough storage for container images and GGUF
-models.</p>
-<h2 id="host-checklist">Host checklist<a class="headerlink" href="#host-checklist" title="Permanent link">&para;</a></h2>
+<p>The supported reference path for this project is a local Ubuntu-family host utilizing systemd, k3s, Helm, a working NVIDIA driver, and sufficient storage for container images and GGUF models.</p>
+<p>Attempting to bypass these prerequisites will likely result in failure during the deployment of Layer 1 (the GPU Operator) or Layer 2 (Ollama scheduling).</p>
+<h2 id="host-checklist">Host Checklist<a class="headerlink" href="#host-checklist" title="Permanent link">&para;</a></h2>
 <ul class="task-list">
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> 64-bit Ubuntu or Xubuntu with <code>sudo</code> access</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> NVIDIA GPU visible to the host through <code>nvidia-smi</code></li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> k3s server active and <code>kubectl</code> configured for the intended cluster</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Helm 3 or 4 available</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Git and Go available for cloning and repository validation</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Python 3.11 only if building this documentation locally</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Free disk space for charts, images, PVCs, and explicitly supplied model files</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> A local GGUF model path or permission to pull an Ollama library model</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>OS</strong>: 64-bit Ubuntu (22.04 LTS or newer) or Xubuntu with <code>sudo</code> access.</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>GPU</strong>: An NVIDIA GPU visible to the host system.</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>Kubernetes</strong>: k3s server active and <code>kubectl</code> correctly configured for the intended cluster.</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>Helm</strong>: Version 3.12 or newer.</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>Tools</strong>: Git and Go (1.21+) available for cloning and repository validation tools.</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>Python</strong>: Python 3.11+ (only required if building this documentation locally).</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>Storage</strong>: Free disk space for Helm charts, container images, Persistent Volume Claims (PVCs), and explicitly supplied model weights.</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>Model</strong>: A local GGUF model path or internet access to pull from the Ollama library.</li>
 </ul>
-<h2 id="verify-without-changing-the-host">Verify without changing the host<a class="headerlink" href="#verify-without-changing-the-host" title="Permanent link">&para;</a></h2>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>nvidia-smi
-</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>sudo<span class="w"> </span>systemctl<span class="w"> </span>is-active<span class="w"> </span>k3s
-</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>kubectl<span class="w"> </span>config<span class="w"> </span>current-context
-</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>kubectl<span class="w"> </span>get<span class="w"> </span>nodes<span class="w"> </span>-o<span class="w"> </span>wide
-</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>helm<span class="w"> </span>version<span class="w"> </span>--short
-</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>go<span class="w"> </span>version
-</span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a>git<span class="w"> </span>--version
+<h2 id="verification-commands">Verification Commands<a class="headerlink" href="#verification-commands" title="Permanent link">&para;</a></h2>
+<p>Run these exact commands to verify your environment without modifying the host state.</p>
+<h3 id="1-verify-nvidia-driver">1. Verify NVIDIA Driver<a class="headerlink" href="#1-verify-nvidia-driver" title="Permanent link">&para;</a></h3>
+<p><div class="language-bash highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>nvidia-smi
 </span></code></pre></div>
-<p>Confirm that the context and node are the ones you intend to use. Do not proceed
-just because a command returns a cluster: a stale kubeconfig can point somewhere
-else.</p>
-<h2 id="capacity-planning">Capacity planning<a class="headerlink" href="#capacity-planning" title="Permanent link">&para;</a></h2>
-<p>A 1 GiB-class GPU can accelerate a compact quantized model, but it generally
-cannot hold every layer. Treat <code>num_gpu</code> as a layer-count tuning input and
-observed VRAM as the guardrail. It is not a hard byte limit. Start low, measure,
-and increase one step at a time.</p>
-<p>Memory requests and limits across monitoring components can exceed a small
-node's capacity if every optional component is enabled. Begin with the verified
-edge profile, then add components after measuring steady-state usage.</p>
-<h2 id="inputs-you-must-supply">Inputs you must supply<a class="headerlink" href="#inputs-you-must-supply" title="Permanent link">&para;</a></h2>
-<p>The repositories do not include model weights, credentials, TLS private keys,
-or kubeconfig data. Keep GGUF files outside Git. Use an absolute host path only
-in a private values file; public examples use <code>&lt;path-to-model.gguf&gt;</code>.</p>
-<div class="admonition danger">
-<p class="admonition-title">Do not expose development defaults</p>
-<p>Local profiles may relax authentication and network isolation for loopback
-access. Never bind them to an untrusted interface without completing the
-<a href="../../security/hardening/">hardening checklist</a>.</p>
-</div>
+<em>Expected Output: A table showing the driver version (e.g., 535+), CUDA version, and active GPU devices. If this fails, install the proprietary NVIDIA drivers via <code>ubuntu-drivers autoinstall</code>.</em></p>
+<h3 id="2-verify-k3s-and-kubectl">2. Verify k3s and kubectl<a class="headerlink" href="#2-verify-k3s-and-kubectl" title="Permanent link">&para;</a></h3>
+<p><div class="language-bash highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>sudo<span class="w"> </span>systemctl<span class="w"> </span>is-active<span class="w"> </span>k3s
+</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>kubectl<span class="w"> </span>config<span class="w"> </span>current-context
+</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a>kubectl<span class="w"> </span>get<span class="w"> </span>nodes<span class="w"> </span>-o<span class="w"> </span>wide
+</span></code></pre></div>
+<em>Expected Output: <code>systemctl</code> should return <code>active</code>. The context should match your k3s instance (usually <code>default</code>). <code>get nodes</code> should show your node in the <code>Ready</code> state.</em></p>
+<blockquote>
+<p>[!IMPORTANT]
+Confirm that the context and node are the ones you intend to use. Do not proceed just because a command returns a cluster: a stale <code>~/.kube/config</code> can point to a cloud cluster instead of your local edge device!</p>
+</blockquote>
+<h3 id="3-verify-helm-go-and-git">3. Verify Helm, Go, and Git<a class="headerlink" href="#3-verify-helm-go-and-git" title="Permanent link">&para;</a></h3>
+<p><div class="language-bash highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>helm<span class="w"> </span>version<span class="w"> </span>--short
+</span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>go<span class="w"> </span>version
+</span><span id="__span-2-3"><a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a>git<span class="w"> </span>--version
+</span></code></pre></div>
+<em>Expected Output: Versions that meet the minimum requirements (e.g., Helm v3.12+, Go 1.21+).</em></p>
+<h2 id="capacity-planning-table">Capacity Planning Table<a class="headerlink" href="#capacity-planning-table" title="Permanent link">&para;</a></h2>
+<p>A 1 GiB-class GPU can accelerate a compact quantized model, but it generally cannot hold every layer. Treat <code>num_gpu</code> as a tuning input, using observed VRAM as the absolute guardrail. Start low, measure, and increase one step at a time.</p>
+<table>
+<thead>
+<tr>
+<th>Component / Task</th>
+<th>Min RAM Required</th>
+<th>Recommended RAM</th>
+<th>Min Disk Space</th>
+<th>Min GPU VRAM</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>OS + k3s baseline</strong></td>
+<td>2 GB</td>
+<td>4 GB</td>
+<td>10 GB</td>
+<td>N/A</td>
+</tr>
+<tr>
+<td><strong>Telemetry Stack</strong></td>
+<td>1 GB</td>
+<td>2 GB</td>
+<td>5 GB</td>
+<td>N/A</td>
+</tr>
+<tr>
+<td><strong>Ollama (7B Q4 model)</strong></td>
+<td>8 GB</td>
+<td>16 GB</td>
+<td>10 GB (for weights)</td>
+<td>4 GB - 8 GB</td>
+</tr>
+<tr>
+<td><strong>Ollama (13B Q4 model)</strong></td>
+<td>16 GB</td>
+<td>32 GB</td>
+<td>20 GB (for weights)</td>
+<td>8 GB - 12 GB</td>
+</tr>
+</tbody>
+</table>
+<p><em>Memory requests across monitoring components can exceed a small edge node's capacity if every optional dashboard and collector is enabled. Begin with the verified minimal edge profile, then enable additional components only after measuring steady-state usage.</em></p>
+<h2 id="inputs-you-must-supply">Inputs You Must Supply<a class="headerlink" href="#inputs-you-must-supply" title="Permanent link">&para;</a></h2>
+<p>The project repositories do <strong>not</strong> include model weights, secret credentials, TLS private keys, or kubeconfig data. </p>
+<ul>
+<li>Keep GGUF files entirely outside Git.</li>
+<li>Use absolute host paths only in a private, uncommitted <code>values.local.yaml</code> file.</li>
+<li>Public examples and defaults use placeholder paths like <code>/path/to/model.gguf</code>.</li>
+</ul>
+<blockquote>
+<p>[!CAUTION]
+<strong>Do not expose development defaults to the internet.</strong>
+Local profiles may relax authentication and network isolation for loopback (<code>localhost</code>) access convenience. Never bind these services to an untrusted external network interface without completing the <a href="../../security/hardening/">hardening checklist</a>.</p>
+</blockquote>
 
 
 

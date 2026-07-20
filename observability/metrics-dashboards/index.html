@@ -1493,10 +1493,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#initial-checks" class="md-nav__link">
+  <a href="#initial-promql-checks" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Initial checks
+        Initial PromQL Checks
       </span>
     </span>
   </a>
@@ -1504,10 +1504,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#dashboard-design" class="md-nav__link">
+  <a href="#dashboard-design-principles" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Dashboard design
+        Dashboard Design Principles
       </span>
     </span>
   </a>
@@ -1515,10 +1515,60 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#alert-principles" class="md-nav__link">
+  <a href="#edge-llm-observability-dashboard" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Alert principles
+        Edge LLM Observability Dashboard
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Edge LLM Observability Dashboard">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#gpu-metrics-visualization" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        GPU Metrics Visualization
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#llm-inference-latency-panels" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        LLM Inference Latency Panels
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#accessing-grafana" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Accessing Grafana
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#custom-dashboard-creation-guide" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Custom Dashboard Creation Guide
       </span>
     </span>
   </a>
@@ -2160,10 +2210,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#initial-checks" class="md-nav__link">
+  <a href="#initial-promql-checks" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Initial checks
+        Initial PromQL Checks
       </span>
     </span>
   </a>
@@ -2171,10 +2221,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#dashboard-design" class="md-nav__link">
+  <a href="#dashboard-design-principles" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Dashboard design
+        Dashboard Design Principles
       </span>
     </span>
   </a>
@@ -2182,10 +2232,60 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#alert-principles" class="md-nav__link">
+  <a href="#edge-llm-observability-dashboard" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Alert principles
+        Edge LLM Observability Dashboard
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Edge LLM Observability Dashboard">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#gpu-metrics-visualization" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        GPU Metrics Visualization
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#llm-inference-latency-panels" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        LLM Inference Latency Panels
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#accessing-grafana" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Accessing Grafana
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#custom-dashboard-creation-guide" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Custom Dashboard Creation Guide
       </span>
     </span>
   </a>
@@ -2285,37 +2385,72 @@
 
 
 <h1 id="metrics-and-dashboards">Metrics and dashboards<a class="headerlink" href="#metrics-and-dashboards" title="Permanent link">&para;</a></h1>
-<p>Prometheus is the measurement source; Grafana is the presentation layer. Validate
-queries before interpreting panels.</p>
-<h2 id="initial-checks">Initial checks<a class="headerlink" href="#initial-checks" title="Permanent link">&para;</a></h2>
-<p>In Prometheus:</p>
-<div class="language-promql highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nv">up</span>
-</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="k">count</span><span class="w"> </span><span class="k">by</span><span class="w"> </span><span class="o">(</span><span class="nv">job</span><span class="o">)</span><span class="w"> </span><span class="o">(</span><span class="nv">up</span><span class="o">)</span>
-</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="k">sum</span><span class="w"> </span><span class="k">by</span><span class="w"> </span><span class="o">(</span><span class="nv">namespace</span><span class="o">)</span><span class="w"> </span><span class="o">(</span><span class="nv">kube_pod_container_status_restarts_total</span><span class="o">)</span>
+<p>Prometheus acts as the measurement source and time-series database; Grafana serves as the presentation layer. Before interpreting dashboard panels, always validate the underlying queries directly in Prometheus to ensure data is flowing and accurately represents the edge environment.</p>
+<h2 id="initial-promql-checks">Initial PromQL Checks<a class="headerlink" href="#initial-promql-checks" title="Permanent link">&para;</a></h2>
+<p>Before loading any dashboard, verify the baseline metrics in Prometheus. These queries confirm that the data sources are alive.</p>
+<div class="language-promql highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="c1"># Are the scrape jobs healthy?</span>
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="nv">up</span>
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>
+</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="c1"># How many targets are up per job?</span>
+</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a><span class="k">count</span><span class="w"> </span><span class="k">by</span><span class="w"> </span><span class="o">(</span><span class="nv">job</span><span class="o">)</span><span class="w"> </span><span class="o">(</span><span class="nv">up</span><span class="o">)</span>
+</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>
+</span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a><span class="c1"># Are any containers crash-looping?</span>
+</span><span id="__span-0-8"><a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a><span class="k">sum</span><span class="w"> </span><span class="k">by</span><span class="w"> </span><span class="o">(</span><span class="nv">namespace</span><span class="o">)</span><span class="w"> </span><span class="o">(</span><span class="nv">kube_pod_container_status_restarts_total</span><span class="o">)</span>
 </span></code></pre></div>
-<p>For a small node, watch capacity and requests:</p>
-<div class="language-promql highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="mi">1</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="k">avg</span><span class="o">(</span><span class="kr">rate</span><span class="o">(</span><span class="nv">node_cpu_seconds_total</span><span class="p">{</span><span class="nl">mode</span><span class="o">=</span><span class="p">&quot;</span><span class="s">idle</span><span class="p">&quot;}[</span><span class="s">5m</span><span class="p">]</span><span class="o">))</span>
-</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="mi">1</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="o">(</span><span class="nv">node_memory_MemAvailable_bytes</span><span class="w"> </span><span class="o">/</span><span class="w"> </span><span class="nv">node_memory_MemTotal_bytes</span><span class="o">)</span>
-</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a><span class="k">sum</span><span class="o">(</span><span class="nv">kube_pod_container_resource_requests</span><span class="p">{</span><span class="nl">resource</span><span class="o">=</span><span class="p">&quot;</span><span class="s">memory</span><span class="p">&quot;}</span><span class="o">)</span>
+<p>For a small edge node, it is critical to watch resource capacity versus requests:</p>
+<div class="language-promql highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="c1"># Node CPU Utilization (percentage)</span>
+</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="mi">1</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="k">avg</span><span class="o">(</span><span class="kr">rate</span><span class="o">(</span><span class="nv">node_cpu_seconds_total</span><span class="p">{</span><span class="nl">mode</span><span class="o">=</span><span class="p">&quot;</span><span class="s">idle</span><span class="p">&quot;}[</span><span class="s">5m</span><span class="p">]</span><span class="o">))</span>
+</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a>
+</span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a><span class="c1"># Node Memory Utilization (percentage)</span>
+</span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a><span class="mi">1</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="o">(</span><span class="nv">node_memory_MemAvailable_bytes</span><span class="w"> </span><span class="o">/</span><span class="w"> </span><span class="nv">node_memory_MemTotal_bytes</span><span class="o">)</span>
+</span><span id="__span-1-6"><a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a>
+</span><span id="__span-1-7"><a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a><span class="c1"># Total Memory Requested by Pods</span>
+</span><span id="__span-1-8"><a id="__codelineno-1-8" name="__codelineno-1-8" href="#__codelineno-1-8"></a><span class="k">sum</span><span class="o">(</span><span class="nv">kube_pod_container_resource_requests</span><span class="p">{</span><span class="nl">resource</span><span class="o">=</span><span class="p">&quot;</span><span class="s">memory</span><span class="p">&quot;}</span><span class="o">)</span>
 </span></code></pre></div>
-<p>Query names can vary with dependency versions. Use metric discovery in the
-deployed Prometheus before adding a permanent panel.</p>
-<h2 id="dashboard-design">Dashboard design<a class="headerlink" href="#dashboard-design" title="Permanent link">&para;</a></h2>
-<p>A useful edge dashboard answers:</p>
+<blockquote>
+<p>[!NOTE]
+Query metric names can vary slightly depending on dependency versions (e.g., <code>kube-state-metrics</code> updates). Always use metric discovery in the deployed Prometheus UI (<code>http://localhost:9090/graph</code>) before hardcoding a permanent panel.</p>
+</blockquote>
+<h2 id="dashboard-design-principles">Dashboard Design Principles<a class="headerlink" href="#dashboard-design-principles" title="Permanent link">&para;</a></h2>
+<p>A highly useful edge dashboard answers these critical operational questions at a glance:</p>
 <ol>
-<li>Is the node healthy?</li>
-<li>Is the GPU available and below operational guardrails?</li>
-<li>Is Ollama Ready and serving the intended model?</li>
-<li>Are request rate and latency changing?</li>
-<li>Are restarts, throttling, or storage pressure rising?</li>
-<li>Are telemetry targets themselves healthy?</li>
+<li><strong>Host Health:</strong> Is the node online, and is system CPU/RAM usage safe?</li>
+<li><strong>GPU Health:</strong> Is the GPU available, within thermal limits, and below VRAM guardrails?</li>
+<li><strong>Application State:</strong> Is Ollama <code>Ready</code> and successfully serving the intended GGUF model?</li>
+<li><strong>Performance:</strong> Are request rate and token-generation latency stable or degrading?</li>
+<li><strong>Stability:</strong> Are restarts, CPU throttling, or storage pressure rising?</li>
+<li><strong>Telemetry Health:</strong> Are the telemetry targets themselves dropping scrapes?</li>
 </ol>
-<p>Version dashboards in the stack repository. Include units, time windows,
-threshold rationale, and a link to the relevant runbook.</p>
-<h2 id="alert-principles">Alert principles<a class="headerlink" href="#alert-principles" title="Permanent link">&para;</a></h2>
-<p>Alert on sustained symptoms with an action: node unavailable, GPU missing,
-repeated restarts, persistent target down, PVC pressure, or prolonged model API
-failure. Avoid alerting on a single brief inference spike.</p>
+<h2 id="edge-llm-observability-dashboard">Edge LLM Observability Dashboard<a class="headerlink" href="#edge-llm-observability-dashboard" title="Permanent link">&para;</a></h2>
+<p>The provided <code>edge-llm-observability</code> dashboard is pre-configured via Grafana provisioning. It includes the following specific sections.</p>
+<h3 id="gpu-metrics-visualization">GPU Metrics Visualization<a class="headerlink" href="#gpu-metrics-visualization" title="Permanent link">&para;</a></h3>
+<p>Panels tracking NVIDIA hardware performance:
+- <strong>VRAM Utilization</strong>: Uses <code>DCGM_FI_DEV_FB_USED</code> vs <code>DCGM_FI_DEV_FB_TOTAL</code>. Crucial for ensuring models fit in memory.
+- <strong>GPU Compute</strong>: Tracks <code>DCGM_FI_DEV_GPU_UTIL</code>. High utilization during inference is normal; high utilization when idle indicates a runaway process.
+- <strong>Temperature &amp; Power</strong>: Monitors <code>DCGM_FI_DEV_GPU_TEMP</code>. Essential for edge devices with limited cooling.</p>
+<h3 id="llm-inference-latency-panels">LLM Inference Latency Panels<a class="headerlink" href="#llm-inference-latency-panels" title="Permanent link">&para;</a></h3>
+<p>Panels tracking Ollama and application performance (ingested via OTel or directly scraped):
+- <strong>Requests per Second (RPS)</strong>: Overall traffic volume.
+- <strong>Time to First Token (TTFT)</strong>: The latency before the first chunk of text is returned. High TTFT indicates slow prompt processing or cold-starts.
+- <strong>Tokens per Second (TPS)</strong>: Generation speed. Drops in TPS often correlate with thermal throttling or GPU memory swapping.</p>
+<h2 id="accessing-grafana">Accessing Grafana<a class="headerlink" href="#accessing-grafana" title="Permanent link">&para;</a></h2>
+<p>To view the dashboards:</p>
+<ol>
+<li>Port-forward the Grafana service:
+   <div class="language-bash highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>kubectl<span class="w"> </span>port-forward<span class="w"> </span>svc/grafana<span class="w"> </span>-n<span class="w"> </span>llm-observability<span class="w"> </span><span class="m">8080</span>:80
+</span></code></pre></div></li>
+<li>Open your browser to <code>http://localhost:8080</code>.</li>
+<li>Log in with the configured credentials (default: <code>admin</code> / dynamically generated password, accessible via <code>kubectl get secret</code>).</li>
+<li>Navigate to <strong>Dashboards -&gt; Edge Computing LLM</strong>.</li>
+</ol>
+<h2 id="custom-dashboard-creation-guide">Custom Dashboard Creation Guide<a class="headerlink" href="#custom-dashboard-creation-guide" title="Permanent link">&para;</a></h2>
+<p>If you need to visualize new metrics (e.g., custom business logic from Open WebUI):</p>
+<ol>
+<li><strong>Draft the Query</strong>: Test your PromQL in Prometheus first. Ensure you aggregate correctly (e.g., <code>sum(rate(metric[5m]))</code>).</li>
+<li><strong>Create Panel</strong>: In Grafana, add a new panel to the dashboard. Paste the PromQL query.</li>
+<li><strong>Format</strong>: Set the appropriate units (e.g., bytes, seconds, percent).</li>
+<li><strong>Export</strong>: Do <strong>not</strong> rely on Grafana's internal database for long-term storage of dashboard definitions. Click <strong>Share -&gt; Export -&gt; Save to file</strong> and commit the JSON file to your repository under the Grafana provisioning configmap.</li>
+</ol>
 
 
 
